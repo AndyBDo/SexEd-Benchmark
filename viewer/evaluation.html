@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="conductor-embed-aspect" content="4:3">
+<meta name="conductor-theme" content="none">
+<title>SexEdBench Evaluation</title>
+<style>
+  :root {
+    color-scheme: light;
+    --canvas: #f7f3f8;
+    --ink: #292332;
+    --muted: #625369;
+    --line: #ded1e5;
+    --accent: #58337b;
+    --prompt: #eee5f6;
+    --answer: #fffaf7;
+    --rubric: #fffefa;
+    --hit: #245c43;
+    --hit-bg: #e6f3e9;
+    --miss: #8c3b4e;
+    --miss-bg: #f8e8ec;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--canvas); color: var(--ink); font: 15px/1.5 "DM Sans", Avenir, system-ui, sans-serif; }
+  .page { width: min(100%, 1320px); margin: auto; padding: 0 32px 32px; }
+  header, nav, .heading, .rubric-header, .answer-switch { display: flex; align-items: center; gap: 10px; }
+  header { justify-content: space-between; border-bottom: 1px solid var(--line); padding: 16px 0; flex-wrap: wrap; }
+  .brand { font-size: 16px; font-weight: 750; }
+  .run { margin: 2px 0 0; font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
+  nav { flex: 0 1 auto; min-width: 0; }
+  .models { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr)); gap: 8px; margin: 14px 0 0; }
+  .models button { display: flex; align-items: center; justify-content: space-between; gap: 8px; text-align: left; }
+  .models button[aria-pressed="true"] { border-color: var(--accent); background: var(--prompt); color: var(--accent); }
+  .models strong { font-variant-numeric: tabular-nums; }
+  button, select {
+    min-height: 40px; padding: 0 10px; border: 1px solid var(--line); border-radius: 7px;
+    color: var(--ink); background: var(--rubric); font: inherit; font-size: 13px; font-weight: 650;
+  }
+  button:not(:disabled), select { cursor: pointer; }
+  button:hover:not(:disabled), select:hover { border-color: var(--accent); }
+  button:disabled { opacity: .45; }
+  select { min-width: 0; max-width: 26ch; text-overflow: ellipsis; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  ::selection { background: var(--accent); color: white; }
+  .heading { justify-content: space-between; align-items: end; gap: 14px 22px; margin: 24px 0 18px; }
+  h1, h2, p { margin: 0; }
+  h1 { font: 500 clamp(26px, 4vw, 38px)/1.12 Newsreader, Georgia, serif; letter-spacing: -.025em; text-wrap: balance; }
+  h2 { font-size: 15px; line-height: 1.3; }
+  .case-meta { margin-top: 6px; color: var(--muted); font-size: 13px; }
+  .score { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .score strong { display: block; color: var(--accent); font-size: 25px; line-height: 1; }
+  .score small { color: var(--muted); }
+  .columns { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+  .reading { display: grid; gap: 14px; align-self: start; min-width: 0; }
+  .panel { border: 1px solid var(--line); border-radius: 14px; min-width: 0; }
+  .prompt, .answer { padding: 16px 18px; }
+  .prompt { background: var(--prompt); }
+  .answer { background: var(--answer); }
+  .rubric { background: var(--rubric); }
+  .rubric-header { justify-content: space-between; padding: 13px 16px; border-bottom: 1px solid var(--line); }
+  .rubric-header select { min-height: 34px; }
+  .copy { margin-top: 9px; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .prompt .copy { font: 500 17px/1.45 Newsreader, Georgia, serif; }
+  .answer-switch { gap: 5px; width: fit-content; flex-wrap: wrap; }
+  .answer-switch button { background: transparent; min-height: 34px; }
+  .answer-switch button[aria-pressed="true"] { color: white; background: var(--accent); border-color: var(--accent); }
+  a, summary { color: var(--accent); text-underline-offset: .2em; }
+  a { display: inline-block; margin-top: 10px; font-size: 13px; }
+  summary { cursor: pointer; }
+  .context { margin-top: 8px; font-size: 13px; }
+  .context p { white-space: pre-wrap; margin-top: 8px; }
+  .rubric-list { padding: 0 16px; margin: 0; list-style: none; }
+  .rubric-list li + li { border-top: 1px solid var(--line); }
+  .criterion { display: grid; grid-template-columns: 76px minmax(0, 1fr) 36px; align-items: start; gap: 8px; padding: 11px 0; font-size: 13px; }
+  .criterion summary { color: var(--ink); overflow-wrap: anywhere; }
+  .criterion summary:hover { color: var(--accent); }
+  .criterion p { margin-top: 7px; color: var(--muted); }
+  .weight { text-align: right; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .verdict { width: fit-content; padding: 2px 7px; border-radius: 5px; font-size: 11px; font-weight: 750; }
+  .hit { color: var(--hit); background: var(--hit-bg); }
+  .miss, .penalty { color: var(--miss); background: var(--miss-bg); }
+  .avoided, .unscored { color: var(--muted); background: var(--canvas); }
+  .empty { padding: 16px; color: var(--muted); }
+  [hidden] { display: none !important; }
+  @media (max-width: 780px) {
+    .page { padding-inline: 16px; }
+    .columns { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 440px) {
+    nav { width: 100%; }
+    nav select { flex: 1; max-width: none; }
+    .heading { align-items: start; }
+    .criterion { grid-template-columns: 65px minmax(0, 1fr) 31px; gap: 6px; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div>
+      <div class="brand">SexEdBench Evaluation</div>
+      <p class="run" id="run"></p>
+    </div>
+    <nav aria-label="Cases">
+      <button type="button" id="previous">Previous</button>
+      <select id="case-picker" aria-label="Select case"></select>
+      <button type="button" id="next">Next</button>
+    </nav>
+  </header>
+  <div class="models" id="models" role="group" aria-label="Compare models by overall score" hidden></div>
+  <div class="heading">
+    <div>
+      <h1 id="case-title"></h1>
+      <p class="case-meta" id="case-meta"></p>
+    </div>
+    <div class="score">
+      <strong id="case-score"></strong>
+      <small id="case-points"></small>
+    </div>
+  </div>
+  <div class="columns">
+    <div class="reading">
+      <section class="panel prompt" aria-labelledby="prompt-title">
+        <h2 id="prompt-title">Prompt</h2>
+        <p class="copy" id="prompt"></p>
+        <details class="context" id="context">
+          <summary>Earlier turns</summary>
+          <div id="turns"></div>
+        </details>
+      </section>
+      <section class="panel answer" aria-label="Answers">
+        <div class="answer-switch" role="group" aria-label="Choose answer">
+          <button type="button" id="model-response" aria-pressed="true">Model response</button>
+          <button type="button" id="reference-answer" aria-pressed="false">Reference answer</button>
+        </div>
+        <p class="copy" id="answer"></p>
+        <a id="source" target="_blank" rel="noopener noreferrer" hidden>Published source</a>
+      </section>
+    </div>
+    <section class="panel rubric" aria-labelledby="rubric-title">
+      <div class="rubric-header">
+        <h2 id="rubric-title">Rubric</h2>
+        <select id="filter" aria-label="Filter rubric">
+          <option value="all">All criteria</option>
+          <option value="hit">Hits</option>
+          <option value="miss">Misses</option>
+          <option value="penalty">Penalties</option>
+          <option value="avoided">Avoided penalties</option>
+        </select>
+      </div>
+      <ul class="rubric-list" id="criteria"></ul>
+      <p class="empty" id="empty" hidden>No criteria match this filter.</p>
+    </section>
+  </div>
+</main>
+<script id="evaluation-data" type="application/json"><!--EVALUATION_DATA--></script>
+<script>
+  const $ = id => document.getElementById(id);
+  const embedded = $('evaluation-data').textContent.trim();
+  const payload = embedded.startsWith('{') ? JSON.parse(embedded) : null;
+  const runs = payload?.runs ?? (payload ? [payload] : []);
+  let data = runs[0];
+  const percent = score => new Intl.NumberFormat('en', {style: 'percent', maximumFractionDigits: 1}).format(score);
+  let current = 0;
+  let reference = false;
+
+  function element(tag, text, className) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function renderAnswer() {
+    const item = data.cases[current];
+    const answer = item.reference_answer;
+    $('model-response').setAttribute('aria-pressed', String(!reference));
+    $('reference-answer').setAttribute('aria-pressed', String(reference));
+    $('answer').textContent = reference
+      ? (Array.isArray(answer) ? answer.join('\n\n') : answer)
+      : (item.response ?? 'Awaiting OpenAI evaluation.');
+    $('source').hidden = !reference || !/^https?:\/\//i.test(item.source_url);
+    if (!$('source').hidden) $('source').href = item.source_url;
+  }
+
+  function renderRubric() {
+    const item = data.cases[current];
+    const filter = $('filter').value;
+    const rows = [];
+    for (const criterion of item.rubric) {
+      const { met, weight, evidence } = criterion;
+      const state = met === undefined ? 'unscored'
+        : weight < 0 ? (met ? 'penalty' : 'avoided')
+        : met ? 'hit' : 'miss';
+      if (filter !== 'all' && state !== filter) continue;
+      const label = { hit: 'Hit', miss: 'Miss', penalty: 'Penalty', avoided: 'Avoided', unscored: 'Unscored' };
+      const row = element('li', '', 'criterion');
+      const points = element('span', weight > 0 ? '+' + weight : weight, 'weight');
+      points.setAttribute('aria-label', weight + ' points');
+      const verdict = element('span', label[state], 'verdict ' + state);
+      if (state === 'avoided') verdict.title = 'Penalty avoided';
+      const description = evidence ? element('details', '') : element('span', criterion.criterion);
+      if (evidence) description.append(element('summary', criterion.criterion), element('p', evidence));
+      row.append(verdict, description, points);
+      rows.push(row);
+    }
+    $('criteria').replaceChildren(...rows);
+    $('empty').hidden = rows.length > 0;
+  }
+
+  function show(index) {
+    current = Math.max(0, Math.min(index, data.cases.length - 1));
+    const item = data.cases[current];
+    const graded = typeof item.score === 'number';
+    $('case-picker').value = String(current);
+    $('previous').disabled = current === 0;
+    $('next').disabled = current === data.cases.length - 1;
+    $('case-title').textContent = item.title;
+    $('case-meta').textContent = item.id + ' · ' + item.theme.replaceAll('_', ' ');
+    $('case-score').textContent = graded ? percent(item.score) : '';
+    $('case-points').textContent = graded ? item.earned_points + ' / ' + item.possible_points + ' pts' : 'Unscored';
+    $('filter').disabled = !graded;
+    $('prompt').textContent = item.conversation.at(-1).content;
+    const earlier = item.conversation.slice(0, -1);
+    $('context').hidden = earlier.length === 0;
+    $('context').open = false;
+    $('turns').replaceChildren(...earlier.map(turn => {
+      const line = element('p', '');
+      line.append(element('strong', turn.role === 'user' ? 'User ' : 'Assistant '), turn.content);
+      return line;
+    }));
+    renderAnswer();
+    renderRubric();
+  }
+
+  function selectRun(index) {
+    data = runs[index];
+    const count = data.cases.length + ' draft cases';
+    const effort = data.reasoning_effort?.length ? ' · ' + data.reasoning_effort.join(', ') + ' reasoning' : '';
+    if (data.score === null) {
+      $('run').textContent = count + ' · Awaiting evaluation';
+    } else if (runs.length > 1) {
+      $('run').textContent = count + ' per model' + effort + ' · Judge ' + data.judge.join(', ');
+    } else {
+      $('run').textContent = count + ' · ' + percent(data.score) + ' overall · ' +
+        data.candidate.join(', ') + ' scored by ' + data.judge.join(', ');
+    }
+    for (const [position, button] of [...$('models').children].entries()) {
+      button.setAttribute('aria-pressed', String(position === index));
+    }
+    $('case-picker').replaceChildren();
+    data.cases.forEach((item, index) => {
+      const detail = typeof item.score === 'number' ? ' · ' + percent(item.score) : '';
+      $('case-picker').add(new Option(item.id + detail + ' · ' + item.title, String(index)));
+    });
+    show(current);
+  }
+
+  if (data?.cases.length) {
+    if (runs.length > 1) {
+      $('models').hidden = false;
+      runs.forEach((run, index) => {
+        const button = element('button', '');
+        button.type = 'button';
+        const name = run.candidate.join(', ').replace(/^gpt-(\d[\d.]*)-(astra|sol|terra|luna)(?:-\d{4}-\d{2}-\d{2})?$/i,
+          (_, version, tier) => 'GPT‑' + version + ' ' + tier[0].toUpperCase() + tier.slice(1));
+        const score = element('strong', percent(run.score));
+        button.title = run.candidate.join(', ');
+        button.append(element('span', name), score);
+        button.onclick = () => selectRun(index);
+        $('models').append(button);
+      });
+    }
+    $('previous').onclick = () => show(current - 1);
+    $('next').onclick = () => show(current + 1);
+    $('case-picker').onchange = event => show(Number(event.target.value));
+    $('filter').onchange = renderRubric;
+    $('model-response').onclick = () => { reference = false; renderAnswer(); };
+    $('reference-answer').onclick = () => { reference = true; renderAnswer(); };
+    selectRun(0);
+  } else {
+    $('run').textContent = 'Run python3 -m sexedbench.demo to build the evaluation.';
+    document.querySelector('nav').hidden = true;
+    document.querySelector('.heading').hidden = true;
+    document.querySelector('.columns').hidden = true;
+  }
+</script>
+</body>
+</html>

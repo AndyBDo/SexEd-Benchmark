@@ -29,9 +29,12 @@ def chat(args, messages):
     key = os.getenv("SEXEDBENCH_API_KEY")
     if key:
         headers["Authorization"] = f"Bearer {key}"
-    request = Request(endpoint, headers=headers, data=json.dumps({
-        "model": args.model, "messages": messages,
-    }).encode("utf-8"), method="POST")
+    body = {"model": args.model, "messages": messages}
+    if getattr(args, "response_format", None):
+        body["response_format"] = args.response_format
+    if getattr(args, "reasoning_effort", None):
+        body["reasoning_effort"] = args.reasoning_effort
+    request = Request(endpoint, headers=headers, data=json.dumps(body).encode("utf-8"), method="POST")
     try:
         with urlopen(request, timeout=120) as result:
             payload = json.load(result)

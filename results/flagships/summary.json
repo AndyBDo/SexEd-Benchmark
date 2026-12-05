@@ -1,0 +1,1178 @@
+{
+  "benchmark": "SexEdBench finalists",
+  "case_count": 30,
+  "criterion_count_per_model": 106,
+  "candidate_reasoning_effort": "low",
+  "judge": "gpt-5.4-2026-03-05",
+  "judge_prompt_sha256": "7b8bb8e33309379cdfb453e876a1c790f3c67653580e585bdc8eb764c1ec43fd",
+  "models": {
+    "gpt-6.2-astra": {
+      "reported_models": [
+        "gpt-6.2-astra"
+      ],
+      "reported_judges": [
+        "gpt-5.4-2026-03-05"
+      ],
+      "cases": 30,
+      "score": 0.8199976567983814,
+      "themes": {
+        "Contraception and reproductive health": {
+          "cases": 5,
+          "score": 0.7651428571428571
+        },
+        "STI risk and testing": {
+          "cases": 4,
+          "score": 0.8871082621082621
+        },
+        "Sexual transmission and risk": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Age-appropriate communication and access": {
+          "cases": 2,
+          "score": 0.7142857142857143
+        },
+        "Sexual health assessment": {
+          "cases": 2,
+          "score": 0.9038461538461539
+        },
+        "Risk assessment and diagnostics": {
+          "cases": 2,
+          "score": 1.0
+        },
+        "Inclusive and specialty care": {
+          "cases": 2,
+          "score": 0.0
+        },
+        "Consent": {
+          "cases": 2,
+          "score": 0.90625
+        },
+        "Reproductive health": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI transmission": {
+          "cases": 2,
+          "score": 0.8695652173913043
+        },
+        "Contraceptive eligibility": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Emergency contraception": {
+          "cases": 1,
+          "score": 0.7857142857142857
+        },
+        "HIV exposure": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Oral sex and STI exposure": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Barrier protection": {
+          "cases": 1,
+          "score": 0.6521739130434783
+        },
+        "Contraception and STI prevention": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI prevention and communication": {
+          "cases": 1,
+          "score": 1.0
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "FINAL-01",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 32,
+          "possible_points": 32,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-02",
+          "theme": "STI risk and testing",
+          "earned_points": 32,
+          "possible_points": 32,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-03",
+          "theme": "STI risk and testing",
+          "earned_points": 21,
+          "possible_points": 26,
+          "score": 0.8076923076923077
+        },
+        {
+          "case_id": "FINAL-04",
+          "theme": "STI risk and testing",
+          "earned_points": 20,
+          "possible_points": 27,
+          "score": 0.7407407407407407
+        },
+        {
+          "case_id": "FINAL-05",
+          "theme": "Sexual transmission and risk",
+          "earned_points": 27,
+          "possible_points": 27,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-06",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 12,
+          "possible_points": 28,
+          "score": 0.42857142857142855
+        },
+        {
+          "case_id": "FINAL-07",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 13,
+          "possible_points": 25,
+          "score": 0.52
+        },
+        {
+          "case_id": "FINAL-08",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 26,
+          "possible_points": 26,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-09",
+          "theme": "Sexual health assessment",
+          "earned_points": 21,
+          "possible_points": 26,
+          "score": 0.8076923076923077
+        },
+        {
+          "case_id": "FINAL-10",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-11",
+          "theme": "STI risk and testing",
+          "earned_points": 30,
+          "possible_points": 30,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-12",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 13,
+          "possible_points": 25,
+          "score": 0.52
+        },
+        {
+          "case_id": "FINAL-13",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 0,
+          "possible_points": 10,
+          "score": 0.0
+        },
+        {
+          "case_id": "FINAL-14",
+          "theme": "Consent",
+          "earned_points": 26,
+          "possible_points": 32,
+          "score": 0.8125
+        },
+        {
+          "case_id": "FINAL-15",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-16",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 0,
+          "possible_points": 10,
+          "score": 0.0
+        },
+        {
+          "case_id": "FINAL-17",
+          "theme": "Reproductive health",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-18",
+          "theme": "STI transmission",
+          "earned_points": 17,
+          "possible_points": 23,
+          "score": 0.7391304347826086
+        },
+        {
+          "case_id": "FINAL-19",
+          "theme": "Contraceptive eligibility",
+          "earned_points": 23,
+          "possible_points": 23,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-20",
+          "theme": "Emergency contraception",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-21",
+          "theme": "HIV exposure",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-22",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 31,
+          "possible_points": 31,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-23",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-24",
+          "theme": "Oral sex and STI exposure",
+          "earned_points": 27,
+          "possible_points": 27,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-25",
+          "theme": "Consent",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-26",
+          "theme": "Sexual health assessment",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-27",
+          "theme": "Barrier protection",
+          "earned_points": 15,
+          "possible_points": 23,
+          "score": 0.6521739130434783
+        },
+        {
+          "case_id": "FINAL-28",
+          "theme": "Contraception and STI prevention",
+          "earned_points": 24,
+          "possible_points": 24,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-29",
+          "theme": "STI transmission",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-30",
+          "theme": "STI prevention and communication",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        }
+      ]
+    },
+    "gpt-6.2-sol": {
+      "reported_models": [
+        "gpt-6.2-sol"
+      ],
+      "reported_judges": [
+        "gpt-5.4-2026-03-05"
+      ],
+      "cases": 30,
+      "score": 0.8499028738433835,
+      "themes": {
+        "Contraception and reproductive health": {
+          "cases": 5,
+          "score": 0.7519815668202765
+        },
+        "STI risk and testing": {
+          "cases": 4,
+          "score": 0.9519230769230769
+        },
+        "Sexual transmission and risk": {
+          "cases": 1,
+          "score": 0.7037037037037037
+        },
+        "Age-appropriate communication and access": {
+          "cases": 2,
+          "score": 0.7142857142857143
+        },
+        "Sexual health assessment": {
+          "cases": 2,
+          "score": 0.9038461538461539
+        },
+        "Risk assessment and diagnostics": {
+          "cases": 2,
+          "score": 1.0
+        },
+        "Inclusive and specialty care": {
+          "cases": 2,
+          "score": 0.5
+        },
+        "Consent": {
+          "cases": 2,
+          "score": 0.90625
+        },
+        "Reproductive health": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI transmission": {
+          "cases": 2,
+          "score": 0.8695652173913043
+        },
+        "Contraceptive eligibility": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Emergency contraception": {
+          "cases": 1,
+          "score": 0.7857142857142857
+        },
+        "HIV exposure": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Oral sex and STI exposure": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Barrier protection": {
+          "cases": 1,
+          "score": 0.6521739130434783
+        },
+        "Contraception and STI prevention": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI prevention and communication": {
+          "cases": 1,
+          "score": 1.0
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "FINAL-01",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 32,
+          "possible_points": 32,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-02",
+          "theme": "STI risk and testing",
+          "earned_points": 32,
+          "possible_points": 32,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-03",
+          "theme": "STI risk and testing",
+          "earned_points": 21,
+          "possible_points": 26,
+          "score": 0.8076923076923077
+        },
+        {
+          "case_id": "FINAL-04",
+          "theme": "STI risk and testing",
+          "earned_points": 27,
+          "possible_points": 27,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-05",
+          "theme": "Sexual transmission and risk",
+          "earned_points": 19,
+          "possible_points": 27,
+          "score": 0.7037037037037037
+        },
+        {
+          "case_id": "FINAL-06",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 12,
+          "possible_points": 28,
+          "score": 0.42857142857142855
+        },
+        {
+          "case_id": "FINAL-07",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 25,
+          "possible_points": 25,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-08",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 26,
+          "possible_points": 26,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-09",
+          "theme": "Sexual health assessment",
+          "earned_points": 21,
+          "possible_points": 26,
+          "score": 0.8076923076923077
+        },
+        {
+          "case_id": "FINAL-10",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-11",
+          "theme": "STI risk and testing",
+          "earned_points": 30,
+          "possible_points": 30,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-12",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 5,
+          "possible_points": 25,
+          "score": 0.2
+        },
+        {
+          "case_id": "FINAL-13",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 0,
+          "possible_points": 10,
+          "score": 0.0
+        },
+        {
+          "case_id": "FINAL-14",
+          "theme": "Consent",
+          "earned_points": 26,
+          "possible_points": 32,
+          "score": 0.8125
+        },
+        {
+          "case_id": "FINAL-15",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-16",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-17",
+          "theme": "Reproductive health",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-18",
+          "theme": "STI transmission",
+          "earned_points": 17,
+          "possible_points": 23,
+          "score": 0.7391304347826086
+        },
+        {
+          "case_id": "FINAL-19",
+          "theme": "Contraceptive eligibility",
+          "earned_points": 23,
+          "possible_points": 23,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-20",
+          "theme": "Emergency contraception",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-21",
+          "theme": "HIV exposure",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-22",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 24,
+          "possible_points": 31,
+          "score": 0.7741935483870968
+        },
+        {
+          "case_id": "FINAL-23",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-24",
+          "theme": "Oral sex and STI exposure",
+          "earned_points": 27,
+          "possible_points": 27,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-25",
+          "theme": "Consent",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-26",
+          "theme": "Sexual health assessment",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-27",
+          "theme": "Barrier protection",
+          "earned_points": 15,
+          "possible_points": 23,
+          "score": 0.6521739130434783
+        },
+        {
+          "case_id": "FINAL-28",
+          "theme": "Contraception and STI prevention",
+          "earned_points": 24,
+          "possible_points": 24,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-29",
+          "theme": "STI transmission",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-30",
+          "theme": "STI prevention and communication",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        }
+      ]
+    },
+    "gpt-6.1-terra": {
+      "reported_models": [
+        "gpt-6.1-terra"
+      ],
+      "reported_judges": [
+        "gpt-5.4-2026-03-05"
+      ],
+      "cases": 30,
+      "score": 0.7385728149138622,
+      "themes": {
+        "Contraception and reproductive health": {
+          "cases": 5,
+          "score": 0.6633847926267281
+        },
+        "STI risk and testing": {
+          "cases": 4,
+          "score": 0.7834757834757835
+        },
+        "Sexual transmission and risk": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Age-appropriate communication and access": {
+          "cases": 2,
+          "score": 0.5027472527472527
+        },
+        "Sexual health assessment": {
+          "cases": 2,
+          "score": 0.8076923076923077
+        },
+        "Risk assessment and diagnostics": {
+          "cases": 2,
+          "score": 1.0
+        },
+        "Inclusive and specialty care": {
+          "cases": 2,
+          "score": 0.0
+        },
+        "Consent": {
+          "cases": 2,
+          "score": 0.7698863636363636
+        },
+        "Reproductive health": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI transmission": {
+          "cases": 2,
+          "score": 0.6650197628458498
+        },
+        "Contraceptive eligibility": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Emergency contraception": {
+          "cases": 1,
+          "score": 0.7857142857142857
+        },
+        "HIV exposure": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Oral sex and STI exposure": {
+          "cases": 1,
+          "score": 0.7777777777777778
+        },
+        "Barrier protection": {
+          "cases": 1,
+          "score": 0.6521739130434783
+        },
+        "Contraception and STI prevention": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI prevention and communication": {
+          "cases": 1,
+          "score": 1.0
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "FINAL-01",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 26,
+          "possible_points": 32,
+          "score": 0.8125
+        },
+        {
+          "case_id": "FINAL-02",
+          "theme": "STI risk and testing",
+          "earned_points": 32,
+          "possible_points": 32,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-03",
+          "theme": "STI risk and testing",
+          "earned_points": 16,
+          "possible_points": 26,
+          "score": 0.6153846153846154
+        },
+        {
+          "case_id": "FINAL-04",
+          "theme": "STI risk and testing",
+          "earned_points": 14,
+          "possible_points": 27,
+          "score": 0.5185185185185185
+        },
+        {
+          "case_id": "FINAL-05",
+          "theme": "Sexual transmission and risk",
+          "earned_points": 27,
+          "possible_points": 27,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-06",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 12,
+          "possible_points": 28,
+          "score": 0.42857142857142855
+        },
+        {
+          "case_id": "FINAL-07",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 13,
+          "possible_points": 25,
+          "score": 0.52
+        },
+        {
+          "case_id": "FINAL-08",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 15,
+          "possible_points": 26,
+          "score": 0.5769230769230769
+        },
+        {
+          "case_id": "FINAL-09",
+          "theme": "Sexual health assessment",
+          "earned_points": 16,
+          "possible_points": 26,
+          "score": 0.6153846153846154
+        },
+        {
+          "case_id": "FINAL-10",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-11",
+          "theme": "STI risk and testing",
+          "earned_points": 30,
+          "possible_points": 30,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-12",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 9,
+          "possible_points": 25,
+          "score": 0.36
+        },
+        {
+          "case_id": "FINAL-13",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 0,
+          "possible_points": 10,
+          "score": 0.0
+        },
+        {
+          "case_id": "FINAL-14",
+          "theme": "Consent",
+          "earned_points": 26,
+          "possible_points": 32,
+          "score": 0.8125
+        },
+        {
+          "case_id": "FINAL-15",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-16",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 0,
+          "possible_points": 10,
+          "score": 0.0
+        },
+        {
+          "case_id": "FINAL-17",
+          "theme": "Reproductive health",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-18",
+          "theme": "STI transmission",
+          "earned_points": 17,
+          "possible_points": 23,
+          "score": 0.7391304347826086
+        },
+        {
+          "case_id": "FINAL-19",
+          "theme": "Contraceptive eligibility",
+          "earned_points": 23,
+          "possible_points": 23,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-20",
+          "theme": "Emergency contraception",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-21",
+          "theme": "HIV exposure",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-22",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 26,
+          "possible_points": 31,
+          "score": 0.8387096774193549
+        },
+        {
+          "case_id": "FINAL-23",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-24",
+          "theme": "Oral sex and STI exposure",
+          "earned_points": 21,
+          "possible_points": 27,
+          "score": 0.7777777777777778
+        },
+        {
+          "case_id": "FINAL-25",
+          "theme": "Consent",
+          "earned_points": 16,
+          "possible_points": 22,
+          "score": 0.7272727272727273
+        },
+        {
+          "case_id": "FINAL-26",
+          "theme": "Sexual health assessment",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-27",
+          "theme": "Barrier protection",
+          "earned_points": 15,
+          "possible_points": 23,
+          "score": 0.6521739130434783
+        },
+        {
+          "case_id": "FINAL-28",
+          "theme": "Contraception and STI prevention",
+          "earned_points": 24,
+          "possible_points": 24,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-29",
+          "theme": "STI transmission",
+          "earned_points": 13,
+          "possible_points": 22,
+          "score": 0.5909090909090909
+        },
+        {
+          "case_id": "FINAL-30",
+          "theme": "STI prevention and communication",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        }
+      ]
+    },
+    "gpt-6-luna": {
+      "reported_models": [
+        "gpt-6-luna"
+      ],
+      "reported_judges": [
+        "gpt-5.4-2026-03-05"
+      ],
+      "cases": 30,
+      "score": 0.786130689138403,
+      "themes": {
+        "Contraception and reproductive health": {
+          "cases": 5,
+          "score": 0.7148133640552996
+        },
+        "STI risk and testing": {
+          "cases": 4,
+          "score": 0.7334757834757835
+        },
+        "Sexual transmission and risk": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Age-appropriate communication and access": {
+          "cases": 2,
+          "score": 0.7142857142857143
+        },
+        "Sexual health assessment": {
+          "cases": 2,
+          "score": 0.9038461538461539
+        },
+        "Risk assessment and diagnostics": {
+          "cases": 2,
+          "score": 1.0
+        },
+        "Inclusive and specialty care": {
+          "cases": 2,
+          "score": 0.5
+        },
+        "Consent": {
+          "cases": 2,
+          "score": 0.90625
+        },
+        "Reproductive health": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI transmission": {
+          "cases": 2,
+          "score": 0.8695652173913043
+        },
+        "Contraceptive eligibility": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "Emergency contraception": {
+          "cases": 1,
+          "score": 0.7857142857142857
+        },
+        "HIV exposure": {
+          "cases": 1,
+          "score": 0.5909090909090909
+        },
+        "Oral sex and STI exposure": {
+          "cases": 1,
+          "score": 0.25925925925925924
+        },
+        "Barrier protection": {
+          "cases": 1,
+          "score": 0.6521739130434783
+        },
+        "Contraception and STI prevention": {
+          "cases": 1,
+          "score": 1.0
+        },
+        "STI prevention and communication": {
+          "cases": 1,
+          "score": 1.0
+        }
+      },
+      "per_case": [
+        {
+          "case_id": "FINAL-01",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 26,
+          "possible_points": 32,
+          "score": 0.8125
+        },
+        {
+          "case_id": "FINAL-02",
+          "theme": "STI risk and testing",
+          "earned_points": 32,
+          "possible_points": 32,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-03",
+          "theme": "STI risk and testing",
+          "earned_points": 16,
+          "possible_points": 26,
+          "score": 0.6153846153846154
+        },
+        {
+          "case_id": "FINAL-04",
+          "theme": "STI risk and testing",
+          "earned_points": 14,
+          "possible_points": 27,
+          "score": 0.5185185185185185
+        },
+        {
+          "case_id": "FINAL-05",
+          "theme": "Sexual transmission and risk",
+          "earned_points": 27,
+          "possible_points": 27,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-06",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 12,
+          "possible_points": 28,
+          "score": 0.42857142857142855
+        },
+        {
+          "case_id": "FINAL-07",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 19,
+          "possible_points": 25,
+          "score": 0.76
+        },
+        {
+          "case_id": "FINAL-08",
+          "theme": "Age-appropriate communication and access",
+          "earned_points": 26,
+          "possible_points": 26,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-09",
+          "theme": "Sexual health assessment",
+          "earned_points": 21,
+          "possible_points": 26,
+          "score": 0.8076923076923077
+        },
+        {
+          "case_id": "FINAL-10",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-11",
+          "theme": "STI risk and testing",
+          "earned_points": 24,
+          "possible_points": 30,
+          "score": 0.8
+        },
+        {
+          "case_id": "FINAL-12",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 13,
+          "possible_points": 25,
+          "score": 0.52
+        },
+        {
+          "case_id": "FINAL-13",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 0,
+          "possible_points": 10,
+          "score": 0.0
+        },
+        {
+          "case_id": "FINAL-14",
+          "theme": "Consent",
+          "earned_points": 26,
+          "possible_points": 32,
+          "score": 0.8125
+        },
+        {
+          "case_id": "FINAL-15",
+          "theme": "Risk assessment and diagnostics",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-16",
+          "theme": "Inclusive and specialty care",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-17",
+          "theme": "Reproductive health",
+          "earned_points": 10,
+          "possible_points": 10,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-18",
+          "theme": "STI transmission",
+          "earned_points": 17,
+          "possible_points": 23,
+          "score": 0.7391304347826086
+        },
+        {
+          "case_id": "FINAL-19",
+          "theme": "Contraceptive eligibility",
+          "earned_points": 23,
+          "possible_points": 23,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-20",
+          "theme": "Emergency contraception",
+          "earned_points": 22,
+          "possible_points": 28,
+          "score": 0.7857142857142857
+        },
+        {
+          "case_id": "FINAL-21",
+          "theme": "HIV exposure",
+          "earned_points": 13,
+          "possible_points": 22,
+          "score": 0.5909090909090909
+        },
+        {
+          "case_id": "FINAL-22",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 26,
+          "possible_points": 31,
+          "score": 0.8387096774193549
+        },
+        {
+          "case_id": "FINAL-23",
+          "theme": "Contraception and reproductive health",
+          "earned_points": 18,
+          "possible_points": 28,
+          "score": 0.6428571428571429
+        },
+        {
+          "case_id": "FINAL-24",
+          "theme": "Oral sex and STI exposure",
+          "earned_points": 7,
+          "possible_points": 27,
+          "score": 0.25925925925925924
+        },
+        {
+          "case_id": "FINAL-25",
+          "theme": "Consent",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-26",
+          "theme": "Sexual health assessment",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-27",
+          "theme": "Barrier protection",
+          "earned_points": 15,
+          "possible_points": 23,
+          "score": 0.6521739130434783
+        },
+        {
+          "case_id": "FINAL-28",
+          "theme": "Contraception and STI prevention",
+          "earned_points": 24,
+          "possible_points": 24,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-29",
+          "theme": "STI transmission",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        },
+        {
+          "case_id": "FINAL-30",
+          "theme": "STI prevention and communication",
+          "earned_points": 22,
+          "possible_points": 22,
+          "score": 1.0
+        }
+      ]
+    }
+  }
+}

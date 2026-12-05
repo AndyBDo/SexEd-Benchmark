@@ -33,6 +33,14 @@ The normalized case score is `max(0, signed points earned) / total positive poin
 
 Use Python 3.9 or newer from the repository root. The local commands use the standard library.
 
+For the demo, run `python3 -m sexedbench.demo` with `OPENAI_API_KEY` set. It generates answers and judges all 30 finalists with separate OpenAI models, then writes a self-contained HTML viewer to `.context/artifacts/sexedbench-evaluation/index.html`. Open that file directly in a browser. The viewer shows the prompt, candidate and reference answers, weighted results, and judge evidence. Rerun the same command to resume completed work, or use a new `--run-dir` for a separate run. Use `--candidate` and `--judge` to choose model IDs.
+
+Use `python3 -m sexedbench.demo --preview --output .context/evaluation-preview.html` to browse the cases and rubrics without calling the API.
+
+Add `--flagships` to compare GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, and GPT-6 Luna. Each answers the same 30 cases at low reasoning effort with a shared judge. The viewer keeps the selected case when you switch models. Comparison checkpoints are stored in `.context/evaluation-flagships`.
+
+The [flagship evaluation results](results/flagships/) include a self-contained [HTML viewer](results/flagships/index.html), [scores](results/flagships/summary.json), and the response and judge JSONL files for each model. Download the HTML and open it directly in a browser.
+
 ```sh
 python3 -m sexedbench validate
 python3 -m sexedbench --include-drafts packet \
