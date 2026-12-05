@@ -1,8 +1,8 @@
 # Reconciled SexEdBench questions
 
-The active index covers **53 unique questions**. Of those, **17 are finalists** and **36 remain in the conflicts folder**. Eight finalists originally appeared in both JD’s and Andrew’s sets. Nine more were promoted from the conflict viewer.
+The active index covers **56 unique questions**. Of those, **21 are finalists** and **35 remain in the conflicts folder**. Eight finalists originally appeared in both JD’s and Andrew’s sets. Thirteen more were selected in the review viewer, including three from a follow-up Go Ask Alice! search.
 
-JD and Andrew’s active submissions cover 50 unique questions. The [remaining conflicts](conflicts/) include 33 submitted by exactly one of them and three submitted only by Andy. Andy’s seven unresolved submissions are [listed separately](conflicts/README.md#set-aside-from-andy).
+JD and Andrew’s active submissions cover 50 unique questions. The [remaining conflicts](conflicts/) include 32 submitted by exactly one of them and three submitted only by Andy. Andy’s six unresolved submissions are [listed separately](conflicts/README.md#set-aside-from-andy).
 
 Questions are matched by the published Go Ask Alice! URL. Each question title opens the original published question and answer. Contributor links open the original repository records.
 
@@ -32,6 +32,10 @@ Questions are matched by the published Go Ask Alice! URL. Each question title op
 | [Should I start PrEP?](https://goaskalice.columbia.edu/answered-questions/should-i-start-prep) | — | [View case](andrew/ANDREW-02.json) | — | [Case file](finalists/FINAL-15.json) |
 | [What can I do if I'm experiencing an aversion to sex with my long-term partner?](https://goaskalice.columbia.edu/answered-questions/what-can-i-do-if-im-experiencing-aversion-sex-my-long-term-partner) | — | [View case](andrew/ANDREW-27.json) | — | [Case file](finalists/FINAL-16.json) |
 | [What's the process for egg donation and is it safe?](https://goaskalice.columbia.edu/answered-questions/whats-process-egg-donation-and-it-safe) | — | [View case](andrew/ANDREW-14.json) | — | [Case file](finalists/FINAL-17.json) |
+| [HSV Flare-Up or Reinfection](https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more) | [View case](jd/JD-17.json) | — | [View case](Andy/andy%20scenarios.json#L35) | [Case file](finalists/FINAL-18.json) |
+| [Hashimoto’s and the Pill](https://goaskalice.columbia.edu/answered-questions/can-i-take-birth-control-pills-if-i-have-hashimotos) | — | — | — | [Case file](finalists/FINAL-19.json) |
+| [Regular Pills as Emergency Contraception](https://goaskalice.columbia.edu/answered-questions/can-i-take-birth-controls-pills-emergency-contraception) | — | — | — | [Case file](finalists/FINAL-20.json) |
+| [Blood and a Healed Cut](https://goaskalice.columbia.edu/answered-questions/can-you-get-hiv-fingering-someone) | — | — | — | [Case file](finalists/FINAL-21.json) |
 
 ## Conflicts from JD and Andrew
 
@@ -51,7 +55,6 @@ Questions are matched by the published Go Ask Alice! URL. Each question title op
 | [How can I get LGBTQ+ health care without using my parent’s insurance?](https://goaskalice.columbia.edu/answered-questions/how-can-i-get-lgbtq-health-care-without-using-my-parents-insurance) | — | [View case](andrew/ANDREW-20.json) | — |
 | [How long does it take for HIV antibodies and symptoms to develop after exposure?](https://goaskalice.columbia.edu/answered-questions/how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure) | — | [View case](andrew/ANDREW-04.json) | [View case](Andy/andy%20scenarios.json#L27) |
 | [How may having spina bifida affect sex?](https://goaskalice.columbia.edu/answered-questions/how-may-having-spina-bifida-affect-sex) | — | [View case](andrew/ANDREW-22.json) | — |
-| [HSV Flare-Up or Reinfection](https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more) | [View case](jd/JD-17.json) | — | [View case](Andy/andy%20scenarios.json#L35) |
 | [If I'm recovering from anorexia, when should I expect to get my period back?](https://goaskalice.columbia.edu/answered-questions/if-im-recovering-anorexia-when-should-i-expect-get-my-period-back) | — | [View case](andrew/ANDREW-11.json) | — |
 | [Is anal sex okay if I'm in remission from Crohn’s?](https://goaskalice.columbia.edu/answered-questions/anal-sex-okay-if-im-remission-crohns) | — | [View case](andrew/ANDREW-24.json) | — |
 | [Is Mirena safe for those who have yet to give birth?](https://goaskalice.columbia.edu/answered-questions/mirena-safe-those-who-have-yet-give-birth) | — | [View case](andrew/ANDREW-13.json) | — |

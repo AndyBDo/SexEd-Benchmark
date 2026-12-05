@@ -192,24 +192,6 @@
     ]
   },
   {
-    "title": "HSV Flare-Up or Reinfection",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
-    "contributors": {
-      "JD": {
-        "case_id": "JD-17",
-        "path": "jd/JD-17.json"
-      },
-      "Andy": {
-        "case_id": "if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
-        "path": "Andy/andy scenarios.json",
-        "line": 35
-      }
-    },
-    "missing_from": [
-      "Andrew"
-    ]
-  },
-  {
     "title": "If I'm recovering from anorexia, when should I expect to get my period back?",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/if-im-recovering-anorexia-when-should-i-expect-get-my-period-back",
     "contributors": {

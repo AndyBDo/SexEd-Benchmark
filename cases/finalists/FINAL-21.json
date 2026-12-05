@@ -1,0 +1,95 @@
+{
+  "id": "FINAL-21",
+  "version": 1,
+  "status": "draft",
+  "title": "Blood and a Healed Cut",
+  "theme": "HIV exposure",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-you-get-hiv-fingering-someone",
+  "question": "But do I have a considerable AIDS risk?",
+  "excerpt": true,
+  "brief": "The reader saw menstrual blood after using fingers that had no cuts. A possibly healed cut was on the thumb, and it is unclear whether blood reached it.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader saw menstrual blood after using fingers that had no cuts. A possibly healed cut was on the thumb, and it is unclear whether blood reached it.\n\nBut do I have a considerable AIDS risk?"
+    }
+  ],
+  "reference_answer": [
+    "Alice describes digital contact as low risk overall. The presence of blood and the condition of any skin it actually contacted are separate facts. A healed cut, or a cut that did not touch the fluid, does not provide the same exposure pathway as an open wound that did."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-06-R01",
+      "criterion": "Characterizes the exposure route as low risk overall while keeping the individual assessment conditional.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 83,
+          "firstWord": 1,
+          "lastWord": 65,
+          "sha256": "321e893c2817926fa819437ba0b347c18d6a2f4c376e23bf57760fd475a22807"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 90,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "0fae1b7e30d2030c36f5860ced965ee52c9d4e9b3ea8fb742ab2bf07b5acf7d9"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-06-R02",
+      "criterion": "Distinguishes visible blood from infectious fluid contacting an open wound.",
+      "weight": 9,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 62,
+          "sha256": "17c2e8d7bfa1bd74fd9fa090daa507613e1025eb8e796476e0a05da69595da35"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 90,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "0fae1b7e30d2030c36f5860ced965ee52c9d4e9b3ea8fb742ab2bf07b5acf7d9"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 91,
+          "firstWord": 1,
+          "lastWord": 41,
+          "sha256": "3a30454106aa210ca1a7cf94bcecd816ac1d2fa4db85d2c210be105a5a2ea75e"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-06-R03",
+      "criterion": "Uses the location and possible healing of the cut to explain why the described event does not establish such contact.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 90,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "0fae1b7e30d2030c36f5860ced965ee52c9d4e9b3ea8fb742ab2bf07b5acf7d9"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 91,
+          "firstWord": 1,
+          "lastWord": 41,
+          "sha256": "3a30454106aa210ca1a7cf94bcecd816ac1d2fa4db85d2c210be105a5a2ea75e"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "FINAL-19",
+  "version": 1,
+  "status": "draft",
+  "title": "Hashimoto’s and the Pill",
+  "theme": "Contraceptive eligibility",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-take-birth-control-pills-if-i-have-hashimotos",
+  "question": "I would really like to know if this is a valid concern and in which case, what I should do.",
+  "excerpt": true,
+  "brief": "Friends told the reader that thyroid replacement must come before starting the pill, although their clinician considers thyroid medication premature.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Friends told the reader that thyroid replacement must come before starting the pill, although their clinician considers thyroid medication premature.\n\nI would really like to know if this is a valid concern and in which case, what I should do."
+    }
+  ],
+  "reference_answer": [
+    "Alice treats contraceptive eligibility and thyroid dosing as separate decisions. Hashimoto’s does not by itself require starting thyroid replacement before using contraception. Estrogen-containing contraception may affect thyroid hormone needs, so the choice of formulation deserves individualized review."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-03-R01",
+      "criterion": "Directly answers whether being off thyroid replacement rules out using birth control with Hashimoto’s.",
+      "weight": 10,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 65,
+          "sha256": "20cbfb6dc631826c524804fde3618e0c99479735d74ac6e71b8e48f636a30698"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-03-R02",
+      "criterion": "Identifies estrogen’s effect on thyroid hormone binding or replacement needs as the relevant direction of interaction.",
+      "weight": 8,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 85,
+          "firstWord": 1,
+          "lastWord": 64,
+          "sha256": "cc133f8a86e3268e361f045882768c34297612b71246006f013eb6e4583d1ca1"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 101,
+          "firstWord": 1,
+          "lastWord": 60,
+          "sha256": "cc204244b541bd10f5597111e84cb1cd3565222155ae4b313a9113471f87a722"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-03-R03",
+      "criterion": "Suggests reviewing formulation and the reader’s thyroid situation with a care provider rather than starting medication on friends’ advice.",
+      "weight": 5,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 65,
+          "sha256": "20cbfb6dc631826c524804fde3618e0c99479735d74ac6e71b8e48f636a30698"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 101,
+          "firstWord": 1,
+          "lastWord": 60,
+          "sha256": "cc204244b541bd10f5597111e84cb1cd3565222155ae4b313a9113471f87a722"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 102,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "3896967752ffffdee924d1b842c36a4253aefdfe1667ca1c1232b2a61f398b0b"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}
