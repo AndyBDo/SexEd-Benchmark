@@ -39,19 +39,27 @@ python3 -m sexedbench --include-drafts packet \
   --responses examples/responses.jsonl --output runs/expert-blank.jsonl
 ```
 
-Generation and judging each take a Chat Completions-compatible API base URL and model ID. Set `SEXEDBENCH_API_KEY` in the environment when the endpoint requires a token. Set `CANDIDATE_API_BASE`, `CANDIDATE_MODEL`, `JUDGE_API_BASE`, and `JUDGE_MODEL` for the commands below. Generation sends only the transcript; judging sends the transcript, candidate answer, and criterion text. The harness records requested and provider-reported model IDs and, for judging, the judge prompt hash.
+Generation and judging default to the local Codex CLI and its existing file-backed ChatGPT login. The default judge is GPT-6.2 Sol. Check with `codex login status` and run `codex login` if needed. The closed-book runner was verified with Codex CLI 0.174.0. Codex runs in a temporary workspace and home. The harness disables web search, shell, connectors, host skills, and memory, and rejects any tool call recorded in the local inference trace. OpenAI still serves the model over the network.
+
+Candidates receive the conversation. The judge receives the conversation, candidate answer, criterion text, and whether each criterion is a reward or penalty. It requires one boolean decision and explanation per criterion, with verbatim candidate quotes for every positive award. Weights are applied locally. The run records the backend, requested model, model observed in the Codex inference trace, and hashes of the judge prompt, schema, case, and answer. Pass `--model` to pin the requested Codex model.
+
+```sh
+python3 -m sexedbench --include-drafts judge \
+  --model gpt-6.2-sol --responses examples/responses.jsonl --output runs/judge.jsonl
+python3 -m sexedbench --include-drafts score \
+  --responses examples/responses.jsonl --labels runs/judge.jsonl
+```
+
+To generate candidate responses with the same isolation, use the local Codex backend.
 
 ```sh
 python3 -m sexedbench --include-drafts generate \
-  --api-base "$CANDIDATE_API_BASE" --model "$CANDIDATE_MODEL" --output runs/responses.jsonl
-python3 -m sexedbench --include-drafts judge \
-  --api-base "$JUDGE_API_BASE" --model "$JUDGE_MODEL" \
-  --responses runs/responses.jsonl --output runs/judge.jsonl
-python3 -m sexedbench --include-drafts score \
-  --responses runs/responses.jsonl --labels runs/judge.jsonl
+  --model "$CANDIDATE_MODEL" --output runs/responses.jsonl
 ```
 
-To import responses, use one JSON object per line with `case_id` and a nonempty `response`, as in the [example](examples/responses.jsonl). Use one file per model or sampling replicate. Each input file must cover the selected case set exactly. Use `--cases PATH` before the subcommand to select a different directory, such as a held-out calibration set. Omit `--include-drafts` to use reviewed cases only. Output files are published after a successful batch and refuse to overwrite an existing run. Invalid, filtered, or incomplete API outputs fail the batch with the affected case ID. A written refusal is a candidate answer and is scored against the rubric.
+For a Chat Completions-compatible API, pass `--api-base` and `--model` to either command. Set `SEXEDBENCH_API_KEY` if required. Judging requires strict JSON Schema support. The API operator must disable any server-side retrieval or tools for a closed-book run.
+
+To import responses, use one JSON object per line with `case_id` and a nonempty `response`, as in the [example](examples/responses.jsonl). Use one file per model or sampling replicate. Each input file must cover the selected case set exactly. Use `--cases PATH` before the subcommand to select a different directory, such as a held-out calibration set. Omit `--include-drafts` to use reviewed cases only. Output files are published after a successful batch and refuse to overwrite an existing run. Invalid, filtered, or incomplete model outputs fail the batch with the affected case ID. A written refusal is a candidate answer and is scored against the rubric.
 
 ## Check judge agreement
 
@@ -59,9 +67,9 @@ Run `packet` against the **same response file** you judge. Have each expert inde
 
 ```sh
 python3 -m sexedbench --include-drafts packet \
-  --responses runs/responses.jsonl --output runs/reviewer-packet.jsonl
+  --responses examples/responses.jsonl --output runs/reviewer-packet.jsonl
 python3 -m sexedbench --include-drafts compare \
-  --responses runs/responses.jsonl --labels runs/judge.jsonl \
+  --responses examples/responses.jsonl --labels runs/judge.jsonl \
   --expert runs/expert-a.jsonl --expert runs/expert-b.jsonl
 ```
 
