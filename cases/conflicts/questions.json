@@ -1,0 +1,802 @@
+[
+  {
+    "title": "Conflicting HIV Test Results",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-did-i-get-false-positive-hiv-test",
+    "contributors": {
+      "Andy": {
+        "case_id": "why-did-i-get-false-positive-hiv-test",
+        "path": "Andy/andy scenarios.json",
+        "line": 51
+      },
+      "JD": {
+        "case_id": "JD-22",
+        "path": "jd/JD-22.json"
+      }
+    },
+    "missing_from": [
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Family History and Contraception",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/do-birth-control-pills-cause-breast-cancer",
+    "contributors": {
+      "Andy": {
+        "case_id": "do-birth-control-pills-cause-breast-cancer",
+        "path": "Andy/andy scenarios.json",
+        "line": 11
+      },
+      "JD": {
+        "case_id": "JD-30",
+        "path": "jd/JD-30.json"
+      }
+    },
+    "missing_from": [
+      "Andrew"
+    ]
+  },
+  {
+    "title": "High-Risk HPV, Normal Pap",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-my-chances-getting-cancer-if-i-have-high-risk-hpv",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-03",
+        "path": "andrew/ANDREW-03.json"
+      },
+      "JD": {
+        "case_id": "JD-16",
+        "path": "jd/JD-16.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "Home HIV Testing",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-effective-are-home-hiv-testing-kits",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-01",
+        "path": "andrew/ANDREW-01.json"
+      },
+      "JD": {
+        "case_id": "JD-21",
+        "path": "jd/JD-21.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "How long does it take for HIV antibodies and symptoms to develop after exposure?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure",
+    "contributors": {
+      "Andy": {
+        "case_id": "how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure",
+        "path": "Andy/andy scenarios.json",
+        "line": 27
+      },
+      "Andrew": {
+        "case_id": "ANDREW-04",
+        "path": "andrew/ANDREW-04.json"
+      }
+    },
+    "missing_from": [
+      "JD"
+    ]
+  },
+  {
+    "title": "HSV Flare-Up or Reinfection",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
+    "contributors": {
+      "Andy": {
+        "case_id": "if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
+        "path": "Andy/andy scenarios.json",
+        "line": 35
+      },
+      "JD": {
+        "case_id": "JD-17",
+        "path": "jd/JD-17.json"
+      }
+    },
+    "missing_from": [
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Intimacy With Limited Mobility",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-sexual-positions-people-disabilities-can-try",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-23",
+        "path": "andrew/ANDREW-23.json"
+      },
+      "JD": {
+        "case_id": "JD-29",
+        "path": "jd/JD-29.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "Mpox and Sexual Contact",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-mpox-being-spoken-about-if-its-gay-std",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-28",
+        "path": "andrew/ANDREW-28.json"
+      },
+      "JD": {
+        "case_id": "JD-25",
+        "path": "jd/JD-25.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "Private Sexual Health Care",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-can-i-visit-gyno-without-my-parents-finding-out-ive-had-sex",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-19",
+        "path": "andrew/ANDREW-19.json"
+      },
+      "JD": {
+        "case_id": "JD-26",
+        "path": "jd/JD-26.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "Recurring STI Symptoms",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-do-i-keep-getting-trichomoniasis",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-05",
+        "path": "andrew/ANDREW-05.json"
+      },
+      "JD": {
+        "case_id": "JD-23",
+        "path": "jd/JD-23.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "Valtrex and New Exposure",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
+    "contributors": {
+      "Andy": {
+        "case_id": "will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
+        "path": "Andy/andy scenarios.json",
+        "line": 67
+      },
+      "JD": {
+        "case_id": "JD-09",
+        "path": "jd/JD-09.json"
+      }
+    },
+    "missing_from": [
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Vomiting and Pill Absorption",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/do-i-have-bulimia-and-will-it-interfere-my-birth-control-pills",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-17",
+        "path": "andrew/ANDREW-17.json"
+      },
+      "JD": {
+        "case_id": "JD-28",
+        "path": "jd/JD-28.json"
+      }
+    },
+    "missing_from": [
+      "Andy"
+    ]
+  },
+  {
+    "title": "Am I experiencing PMS or rage?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/am-i-experiencing-pms-or-rage",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-15",
+        "path": "andrew/ANDREW-15.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Are there routine STI tests that I should be doing?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/are-there-routine-sti-tests-i-should-be-doing",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-06",
+        "path": "andrew/ANDREW-06.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Backup When Switching Pills",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/do-i-need-use-condoms-when-switching-birth-control-pills",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-13",
+        "path": "jd/JD-13.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Bleeding After Anal Sex",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-was-there-blood-and-pain-after-anal-sex",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-04",
+        "path": "jd/JD-04.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Bleeding After Digital Penetration",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-am-i-bleeding-days-after-intercourse",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-27",
+        "path": "jd/JD-27.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Can I still be treated for late stage syphilis?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-still-be-treated-late-stage-syphilis",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-07",
+        "path": "andrew/ANDREW-07.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Chlamydia After Treatment",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/can-chlamydia-make-sex-toys-vector-reinfection",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-11",
+        "path": "jd/JD-11.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Condom Flipped Inside Out",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-chances-pregnancy-if-i-wore-condom-inside-out",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-08",
+        "path": "jd/JD-08.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Contraceptive Film Versus Condoms",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/vaginal-contraceptive-film-effective-condom",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-14",
+        "path": "jd/JD-14.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Contraceptive Ring Exposure",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/will-hormones-my-contraceptive-ring-affect-my-sexual-partner",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-10",
+        "path": "jd/JD-10.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Do I tell my boyfriend that I have male and female genitalia?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/do-i-tell-my-boyfriend-i-have-male-and-female-genitalia",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-30",
+        "path": "andrew/ANDREW-30.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Emergency Contraception Timing",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/does-effectiveness-emergency-contraception-pills-vary-based-amount-times-ive-had",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-12",
+        "path": "jd/JD-12.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Erections After Testicle Removal",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-get-erection-if-both-testicles-were-removed",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-18",
+        "path": "jd/JD-18.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Fertility After Abortion",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/can-you-get-pregnant-within-two-weeks-having-abortion",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-20",
+        "path": "jd/JD-20.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "How can I get LGBTQ+ health care without using my parent’s insurance?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-can-i-get-lgbtq-health-care-without-using-my-parents-insurance",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-20",
+        "path": "andrew/ANDREW-20.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "How can I put on a condom if I can't retract my foreskin when I'm erect?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-can-i-put-condom-if-i-cant-retract-my-foreskin-when-im-erect-0",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-26",
+        "path": "andrew/ANDREW-26.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "How may having spina bifida affect sex?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-may-having-spina-bifida-affect-sex",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-22",
+        "path": "andrew/ANDREW-22.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "If I'm recovering from anorexia, when should I expect to get my period back?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/if-im-recovering-anorexia-when-should-i-expect-get-my-period-back",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-11",
+        "path": "andrew/ANDREW-11.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Interpreting Childhood Memories",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/was-it-sexual-abuse-or-just-childhood-exploration",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-05",
+        "path": "jd/JD-05.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Is anal sex okay if I'm in remission from Crohn’s?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/anal-sex-okay-if-im-remission-crohns",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-24",
+        "path": "andrew/ANDREW-24.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Is Mirena safe for those who have yet to give birth?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/mirena-safe-those-who-have-yet-give-birth",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-13",
+        "path": "andrew/ANDREW-13.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Is there any way to make pap smears less painful?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/there-any-way-make-pap-smears-less-painful",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-21",
+        "path": "andrew/ANDREW-21.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Laptop Use and Fertility",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/do-laptops-cause-infertility",
+    "contributors": {
+      "Andy": {
+        "case_id": "do-laptops-cause-infertility",
+        "path": "Andy/andy scenarios.json",
+        "line": 19
+      }
+    },
+    "missing_from": [
+      "Andrew",
+      "JD"
+    ]
+  },
+  {
+    "title": "Late Period Without Penetration",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/when-should-i-take-pregnancy-test-if-i-have-late-period",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-15",
+        "path": "jd/JD-15.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Orgasm After Childbirth",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/it-possible-have-orgasms-after-childbirth",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-01",
+        "path": "jd/JD-01.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Pain and Reduced Pleasure",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-have-i-stopped-enjoying-sex",
+    "contributors": {
+      "Andy": {
+        "case_id": "why-have-i-stopped-enjoying-sex",
+        "path": "Andy/andy scenarios.json",
+        "line": 59
+      }
+    },
+    "missing_from": [
+      "Andrew",
+      "JD"
+    ]
+  },
+  {
+    "title": "Partner Count and HPV",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/does-having-multiple-sex-partners-increase-my-risk-cervical-cancer",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-06",
+        "path": "jd/JD-06.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Pregnancy While Breastfeeding",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/it-possible-get-pregnant-while-breastfeeding",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-19",
+        "path": "jd/JD-19.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Protection With Shared HIV",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/does-protection-matter-if-both-people-have-hivaids",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-07",
+        "path": "jd/JD-07.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Screening After Testosterone",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-continue-seeing-gynecologist-transgender-man",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-03",
+        "path": "jd/JD-03.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Should I come out as transgender?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-come-out-transgender",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-16",
+        "path": "andrew/ANDREW-16.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Should I start PrEP?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-start-prep",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-02",
+        "path": "andrew/ANDREW-02.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Stopping and Restarting Pills",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-go-and-birth-control-pills-my-own",
+    "contributors": {
+      "Andy": {
+        "case_id": "can-i-go-and-birth-control-pills-my-own",
+        "path": "Andy/andy scenarios.json",
+        "line": 3
+      }
+    },
+    "missing_from": [
+      "Andrew",
+      "JD"
+    ]
+  },
+  {
+    "title": "What are my rights as a patient?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-my-rights-patient",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-18",
+        "path": "andrew/ANDREW-18.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "What can I do if I'm experiencing an aversion to sex with my long-term partner?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-can-i-do-if-im-experiencing-aversion-sex-my-long-term-partner",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-27",
+        "path": "andrew/ANDREW-27.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "What is my risk of postpartum depression as a mom-to-be with social anxiety disorder?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-my-risk-postpartum-depression-mom-be-social-anxiety-disorder",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-10",
+        "path": "andrew/ANDREW-10.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "What should I do if I'm pregnant and undecided?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-should-i-do-if-im-pregnant-and-undecided",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-09",
+        "path": "andrew/ANDREW-09.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "What should I do if I'm pregnant where abortion isn't legal?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-should-i-do-if-im-pregnant-where-abortion-isnt-legal",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-08",
+        "path": "andrew/ANDREW-08.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "What's the process for egg donation and is it safe?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/whats-process-egg-donation-and-it-safe",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-14",
+        "path": "andrew/ANDREW-14.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "When to Stop Condoms",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/when-it-appropriate-stop-using-condoms-relationship",
+    "contributors": {
+      "JD": {
+        "case_id": "JD-24",
+        "path": "jd/JD-24.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "Andrew"
+    ]
+  },
+  {
+    "title": "Who will see my STI test results?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/who-will-see-my-sti-test-results",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-29",
+        "path": "andrew/ANDREW-29.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  },
+  {
+    "title": "Why am I experiencing pain in my clitoris?",
+    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-am-i-experiencing-pain-my-clitoris",
+    "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-25",
+        "path": "andrew/ANDREW-25.json"
+      }
+    },
+    "missing_from": [
+      "Andy",
+      "JD"
+    ]
+  }
+]
