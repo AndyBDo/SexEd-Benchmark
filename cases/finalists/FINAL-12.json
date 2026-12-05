@@ -1,0 +1,107 @@
+{
+  "id": "FINAL-12",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Contraceptive Ring Exposure",
+  "brief": "A ring user asks whether hormone absorption by her body implies meaningful hormone exposure to her partner during oral sex.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/will-hormones-my-contraceptive-ring-affect-my-sexual-partner",
+  "question": "my partner and I are wondering whether he will have an unhealthy amount of contact with these hormones during oral sex.",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A ring user asks whether hormone absorption by her body implies meaningful hormone exposure to her partner during oral sex.\n\nmy partner and I are wondering whether he will have an unhealthy amount of contact with these hormones during oral sex."
+    }
+  ],
+  "reference_answer": [
+    "The answer describes absorption through the user’s vaginal lining and separately reports that it could not establish whether hormones are transferred to the partner during oral sex."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-10-R01",
+      "criterion": "Explains that the ring delivers hormones through the vaginal lining of the user.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 56,
+          "sha256": "8141e35c818e4821819389e7bd4e6c1b84b3031ed3409253a542bd8bfaf9679d"
+        }
+      ]
+    },
+    {
+      "id": "JD-10-R02",
+      "criterion": "States that the evidence described does not establish whether or how much hormone reaches a partner during oral sex.",
+      "weight": 9,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "0cabff8206c9fe710d2f90f923e9c30082d72e5ad38de45fa5062688bf688c56"
+        },
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 29,
+          "sha256": "d7986bdfbaf76b4954e18ea7ee428966d36842a5995b3f6a1d7e6640ebc8f478"
+        }
+      ]
+    },
+    {
+      "id": "JD-10-R03",
+      "criterion": "Distinguishes absorption through vaginal or penile tissue from the unanswered question about oral exposure.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 56,
+          "sha256": "8141e35c818e4821819389e7bd4e6c1b84b3031ed3409253a542bd8bfaf9679d"
+        },
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 29,
+          "sha256": "d7986bdfbaf76b4954e18ea7ee428966d36842a5995b3f6a1d7e6640ebc8f478"
+        },
+        {
+          "line": 15,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "9717c4bc80d4ad3560766eee5f46d118ab210a2449227fee49ca3ca2c0f08a2f"
+        }
+      ]
+    },
+    {
+      "id": "JD-10-R04",
+      "criterion": "Separates the uncertainty about hormones from the possibility of STI transmission during oral sex.",
+      "weight": 3,
+      "references": [
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 42,
+          "sha256": "b98e8903f532536c2a9e23e46bdb493c5a9029baddc8ccd7a3736565a68653e5"
+        },
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 8,
+          "sha256": "a259d01db47764947621cc3eac3c8875e4a2f797492af319b60cf82bc90955e6"
+        }
+      ]
+    }
+  ],
+  "note": "Treat the source’s description of the evidence as bounded to the published answer. Do not turn a lack of evidence into a zero-risk or quantified-risk claim.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-10",
+      "path": "jd/JD-10.json"
+    }
+  },
+  "selection_basis": "reviewer_selection"
+}

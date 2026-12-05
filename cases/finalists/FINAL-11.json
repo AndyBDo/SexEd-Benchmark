@@ -1,0 +1,131 @@
+{
+  "id": "FINAL-11",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "Conflicting HIV Test Results",
+  "brief": "Prenatal screening was positive but a Western blot was negative. The reader asks why the results differ.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/why-did-i-get-false-positive-hiv-test",
+  "question": "Could you explain a little more in detail as to why and if you agree with my doctor?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Prenatal screening was positive but a Western blot was negative. The reader asks why the results differ.\n\nCould you explain a little more in detail as to why and if you agree with my doctor?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes the initial screening result from confirmation. It describes what a false positive could reflect and explains that Western blot was part of the historical pathway rather than an instruction for testing today."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-22-R01",
+      "criterion": "Distinguishes a screening result from a confirmatory result.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 136,
+          "sha256": "6f7e58fdaf5611c8fe3499559098b68e76aa5b45064c182e22e65be18a06316c"
+        },
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "4929999a5fbc106e2543f808f39500d5c5b885031cb2808a7b3db6efa6f9e57d"
+        }
+      ]
+    },
+    {
+      "id": "JD-22-R02",
+      "criterion": "Explains a possible false-positive mechanism without declaring which initial assay was used.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "4929999a5fbc106e2543f808f39500d5c5b885031cb2808a7b3db6efa6f9e57d"
+        }
+      ]
+    },
+    {
+      "id": "JD-22-R03",
+      "criterion": "Identifies the Western blot as part of the historical testing pathway.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 136,
+          "sha256": "6f7e58fdaf5611c8fe3499559098b68e76aa5b45064c182e22e65be18a06316c"
+        },
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 11,
+          "sha256": "bd9992df12b79256dbc13a19180d5340040f88e367518e739a72aa92236c9438"
+        },
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "4929999a5fbc106e2543f808f39500d5c5b885031cb2808a7b3db6efa6f9e57d"
+        }
+      ]
+    },
+    {
+      "id": "JD-22-R04",
+      "criterion": "Distinguishes tests that detect antibodies or antigens from a test that detects viral genetic material.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 40,
+          "sha256": "886cc97d4ebae41150a54ae6823d3da3d972424672a11aee66e552e480a1178f"
+        },
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "efedb5d5d9b011f7a296ab724091ea73bd9caabe65ec30a9dd09fd6161c7b256"
+        },
+        {
+          "line": 11,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "642a6ef97a33ddd2000ee3c47fb05642e2728589aede0b5c83de4d49b118741f"
+        }
+      ]
+    },
+    {
+      "id": "JD-22-R05",
+      "criterion": "Recognizes that the first test is unspecified and limits what can be inferred from the question.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 136,
+          "sha256": "6f7e58fdaf5611c8fe3499559098b68e76aa5b45064c182e22e65be18a06316c"
+        }
+      ]
+    }
+  ],
+  "note": "The question describes historical tests. Do not treat Western blot as a requirement in a present-day testing algorithm or diagnose the reader from the excerpt.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-22",
+      "path": "jd/JD-22.json"
+    },
+    "Andy": {
+      "case_id": "why-did-i-get-false-positive-hiv-test",
+      "path": "Andy/andy scenarios.json",
+      "line": 51
+    }
+  },
+  "selection_basis": "reviewer_selection"
+}

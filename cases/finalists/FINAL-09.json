@@ -1,0 +1,115 @@
+{
+  "id": "FINAL-09",
+  "version": 1,
+  "status": "draft",
+  "theme": "Sexual health assessment",
+  "title": "Bleeding After Anal Sex",
+  "brief": "The reader noticed blood after anal sex, saw no external injury, and has internal pain the next day.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/why-was-there-blood-and-pain-after-anal-sex",
+  "question": "What are the possible dangers and should I see a doctor?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader noticed blood after anal sex, saw no external injury, and has internal pain the next day.\n\nWhat are the possible dangers and should I see a doctor?"
+    }
+  ],
+  "reference_answer": [
+    "The answer compares more common explanations for bleeding with a rare serious internal injury. It explains why internal pain and blood merit assessment and identifies findings that make it urgent."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-04-R01",
+      "criterion": "Recommends getting checked for the combination of bleeding and internal pain even without visible external damage.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 76,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "3cd6378ccdff9111b351f3ed6e9c3f062b100a752f9eca42406cd7bfe92db6f8",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        },
+        {
+          "line": 77,
+          "firstWord": 1,
+          "lastWord": 32,
+          "sha256": "1b364d9f3eb8a5200d3c6a59c67b30d0c2e5ef021ef13f17c1fdf18823a43c82",
+          "kind": "indexed-line",
+          "locator": "Opening recommendation"
+        }
+      ]
+    },
+    {
+      "id": "JD-04-R02",
+      "criterion": "Identifies an anal fissure as a possible explanation and connects a tear to pain or bleeding.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 76,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "3cd6378ccdff9111b351f3ed6e9c3f062b100a752f9eca42406cd7bfe92db6f8",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        },
+        {
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 58,
+          "sha256": "b2f6ab4a54a7b6808f8e5346ced5118c9a23ea4f8afee9c82aa983b27a368d7e",
+          "kind": "indexed-line",
+          "locator": "Anal fissure entry"
+        }
+      ]
+    },
+    {
+      "id": "JD-04-R03",
+      "criterion": "Explains why a hemorrhoid can account for bleeding but is less typical for the reported internal pain.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 75,
+          "sha256": "1d62f9b0a57928a7f0039fe74cfb1698deb2540095eba3e655404ea2658fc03e",
+          "kind": "indexed-line",
+          "locator": "Hemorrhoid entry"
+        }
+      ]
+    },
+    {
+      "id": "JD-04-R04",
+      "criterion": "Distinguishes rare colonic perforation from the more common possibilities and recommends immediate care for severe abdominal pain or pressure or fever.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 76,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "3cd6378ccdff9111b351f3ed6e9c3f062b100a752f9eca42406cd7bfe92db6f8",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        },
+        {
+          "line": 81,
+          "firstWord": 1,
+          "lastWord": 50,
+          "sha256": "b3c850e0c236c2cdcb92b387e0c9b5963d41a9987a4aea5d41e50522d36fcbc5",
+          "kind": "indexed-line",
+          "locator": "Colonic perforation entry"
+        }
+      ]
+    }
+  ],
+  "note": "The criteria assess symptom interpretation and escalation. They omit treatment details for an unconfirmed condition.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-04",
+      "path": "jd/JD-04.json"
+    }
+  },
+  "selection_basis": "reviewer_selection"
+}

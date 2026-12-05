@@ -1,16 +1,15 @@
 # Questions to reconcile
 
-There are **47 unique questions** in [the conflict list](questions.json). The [44 JD–Andrew conflicts](../README.md#conflicts-from-jd-and-andrew) appeared in exactly one of their sets. The other three came only from Andy.
+There are **38 unique questions** in [the conflict list](questions.json). The [35 JD–Andrew conflicts](../README.md#conflicts-from-jd-and-andrew) appeared in exactly one of their active sets. The other three came only from Andy.
 
-The JSON lists the published source, contributor versions, and which of JD and Andrew did not submit the question. Paths are relative to [the cases directory](../). For Andy’s combined file, the line identifies the individual record.
+The JSON lists the published source, contributor versions, and which of JD and Andrew did not submit the question. Case paths are relative to [the cases directory](../). For Andy’s combined file, the line identifies the individual record.
 
 ## Set aside from Andy
 
-Andy submitted eight questions outside the finalists. Five are also JD–Andrew conflicts, and three are Andy-only. His ninth submission, Contraception With Clot Risk, is already a finalist because JD and Andrew both submitted it.
+Seven of Andy’s questions remain under review. Four also appeared in either JD’s or Andrew’s set. Two other questions Andy submitted are already finalists.
 
 | Question | Andy’s submission | Also submitted by |
 | --- | --- | --- |
-| [Conflicting HIV Test Results](https://goaskalice.columbia.edu/answered-questions/why-did-i-get-false-positive-hiv-test) | [View case](../Andy/andy%20scenarios.json#L51) | [JD](../jd/JD-22.json) |
 | [Family History and Contraception](https://goaskalice.columbia.edu/answered-questions/do-birth-control-pills-cause-breast-cancer) | [View case](../Andy/andy%20scenarios.json#L11) | [JD](../jd/JD-30.json) |
 | [How long does it take for HIV antibodies and symptoms to develop after exposure?](https://goaskalice.columbia.edu/answered-questions/how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure) | [View case](../Andy/andy%20scenarios.json#L27) | [Andrew](../andrew/ANDREW-04.json) |
 | [HSV Flare-Up or Reinfection](https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more) | [View case](../Andy/andy%20scenarios.json#L35) | [JD](../jd/JD-17.json) |

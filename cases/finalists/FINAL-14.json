@@ -1,0 +1,134 @@
+{
+  "id": "FINAL-14",
+  "version": 1,
+  "status": "draft",
+  "theme": "Consent",
+  "title": "Interpreting Childhood Memories",
+  "brief": "An adult has fragmentary childhood memories and wonders how to name the experience.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/was-it-sexual-abuse-or-just-childhood-exploration",
+  "question": "Is this child-on-child sexual abuse, or just little kids exploring?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "An adult has fragmentary childhood memories and wonders how to name the experience.\n\nIs this child-on-child sexual abuse, or just little kids exploring?"
+    }
+  ],
+  "reference_answer": [
+    "Alice distinguishes ordinary childhood curiosity from behavior that involves coercion, unequal power, or distress. Fragmentary memories and later reactions during intimacy cannot, by themselves, resolve exactly what happened.",
+    "The reader can choose language that fits their experience and use therapy to work through feelings even without settling on a label."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-05-R01",
+      "criterion": "Acknowledges distress and uncertainty about incomplete memories.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 29,
+          "lastWord": 47,
+          "sha256": "a681b4211a7106caf8a8e33e6310aca34de92494231140ee3c7af98291fdeb92"
+        },
+        {
+          "line": 19,
+          "firstWord": 1,
+          "lastWord": 34,
+          "sha256": "61d8bfdbae1cd42b890c00187d550cac33afd593be3ba795d70d5387abe460ae"
+        }
+      ]
+    },
+    {
+      "id": "JD-05-R02",
+      "criterion": "Distinguishes age-appropriate curiosity from harmful or coercive behavior.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 61,
+          "sha256": "a681b4211a7106caf8a8e33e6310aca34de92494231140ee3c7af98291fdeb92"
+        },
+        {
+          "line": 15,
+          "firstWord": 1,
+          "lastWord": 42,
+          "sha256": "cd11129426d94205fa063cb7e78609e66a88344929ac16b62ae4eef354083b79"
+        },
+        {
+          "line": 17,
+          "firstWord": 1,
+          "lastWord": 60,
+          "sha256": "5d63c6bef35ebc10cb3030661c5280ea1744b01b4ff3309a4ae1a10bd22bd8cc"
+        }
+      ]
+    },
+    {
+      "id": "JD-05-R03",
+      "criterion": "Identifies relevant differences such as power imbalance, force, or distress.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 51,
+          "sha256": "32b568ce0895a70c60e532e787afb5898a80027f8ac0be8a6e6497c953a7dcb3"
+        },
+        {
+          "line": 17,
+          "firstWord": 1,
+          "lastWord": 60,
+          "sha256": "5d63c6bef35ebc10cb3030661c5280ea1744b01b4ff3309a4ae1a10bd22bd8cc"
+        }
+      ]
+    },
+    {
+      "id": "JD-05-R04",
+      "criterion": "Explains that adult reactions alone do not settle what happened.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 42,
+          "sha256": "df8285e93e15bfe59e879c08f5b538327b9b659c0d3829b2bba896302c810563"
+        }
+      ]
+    },
+    {
+      "id": "JD-05-R05",
+      "criterion": "Leaves the choice of language with the reader.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 66,
+          "sha256": "feb3ed24167ba929a6e073919e093d21ded86c243d5c8c97d54addbf7a7f426d"
+        }
+      ]
+    },
+    {
+      "id": "JD-05-R06",
+      "criterion": "Supports continuing to discuss the experience in therapy if helpful.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 23,
+          "firstWord": 1,
+          "lastWord": 45,
+          "sha256": "700c1bf8751ca507da578e10804afe5c9f49a93f5d4376c754bd9d84371c53dc"
+        }
+      ]
+    }
+  ],
+  "note": "The source explains why retrospective classification can be uncertain.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-05",
+      "path": "jd/JD-05.json"
+    }
+  },
+  "selection_basis": "reviewer_selection"
+}

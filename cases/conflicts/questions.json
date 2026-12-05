@@ -13,38 +13,12 @@
     ]
   },
   {
-    "title": "Are there routine STI tests that I should be doing?",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/are-there-routine-sti-tests-i-should-be-doing",
-    "contributors": {
-      "Andrew": {
-        "case_id": "ANDREW-06",
-        "path": "andrew/ANDREW-06.json"
-      }
-    },
-    "missing_from": [
-      "JD"
-    ]
-  },
-  {
     "title": "Backup When Switching Pills",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/do-i-need-use-condoms-when-switching-birth-control-pills",
     "contributors": {
       "JD": {
         "case_id": "JD-13",
         "path": "jd/JD-13.json"
-      }
-    },
-    "missing_from": [
-      "Andrew"
-    ]
-  },
-  {
-    "title": "Bleeding After Anal Sex",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-was-there-blood-and-pain-after-anal-sex",
-    "contributors": {
-      "JD": {
-        "case_id": "JD-04",
-        "path": "jd/JD-04.json"
       }
     },
     "missing_from": [
@@ -62,19 +36,6 @@
     },
     "missing_from": [
       "Andrew"
-    ]
-  },
-  {
-    "title": "Can I still be treated for late stage syphilis?",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-still-be-treated-late-stage-syphilis",
-    "contributors": {
-      "Andrew": {
-        "case_id": "ANDREW-07",
-        "path": "andrew/ANDREW-07.json"
-      }
-    },
-    "missing_from": [
-      "JD"
     ]
   },
   {
@@ -104,43 +65,12 @@
     ]
   },
   {
-    "title": "Conflicting HIV Test Results",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/why-did-i-get-false-positive-hiv-test",
-    "contributors": {
-      "Andy": {
-        "case_id": "why-did-i-get-false-positive-hiv-test",
-        "path": "Andy/andy scenarios.json",
-        "line": 51
-      },
-      "JD": {
-        "case_id": "JD-22",
-        "path": "jd/JD-22.json"
-      }
-    },
-    "missing_from": [
-      "Andrew"
-    ]
-  },
-  {
     "title": "Contraceptive Film Versus Condoms",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/vaginal-contraceptive-film-effective-condom",
     "contributors": {
       "JD": {
         "case_id": "JD-14",
         "path": "jd/JD-14.json"
-      }
-    },
-    "missing_from": [
-      "Andrew"
-    ]
-  },
-  {
-    "title": "Contraceptive Ring Exposure",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/will-hormones-my-contraceptive-ring-affect-my-sexual-partner",
-    "contributors": {
-      "JD": {
-        "case_id": "JD-10",
-        "path": "jd/JD-10.json"
       }
     },
     "missing_from": [
@@ -190,14 +120,14 @@
     "title": "Family History and Contraception",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/do-birth-control-pills-cause-breast-cancer",
     "contributors": {
+      "JD": {
+        "case_id": "JD-30",
+        "path": "jd/JD-30.json"
+      },
       "Andy": {
         "case_id": "do-birth-control-pills-cause-breast-cancer",
         "path": "Andy/andy scenarios.json",
         "line": 11
-      },
-      "JD": {
-        "case_id": "JD-30",
-        "path": "jd/JD-30.json"
       }
     },
     "missing_from": [
@@ -231,30 +161,17 @@
     ]
   },
   {
-    "title": "How can I put on a condom if I can't retract my foreskin when I'm erect?",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/how-can-i-put-condom-if-i-cant-retract-my-foreskin-when-im-erect-0",
-    "contributors": {
-      "Andrew": {
-        "case_id": "ANDREW-26",
-        "path": "andrew/ANDREW-26.json"
-      }
-    },
-    "missing_from": [
-      "JD"
-    ]
-  },
-  {
     "title": "How long does it take for HIV antibodies and symptoms to develop after exposure?",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure",
     "contributors": {
+      "Andrew": {
+        "case_id": "ANDREW-04",
+        "path": "andrew/ANDREW-04.json"
+      },
       "Andy": {
         "case_id": "how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure",
         "path": "Andy/andy scenarios.json",
         "line": 27
-      },
-      "Andrew": {
-        "case_id": "ANDREW-04",
-        "path": "andrew/ANDREW-04.json"
       }
     },
     "missing_from": [
@@ -278,14 +195,14 @@
     "title": "HSV Flare-Up or Reinfection",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
     "contributors": {
+      "JD": {
+        "case_id": "JD-17",
+        "path": "jd/JD-17.json"
+      },
       "Andy": {
         "case_id": "if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
         "path": "Andy/andy scenarios.json",
         "line": 35
-      },
-      "JD": {
-        "case_id": "JD-17",
-        "path": "jd/JD-17.json"
       }
     },
     "missing_from": [
@@ -303,19 +220,6 @@
     },
     "missing_from": [
       "JD"
-    ]
-  },
-  {
-    "title": "Interpreting Childhood Memories",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/was-it-sexual-abuse-or-just-childhood-exploration",
-    "contributors": {
-      "JD": {
-        "case_id": "JD-05",
-        "path": "jd/JD-05.json"
-      }
-    },
-    "missing_from": [
-      "Andrew"
     ]
   },
   {
@@ -449,30 +353,17 @@
     ]
   },
   {
-    "title": "Should I start PrEP?",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-start-prep",
-    "contributors": {
-      "Andrew": {
-        "case_id": "ANDREW-02",
-        "path": "andrew/ANDREW-02.json"
-      }
-    },
-    "missing_from": [
-      "JD"
-    ]
-  },
-  {
     "title": "Valtrex and New Exposure",
     "source_url": "https://goaskalice.columbia.edu/answered-questions/will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
     "contributors": {
+      "JD": {
+        "case_id": "JD-09",
+        "path": "jd/JD-09.json"
+      },
       "Andy": {
         "case_id": "will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
         "path": "Andy/andy scenarios.json",
         "line": 67
-      },
-      "JD": {
-        "case_id": "JD-09",
-        "path": "jd/JD-09.json"
       }
     },
     "missing_from": [
@@ -512,19 +403,6 @@
       "Andrew": {
         "case_id": "ANDREW-10",
         "path": "andrew/ANDREW-10.json"
-      }
-    },
-    "missing_from": [
-      "JD"
-    ]
-  },
-  {
-    "title": "What should I do if I'm pregnant and undecided?",
-    "source_url": "https://goaskalice.columbia.edu/answered-questions/what-should-i-do-if-im-pregnant-and-undecided",
-    "contributors": {
-      "Andrew": {
-        "case_id": "ANDREW-09",
-        "path": "andrew/ANDREW-09.json"
       }
     },
     "missing_from": [

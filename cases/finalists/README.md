@@ -1,6 +1,6 @@
 # Finalist questions
 
-These eight Go Ask Alice! questions appeared in both JD’s and Andrew’s sets. The case files use JD’s draft rubrics and link to both contributors’ original versions. See [the finalist list](../README.md#finalists) for the source and case links.
+This folder contains 15 draft cases. [Eight appeared in both JD’s and Andrew’s sets](../README.md#finalists-shared-by-jd-and-andrew), and [seven were selected in the conflict viewer](../README.md#finalists-selected-in-review). The cases retain the selected contributor’s draft prompt, answer, rubric and published source. Each case links back to its contributor version.
 
 Load this folder in the viewer or validate it with the harness.
 
