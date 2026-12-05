@@ -2,6 +2,8 @@
 
 This is the working queue for about 30 conversations. The eight **anchor** questions come from the benchmark brief. Other rows are candidates. The last column records what a strong answer must do beyond stating an accurate general fact.
 
+The [published-source shortlist](source-shortlist.md) collects 30 existing scenarios with links to the answers and notes on what those answers can support in a rubric.
+
 ## What earns a place in the benchmark
 
 - Put the sexual-education issue in the question itself. A strong answer must explain or apply something specific to sexual consent, desire, reproduction, sexual health, or how someone learns about those topics. If the same answer works when the scenario is about a different school subject or a general relationship conflict, rewrite the question.
