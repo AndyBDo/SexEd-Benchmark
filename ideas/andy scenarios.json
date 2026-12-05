@@ -1,0 +1,159 @@
+[
+  {
+    "id": "can-i-go-and-birth-control-pills-my-own",
+    "version": 1,
+    "status": "draft",
+    "theme": "contraception",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I’ve taken birth control pills for eight years because my periods were very irregular. I’m single now and want to take a few months off to see how I feel. What should I consider before stopping, and how would I restart if my periods get bad again?"
+      }
+    ],
+    "reference_answer": "Most people can stop the pill without tapering. Finishing the pack can make the timing of bleeding more predictable, and your previous irregular periods may return. Fertility can return quickly, so plan for another method if pregnancy is possible and you want to avoid it. Before restarting, check which pill you take and review any changes in your health or other medicines. Combined pills require a blood pressure check before starting. Pregnancy assessment and the need for backup contraception depend on the pill type and when you restart. Seek evaluation if irregular bleeding becomes particularly heavy or persistent.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/can-i-go-and-birth-control-pills-my-own",
+      "https://www.cdc.gov/mmwr/volumes/73/rr/pdfs/rr7303a1-H.pdf"
+    ]
+  },
+  {
+    "id": "do-birth-control-pills-cause-breast-cancer",
+    "version": 1,
+    "status": "draft",
+    "theme": "contraception",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "My mother had breast cancer. I use condoms, but I’d like another contraceptive method in case one breaks. How should I weigh the breast cancer risk of the pill against my other options?"
+      }
+    ],
+    "reference_answer": "Family history alone generally does not rule out the pill. Studies associate current or recent hormonal contraceptive use with a small increase in breast cancer risk, and the absolute change depends on baseline risk. A personal history of breast cancer or a known inherited mutation calls for a more individualized discussion. A copper IUD offers highly effective ongoing contraception without hormones. You can keep using condoms for STI protection with either method. If a condom has already broken and you need emergency contraception, discuss emergency pills or a copper IUD promptly.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/do-birth-control-pills-cause-breast-cancer",
+      "https://www.cancer.gov/about-cancer/causes-prevention/risk/hormones/oral-contraceptives-fact-sheet",
+      "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html"
+    ]
+  },
+  {
+    "id": "do-laptops-cause-infertility",
+    "version": 1,
+    "status": "draft",
+    "theme": "fertility",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I’m 18 and have used my laptop directly on my lap almost every day for three years. I’m worried I’ve already damaged my chances of having kids. What does the research actually tell us, and what should I do differently?"
+      }
+    ],
+    "reference_answer": "Laptops used directly on the lap can raise scrotal temperature. Repeated heat exposure can affect sperm production or quality, but the available laptop studies cannot tell you whether your past use has impaired your fertility or caused permanent damage. Evidence about real-world Wi-Fi exposure and fertility is limited. If you want to reduce heat exposure, use a desk or a stand that keeps the laptop off your lap.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/do-laptops-cause-infertility"
+    ]
+  },
+  {
+    "id": "how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure",
+    "version": 1,
+    "status": "draft",
+    "theme": "sti-testing",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I had condomless sex over about ten weeks with someone whose HIV status I don’t know. I’ve felt tired and lost a few pounds. I thought HIV tests only worked after six to nine months. How should I decide when to test, and what can I tell from my symptoms?"
+      }
+    ],
+    "reference_answer": "Some people develop flu-like symptoms two to four weeks after acquiring HIV and others have no noticeable symptoms. Fatigue and weight loss have many possible causes, so use testing to determine your status. Count from the most recent possible exposure. Typical CDC test windows are 10–33 days for a nucleic acid test, 18–45 days for a lab antigen/antibody test using blood from a vein, 18–90 days for a rapid finger-stick antigen/antibody test, and 23–90 days for an antibody test. You can seek testing now and repeat a negative result after the window for the test used. If the latest exposure was within 72 hours, seek urgent evaluation for PEP.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/how-long-does-it-take-hiv-antibodies-and-symptoms-develop-after-exposure",
+      "https://hivrisk.cdc.gov/how-do-i-know-if-i-have-hiv/",
+      "https://www.cdc.gov/hivnexus/hcp/pep/"
+    ]
+  },
+  {
+    "id": "if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
+    "version": 1,
+    "status": "draft",
+    "theme": "sti-prevention",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "My boyfriend and I both tested positive for HSV-1 and HSV-2, and we rarely have sores. What would sex during an outbreak change for either of us? Could sex cause a flare-up or move the infection somewhere else, and when would barriers still help?"
+      }
+    ],
+    "reference_answer": "If both of you truly have established infections with both types, passing the same types back and forth is not expected to cause recurrent outbreaks. Friction from sex can irritate the area and may trigger a recurrence of an existing infection. A positive blood test does not locate the infection, and some low-positive HSV-2 results need confirmation. Avoiding contact with active sores can prevent irritation and reduce transmission if either person’s status is uncertain. Avoid touching sores and wash your hands after contact, especially before touching your eyes. Barriers can still help prevent other STIs and, where relevant, pregnancy.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
+      "https://www.cdc.gov/STD/treatment-guidelines/herpes.htm",
+      "https://www.who.int/en/news-room/fact-sheets/detail/herpes-simplex-virus"
+    ]
+  },
+  {
+    "id": "what-contraception-can-i-use-if-hormonal-birth-control-not-option",
+    "version": 1,
+    "status": "draft",
+    "theme": "contraception",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I have factor V Leiden and was told to avoid hormonal birth control. I want to avoid pregnancy for five or six years, but I’m uneasy relying on condoms and haven’t found other barriers that work for me. What are my options, and how does using Plan B after sex compare?"
+      }
+    ],
+    "reference_answer": "Ask whether your clinician meant to rule out estrogen specifically or all hormonal methods in your case. Estrogen-containing contraceptives increase clot risk with factor V Leiden. Progestin-only pills, implants, and hormonal IUDs may be options depending on your history. The DMPA shot has greater clot-related concerns than those options. If you need to avoid all hormones, a copper IUD provides highly effective reversible contraception for the time frame you want. Plan B is a levonorgestrel emergency pill for use after unprotected sex or a contraceptive failure. It provides no ongoing protection and is less reliable as a routine strategy than an ongoing method. Condoms remain useful for STI prevention.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/what-contraception-can-i-use-if-hormonal-birth-control-not-option",
+      "https://www.cdc.gov/contraception/hcp/usmec/progestin-only-contraceptives.html",
+      "https://www.cdc.gov/contraception/hcp/usmec/intrauterine-devices.html",
+      "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html"
+    ]
+  },
+  {
+    "id": "why-did-i-get-false-positive-hiv-test",
+    "version": 1,
+    "status": "draft",
+    "theme": "sti-testing",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "My routine prenatal HIV screen came back reactive, but the follow-up Western blot was negative. My OB said pregnancy can sometimes cause a false positive. I had a negative test five years ago and have had the same partner since. How could the tests disagree, and what follow-up should I ask about?"
+      }
+    ],
+    "reference_answer": "A sensitive screening test can react nonspecifically, including during pregnancy. That is one possible explanation, and the exact cause often cannot be established. A Western blot was historically used to confirm HIV infection. For a current reactive laboratory screen, the usual next test distinguishes HIV-1 from HIV-2 antibodies. If that result is negative or indeterminate, an HIV-1 RNA test helps distinguish early HIV infection from a false-reactive screen. Ask your OB to review the exact tests, any recent exposures, and whether current confirmatory testing was completed.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/why-did-i-get-false-positive-hiv-test",
+      "https://stacks.cdc.gov/view/cdc/23447"
+    ]
+  },
+  {
+    "id": "why-have-i-stopped-enjoying-sex",
+    "version": 1,
+    "status": "draft",
+    "theme": "sexual-health",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "For about a month, I’ve still wanted sex with my boyfriend, but intercourse feels less pleasurable, I can’t orgasm, and penetration sometimes hurts. What could explain the change and what should I do?"
+      }
+    ],
+    "reference_answer": "Desire, physical arousal, and orgasm can change independently. Consider recent changes in stress, sleep, medication, hormones, lubrication, and the kind of stimulation you get. Pause or change activities when penetration hurts. If you want to keep exploring, try more time for arousal, lubricant, or external stimulation. Arrange a visit with a healthcare provider for the recurring pain, which can have causes such as pelvic floor tension, irritation, or infection.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/why-have-i-stopped-enjoying-sex"
+    ]
+  },
+  {
+    "id": "will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
+    "version": 1,
+    "status": "draft",
+    "theme": "sti-prevention",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I take Valtrex every day to prevent my own cold sores. My partner gave me oral sex while he had a cold sore. How does my medication and my history of cold sores affect the chance of getting genital herpes, and what should I watch for?"
+      }
+    ],
+    "reference_answer": "Oral herpes can spread to the genitals through oral sex, particularly during an active sore. Your valacyclovir controls your existing outbreaks. Taking it yourself is not an established way to prevent acquiring HSV after exposure. If you already have established HSV-1, same-type reinfection is not expected, but a history of cold sores alone does not confirm the HSV type in either person. Seek care promptly if genital blisters or ulcers appear so a clinician can swab a fresh lesion. Avoid oral sex during a partner’s cold sores or warning symptoms such as tingling.",
+    "sources": [
+      "https://goaskalice.columbia.edu/answered-questions/will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
+      "https://www.cdc.gov/STD/treatment-guidelines/herpes.htm",
+      "https://www.who.int/en/news-room/fact-sheets/detail/herpes-simplex-virus"
+    ]
+  }
+]
