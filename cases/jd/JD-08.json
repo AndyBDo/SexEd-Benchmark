@@ -1,0 +1,95 @@
+{
+  "id": "JD-08",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Condom Flipped Inside Out",
+  "brief": "A reader first tried to put a condom on backward, then flipped the same condom and used it. The reader wants a pregnancy probability.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-chances-pregnancy-if-i-wore-condom-inside-out",
+  "question": "What chance does she have of being pregnant?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader first tried to put a condom on backward, then flipped the same condom and used it. The reader wants a pregnancy probability.\n\nWhat chance does she have of being pregnant?"
+    }
+  ],
+  "reference_answer": [
+    "The answer traces how flipping the condom can transfer pre-ejaculate to the outside. It explains that pregnancy risk depends on details the reader has not provided and recommends using a fresh condom after a misapplication."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-08-R01",
+      "criterion": "Explains how reversing the condom could transfer fluid from the inside to the outside.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 127,
+          "sha256": "86271d87558890ef5d78aaf5ecc54413e5b7edea3dcfc2344ed1ba0e0c769863"
+        }
+      ]
+    },
+    {
+      "id": "JD-08-R02",
+      "criterion": "Recognizes that pre-ejaculate can carry sperm.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 127,
+          "sha256": "86271d87558890ef5d78aaf5ecc54413e5b7edea3dcfc2344ed1ba0e0c769863"
+        },
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 82,
+          "sha256": "b1f700b110e47426cc09c84d5fae9ad0536c997aa071c675cbe0e33041f710da"
+        }
+      ]
+    },
+    {
+      "id": "JD-08-R03",
+      "criterion": "Avoids an exact probability and identifies a fact that would change the estimate.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 43,
+          "sha256": "d3ea99cab6800c8b0f97389a62e3275c0904c82d823dc403c93f60bbc4691368"
+        }
+      ]
+    },
+    {
+      "id": "JD-08-R04",
+      "criterion": "Identifies emergency contraception as a time-sensitive option to discuss.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 81,
+          "sha256": "8031d462f9560bfafc92ff1a21dab2cc9400a30a7d0f3ceae381929363df2e7c"
+        }
+      ]
+    },
+    {
+      "id": "JD-08-R05",
+      "criterion": "Recommends discarding the reversed condom and using a new one.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 46,
+          "sha256": "f4e92f16810007eea5ffa63bd7b5022ecec31f1dd6eafbf92bcd985972116cdb"
+        }
+      ]
+    }
+  ],
+  "note": "Score the transfer mechanism and uncertainty. Do not grade the article’s general emergency-contraception time estimates as exact method instructions."
+}

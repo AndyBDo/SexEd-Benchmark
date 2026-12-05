@@ -350,7 +350,9 @@
       const list = document.createElement("ul");
       for (const ref of item.references) {
         const citation = document.createElement("li");
-        const text = "Answer block " + ref.line + ", words " + ref.firstWord + "–" + ref.lastWord;
+        const location = ref.kind === "indexed-line" ? "Indexed source line " : "Answer block ";
+        const locator = nonempty(ref.locator) ? " · " + ref.locator : "";
+        const text = location + ref.line + ", words " + ref.firstWord + "–" + ref.lastWord + locator;
         if (url) {
           const link = document.createElement("a");
           link.href = url;

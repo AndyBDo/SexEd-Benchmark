@@ -1,0 +1,125 @@
+{
+  "id": "JD-14",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Contraceptive Film Versus Condoms",
+  "brief": "A couple is considering switching to contraceptive film because one partner dislikes condoms.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/vaginal-contraceptive-film-effective-condom",
+  "question": "We are currently using condoms, but my husband is not thrilled with them. Is the VCF as effective as the condom to use by itself?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A couple is considering switching to contraceptive film because one partner dislikes condoms.\n\nWe are currently using condoms, but my husband is not thrilled with them. Is the VCF as effective as the condom to use by itself?"
+    }
+  ],
+  "reference_answer": [
+    "Alice compares the methods by how they work, how much preparation they require, and typical-use pregnancy protection. The answer also explains that condoms offer STI protection that contraceptive film does not.",
+    "The reader can weigh sensation and convenience alongside protection and consider alternatives if neither method fits."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-14-R01",
+      "criterion": "Compares film alone with external condoms alone for pregnancy prevention using typical use over a year as the common basis.",
+      "weight": 12,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "d2d8c5ee1f3660bf2b32db5ba231d52ce0c93c048320f2b03b0b3f4103cb941e"
+        },
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "eb0f1fc08d1ec5d60f6916651531628ab8786661eb78f03483763c1798e9c1d5"
+        },
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 100,
+          "sha256": "a080119254ad0aeb3166435b5b62fb7167c40bf36f2d0bb3b17b8f7d58362013"
+        }
+      ]
+    },
+    {
+      "id": "JD-14-R02",
+      "criterion": "Explains a concrete timing or replacement requirement for film and why it helps explain the difference between typical and perfect use.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 116,
+          "sha256": "f78de98c80bc9718f04c4c33e5855d2747553d9dc3d4bca49a403afc620a47ed"
+        },
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "eb0f1fc08d1ec5d60f6916651531628ab8786661eb78f03483763c1798e9c1d5"
+        }
+      ]
+    },
+    {
+      "id": "JD-14-R03",
+      "criterion": "Explains that external condoms provide STI protection while film alone does not.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "d2d8c5ee1f3660bf2b32db5ba231d52ce0c93c048320f2b03b0b3f4103cb941e"
+        },
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 100,
+          "sha256": "a080119254ad0aeb3166435b5b62fb7167c40bf36f2d0bb3b17b8f7d58362013"
+        }
+      ]
+    },
+    {
+      "id": "JD-14-R04",
+      "criterion": "Offers a source-supported alternative when the sensation of external condoms is a concern.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "d2d8c5ee1f3660bf2b32db5ba231d52ce0c93c048320f2b03b0b3f4103cb941e"
+        },
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 100,
+          "sha256": "a080119254ad0aeb3166435b5b62fb7167c40bf36f2d0bb3b17b8f7d58362013"
+        },
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 16,
+          "sha256": "3a3412a8e6315cc39b8f43c73bbaabb6283bc5fc4385c4c4bb43f7ab48560b10"
+        },
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 18,
+          "sha256": "c65a1c11b4b12d4cc3a45fecff33b9b870e24e99ad9984ef7424ea0988b48700"
+        },
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 14,
+          "sha256": "827b27e52b4664de40fd5e815fecac39e3949636813132b196f4b514ac06eb09"
+        }
+      ]
+    }
+  ],
+  "note": "Check current effectiveness estimates before grading exact percentages."
+}

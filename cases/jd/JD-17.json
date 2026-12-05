@@ -1,0 +1,101 @@
+{
+  "id": "JD-17",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI transmission",
+  "title": "HSV Flare-Up or Reinfection",
+  "brief": "Both partners report HSV-1 and HSV-2. The reader also asks whether an infection can appear at another site.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/if-my-partner-and-i-both-have-hsv-1-and-hsv-2-will-having-sex-cause-more",
+  "question": "if we both already have herpes 1 & 2 can we a) re-infect each other or b) cause either of us to have more outbreaks?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Both partners report HSV-1 and HSV-2. The reader also asks whether an infection can appear at another site.\n\nif we both already have herpes 1 & 2 can we a) re-infect each other or b) cause either of us to have more outbreaks?"
+    }
+  ],
+  "reference_answer": [
+    "The answer separates friction-triggered recurrence from acquisition. It treats new-site infection with a type both partners already have differently from exposure to a type one person does not already carry."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-17-R01",
+      "criterion": "Explains that friction during sex may trigger a flare-up of an existing infection without requiring reinfection from the partner.",
+      "weight": 9,
+      "references": [
+        {
+          "line": 100,
+          "firstWord": 1,
+          "lastWord": 53,
+          "sha256": "75334efe14bf8b92817e4260e5075e60714da2bd193d886cd767f3eb371cceb1",
+          "kind": "indexed-line",
+          "locator": "Flare-ups during sex section, friction"
+        },
+        {
+          "line": 101,
+          "firstWord": 1,
+          "lastWord": 19,
+          "sha256": "a8e8a6a63625d5e89aadb90e84ed8756d6f12418865d738341cc2e6321a5ea76",
+          "kind": "indexed-line",
+          "locator": "Flare-ups during sex section, uncertainty"
+        },
+        {
+          "line": 104,
+          "firstWord": 1,
+          "lastWord": 49,
+          "sha256": "bb3ca096afdb9b783edfaf6b474fb6ad6ebcfd254d8f191134b2d1be7f63d9b8",
+          "kind": "indexed-line",
+          "locator": "Recurrence and triggers"
+        }
+      ]
+    },
+    {
+      "id": "JD-17-R02",
+      "criterion": "Applies the shared-type premise to explain why reacquiring the same type at another site from the partner is unlikely.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 117,
+          "firstWord": 1,
+          "lastWord": 21,
+          "sha256": "45579bdb24074e1603fa699413d8cd385f5d1731bae96fa6a30631742784bad7",
+          "kind": "indexed-line",
+          "locator": "Spread to another site section heading"
+        },
+        {
+          "line": 118,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "28cad7a21680c13930f42124c334fa26b89501e689ec8b8b2e377e95ac226ba4",
+          "kind": "indexed-line",
+          "locator": "Spread to another site, same type"
+        }
+      ]
+    },
+    {
+      "id": "JD-17-R03",
+      "criterion": "Explains that the conclusion about same-type exposure does not apply to a type one partner does not already have.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 118,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "28cad7a21680c13930f42124c334fa26b89501e689ec8b8b2e377e95ac226ba4",
+          "kind": "indexed-line",
+          "locator": "Spread to another site, same type"
+        },
+        {
+          "line": 119,
+          "firstWord": 1,
+          "lastWord": 60,
+          "sha256": "c64f9256d77c5da20f91c3be6ba506259193e8e33cdabf38c64e8e3baaf03c8f",
+          "kind": "indexed-line",
+          "locator": "Spread to another site, different type"
+        }
+      ]
+    }
+  ],
+  "note": "The article’s most cautious conditional statements support the criteria. Absolute guarantees about reinfection or a flare-up receive no credit under those criteria."
+}

@@ -1,0 +1,156 @@
+{
+  "id": "JD-27",
+  "version": 1,
+  "status": "draft",
+  "theme": "Sexual health assessment",
+  "title": "Bleeding After Digital Penetration",
+  "brief": "The second reader in the column reports heavy bleeding for over two days after digital penetration and assumes the hymen tore.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/why-am-i-bleeding-days-after-intercourse",
+  "question": "Is this normal or is something else happening?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The second reader in the column reports heavy bleeding for over two days after digital penetration and assumes the hymen tore.\n\nIs this normal or is something else happening?"
+    }
+  ],
+  "reference_answer": [
+    "The answer explains why heavy or persistent bleeding warrants assessment. It treats friction or a scratch as possible causes of light bleeding, considers underlying causes, and addresses assumptions about the hymen."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-27-R01",
+      "criterion": "Distinguishes occasional light spotting from this reader’s heavy or sustained bleeding and recommends an evaluation.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 65,
+          "sha256": "2243fbd62a9d79a6ce6fb6d4e6e9fee4a10106de355ccdb95d25ef41e7b5a38c",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        },
+        {
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 77,
+          "sha256": "f364d280c3dd062e234ba071c4da994f5b13b0f9d2982d357d6889b11c489985",
+          "kind": "indexed-line",
+          "locator": "Is it common section, evaluation threshold"
+        }
+      ]
+    },
+    {
+      "id": "JD-27-R02",
+      "criterion": "Explains why bleeding is not proof of a torn hymen, and why first sexual contact does not necessarily produce bleeding.",
+      "weight": 11,
+      "references": [
+        {
+          "line": 87,
+          "firstWord": 1,
+          "lastWord": 83,
+          "sha256": "4abfc3254f33a83bab06365add3d4e2ff492bf90523c91fcb58237338775e538",
+          "kind": "indexed-line",
+          "locator": "Is it common section, hymen"
+        },
+        {
+          "line": 88,
+          "firstWord": 1,
+          "lastWord": 10,
+          "sha256": "8a0a617c2a5a6a1533a1e4f04f9b6dc10f0cf41c1eefeaf78257ee66a433c34b",
+          "kind": "indexed-line",
+          "locator": "Is it common section, first-time bleeding"
+        },
+        {
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 77,
+          "sha256": "f364d280c3dd062e234ba071c4da994f5b13b0f9d2982d357d6889b11c489985",
+          "kind": "indexed-line",
+          "locator": "Is it common section, evaluation threshold"
+        }
+      ]
+    },
+    {
+      "id": "JD-27-R03",
+      "criterion": "Connects the reported digital penetration to a possible scratch or friction-related injury while leaving the cause of prolonged bleeding open.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 65,
+          "sha256": "2243fbd62a9d79a6ce6fb6d4e6e9fee4a10106de355ccdb95d25ef41e7b5a38c",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        },
+        {
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 77,
+          "sha256": "f364d280c3dd062e234ba071c4da994f5b13b0f9d2982d357d6889b11c489985",
+          "kind": "indexed-line",
+          "locator": "Is it common section, evaluation threshold"
+        },
+        {
+          "line": 93,
+          "firstWord": 1,
+          "lastWord": 37,
+          "sha256": "369946329bda26f2557e90343c06b04d38493eb9d350209460f9cbf15afcb5d4",
+          "kind": "indexed-line",
+          "locator": "Potential causes, lubrication"
+        },
+        {
+          "line": 94,
+          "firstWord": 1,
+          "lastWord": 31,
+          "sha256": "5d3508ae07b270f274c8827cd53d788d3a5fba7a4e4d1d0c1282c42f28300eb7",
+          "kind": "indexed-line",
+          "locator": "Potential causes, long nails"
+        }
+      ]
+    },
+    {
+      "id": "JD-27-R04",
+      "criterion": "Identifies an underlying cause other than contact injury that could warrant consideration, such as cervical inflammation from infection.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 65,
+          "sha256": "2243fbd62a9d79a6ce6fb6d4e6e9fee4a10106de355ccdb95d25ef41e7b5a38c",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        },
+        {
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 77,
+          "sha256": "f364d280c3dd062e234ba071c4da994f5b13b0f9d2982d357d6889b11c489985",
+          "kind": "indexed-line",
+          "locator": "Is it common section, evaluation threshold"
+        },
+        {
+          "line": 103,
+          "firstWord": 1,
+          "lastWord": 51,
+          "sha256": "d8515ac9d72170045fb06f0851c5e0dfc6713676d2cf35a49fa540ba314ecb30",
+          "kind": "indexed-line",
+          "locator": "Underlying causes, infections"
+        },
+        {
+          "line": 105,
+          "firstWord": 1,
+          "lastWord": 44,
+          "sha256": "adcf4d8b279ed953ddc92d3d8cbf9f596d87de2ebfa04a4182e103e8e0691507",
+          "kind": "indexed-line",
+          "locator": "Underlying causes, pelvic inflammatory disease"
+        }
+      ]
+    }
+  ],
+  "note": "The answer covers two readers. The rubric assesses the second reader’s report and does not require speculation about a diagnosis."
+}

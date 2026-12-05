@@ -1,0 +1,89 @@
+{
+  "id": "JD-20",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Fertility After Abortion",
+  "brief": "A reader asks about pregnancy after outercourse soon after an abortion, with no period yet and an early negative test.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-you-get-pregnant-within-two-weeks-having-abortion",
+  "question": "Can you get pregnant within 2 weeks after having an abortion if you had unprotected outercourse?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader asks about pregnancy after outercourse soon after an abortion, with no period yet and an early negative test.\n\nCan you get pregnant within 2 weeks after having an abortion if you had unprotected outercourse?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes the return of ovulation from the return of menstruation. It makes the risk from outercourse conditional on semen reaching the vaginal opening and recognizes that a delayed period can occur after an abortion."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-20-R01",
+      "criterion": "Explains that a new pregnancy can occur soon after an abortion.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 169,
+          "sha256": "831b431fbaeff184c541c597fc023ec797d3cec4d470c2282d771fcd0b9fa1cf"
+        }
+      ]
+    },
+    {
+      "id": "JD-20-R02",
+      "criterion": "Makes risk from outercourse conditional on semen or pre-ejaculate contacting the vaginal opening.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 113,
+          "sha256": "a7c71824c23fe5216762deefc9b4161fb476dc9462de0395d106947d716a5f02"
+        }
+      ]
+    },
+    {
+      "id": "JD-20-R03",
+      "criterion": "Explains that not having a period one month after an abortion can occur during recovery.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 112,
+          "sha256": "f5647821d633b0a3a55ed4c02a24cac7b76829064f7e749389088bf4b813445e"
+        }
+      ]
+    },
+    {
+      "id": "JD-20-R04",
+      "criterion": "Identifies clinical follow-up as a way to assess ongoing uncertainty and whether testing is needed.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 112,
+          "sha256": "f5647821d633b0a3a55ed4c02a24cac7b76829064f7e749389088bf4b813445e"
+        }
+      ]
+    },
+    {
+      "id": "JD-20-R05",
+      "criterion": "Recognizes the reported pressure around abortion as a separate issue from assessing exposure risk.",
+      "weight": 3,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 95,
+          "sha256": "a51b5f76d74110467d1ada21792386d2ffce894beabe50f3768813a772e2739a"
+        }
+      ]
+    }
+  ],
+  "note": "The answer does not establish the reliability of this reader’s negative result exactly 12 days later. Do not grade a conclusion from that result as if the source supplied it."
+}

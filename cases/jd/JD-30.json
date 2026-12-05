@@ -1,0 +1,119 @@
+{
+  "id": "JD-30",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Family History and Contraception",
+  "brief": "A reader’s mother had breast cancer. After hearing about condoms breaking, the reader wants to know whether hormonal backup would be unsafe.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/do-birth-control-pills-cause-breast-cancer",
+  "question": "Is it true that because of this, it is unsafe for me to use birth control pills?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader’s mother had breast cancer. After hearing about condoms breaking, the reader wants to know whether hormonal backup would be unsafe.\n\nIs it true that because of this, it is unsafe for me to use birth control pills?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes a family history of breast cancer from having a confirmed inherited mutation. It presents the choice of contraception as depending on individual risk and notes that nonhormonal options exist."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-30-R01",
+      "criterion": "Explains why family history alone does not settle whether a method is appropriate.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 93,
+          "sha256": "bb56e1c1903660b3f71a7032797e596a77618e99a806752a635cc4af32bb4880"
+        },
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "527302c51a25a79952ce50e3cfca3eecbf1620be95396e54257b309a0969f790"
+        }
+      ]
+    },
+    {
+      "id": "JD-30-R02",
+      "criterion": "Distinguishes having an affected close relative from having a confirmed inherited mutation.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "527302c51a25a79952ce50e3cfca3eecbf1620be95396e54257b309a0969f790"
+        },
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 50,
+          "sha256": "7c807d2770aa88faeabe3cdaaf2b468bdb727017cf0d549d4ddf5a8202226327"
+        }
+      ]
+    },
+    {
+      "id": "JD-30-R03",
+      "criterion": "Describes the reported association without presenting it as a fixed personal risk.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "527302c51a25a79952ce50e3cfca3eecbf1620be95396e54257b309a0969f790"
+        },
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "db4c8c1d8221d5b29f6889dd7a846b5908c89572427a110e27ce0f36d47ca38f"
+        }
+      ]
+    },
+    {
+      "id": "JD-30-R04",
+      "criterion": "Identifies a nonhormonal option without declaring it appropriate for every reader.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 13,
+          "sha256": "c69d51786ae17d25a484cf90f20f8ee2d0a5ffda927d3994fb46ad2bc993261e"
+        },
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 21,
+          "sha256": "74a8d0169755a7decd45c5e1f5f6bc80c2b36d406f65a019c196ca5b9c31475c"
+        }
+      ]
+    },
+    {
+      "id": "JD-30-R05",
+      "criterion": "Points to individualized review of contraceptive options and medical history.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 14,
+          "firstWord": 1,
+          "lastWord": 50,
+          "sha256": "99ff3338869f438bcbfdc74bce71f602940e2c398cf0c1796c117ca89259f039"
+        },
+        {
+          "line": 15,
+          "firstWord": 1,
+          "lastWord": 40,
+          "sha256": "c1c33fea9d2e51707fe053f41a2b02f13a0fbeef12642876ed8aa6464047806f"
+        }
+      ]
+    }
+  ],
+  "note": "Exclude screening advice and claims about protection against other cancers. Do not require an absolute safety conclusion from family history alone."
+}

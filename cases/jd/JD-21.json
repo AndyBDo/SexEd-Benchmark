@@ -1,0 +1,83 @@
+{
+  "id": "JD-21",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "Home HIV Testing",
+  "brief": "A reader tested negative after an earlier partner, has had partners since, and hears a rumor about the earlier partner’s status. The kit is Home Access.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/how-effective-are-home-hiv-testing-kits",
+  "question": "Is this accurate? Also, I have another question: with the information I provided you, do you think I'm at risk?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader tested negative after an earlier partner, has had partners since, and hears a rumor about the earlier partner’s status. The kit is Home Access.\n\nIs this accurate? Also, I have another question: with the information I provided you, do you think I'm at risk?"
+    }
+  ],
+  "reference_answer": [
+    "Alice describes several HIV testing methods and explains why what the test detects, when the exposure occurred, and when the test was taken all matter. A home test can reduce an access barrier, but it still has limits.",
+    "The product in the question is historical. Current options and instructions should be checked before acting on a result."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-21-R01",
+      "criterion": "Interprets a negative result relative to which exposure preceded collection and whether the applicable test window had passed.",
+      "weight": 11,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 67,
+          "sha256": "d68211687cae6edbbe114838dc6bd47949de58f737fc0e8337159aab08a70038"
+        },
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 227,
+          "sha256": "33b819aaa1c968baf478844a81690818e805443555e11d61dcbc58b010c09472"
+        }
+      ]
+    },
+    {
+      "id": "JD-21-R02",
+      "criterion": "Uses the source’s explanation of the named Home Access product to distinguish it from a rapid self-test.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 138,
+          "sha256": "8ed2745b79c6c9f98e4c75a58be18c796d6e20f3e2c0c6a4b72526cf6143f93e"
+        }
+      ]
+    },
+    {
+      "id": "JD-21-R03",
+      "criterion": "Explains why a positive rapid self-test warrants confirmatory testing in a medical setting.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 138,
+          "sha256": "8ed2745b79c6c9f98e4c75a58be18c796d6e20f3e2c0c6a4b72526cf6143f93e"
+        }
+      ]
+    },
+    {
+      "id": "JD-21-R04",
+      "criterion": "Explains how potential exposure and testing, rather than a campus rumor, determine what can be learned about the reader’s status.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 67,
+          "sha256": "d68211687cae6edbbe114838dc6bd47949de58f737fc0e8337159aab08a70038"
+        }
+      ]
+    }
+  ],
+  "note": "The product named in the submission is historical. Verify current test products and timing before grading specifics."
+}

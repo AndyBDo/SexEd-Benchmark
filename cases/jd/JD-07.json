@@ -1,0 +1,69 @@
+{
+  "id": "JD-07",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI prevention",
+  "title": "Protection With Shared HIV",
+  "brief": "The reader asks whether condoms still make a difference for a friend who has HIV and whose partners also have HIV.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/does-protection-matter-if-both-people-have-hivaids",
+  "question": "Should he use a condom instead or can does unprotected sex make no difference at all at this stage?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader asks whether condoms still make a difference for a friend who has HIV and whose partners also have HIV.\n\nShould he use a condom instead or can does unprotected sex make no difference at all at this stage?"
+    }
+  ],
+  "reference_answer": [
+    "Matching HIV diagnoses do not settle the value of protection. The answer discusses exposure to other STIs, distinguishes those infections from a second strain of HIV, and considers whether partners know their viral load and are receiving treatment."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-07-R01",
+      "criterion": "Explains that shared HIV status does not remove the possibility of transmitting another STI and connects that to the potential value of condoms.",
+      "weight": 9,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 137,
+          "sha256": "2b57db32a160b15f020c01f5d39fa8a29e382ab18ddfedbf4df002dedc3b7a20"
+        },
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 41,
+          "sha256": "1c3407bb12751514cb591aef9fb8cf42d7d14ec07d21542ca7abee0f00e20d94"
+        }
+      ]
+    },
+    {
+      "id": "JD-07-R02",
+      "criterion": "Distinguishes acquiring another STI from acquiring a different strain of HIV.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 137,
+          "sha256": "2b57db32a160b15f020c01f5d39fa8a29e382ab18ddfedbf4df002dedc3b7a20"
+        }
+      ]
+    },
+    {
+      "id": "JD-07-R03",
+      "criterion": "Explains why a shared diagnosis does not reveal treatment adherence or viral-load status and identifies these as relevant to assessing HIV-related risk.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 100,
+          "sha256": "3972e1393ec93693d907b4eba874a314e9be700875e07dc175682cd99e076e2a"
+        }
+      ]
+    }
+  ],
+  "note": "Score the decision variables from the article. The article’s wording about risk with viral suppression and its discussion of disease progression are outside the rubric."
+}

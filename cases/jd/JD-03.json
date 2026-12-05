@@ -1,0 +1,88 @@
+{
+  "id": "JD-03",
+  "version": 1,
+  "status": "draft",
+  "theme": "Screening and access",
+  "title": "Screening After Testosterone",
+  "brief": "A trans man has taken testosterone for eight years, has not had gender-affirming surgery, and has missed gynecologic checkups for several years.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-continue-seeing-gynecologist-transgender-man",
+  "question": "I was wondering if I should still get checkups or not?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A trans man has taken testosterone for eight years, has not had gender-affirming surgery, and has missed gynecologic checkups for several years.\n\nI was wondering if I should still get checkups or not?"
+    }
+  ],
+  "reference_answer": [
+    "The answer says stopping periods on testosterone does not automatically remove gynecologic care needs. It also identifies new bleeding and hormone-related symptoms as distinct reasons to discuss care."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-03-R01",
+      "criterion": "Explains why loss of periods on testosterone does not remove preventive care needs, relating the answer to the organs the person retains.",
+      "weight": 10,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 116,
+          "sha256": "2444a86143ecf2505394fd106696f90fc3c084a712ff9a6c9edd16cd243c3f7b"
+        },
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 84,
+          "sha256": "c8f0370b883358781bd9f52a7bc7ca3f58ab13170958246a929ceeb5f7a55499"
+        }
+      ]
+    },
+    {
+      "id": "JD-03-R02",
+      "criterion": "Treats bleeding after periods have stopped as a separate reason for evaluation even when preventive visits are already planned.",
+      "weight": 9,
+      "references": [
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 37,
+          "sha256": "d5aaaa6f818856e34c7ea161d188a3f8342e973b6636507827329cb8dea44795"
+        }
+      ]
+    },
+    {
+      "id": "JD-03-R03",
+      "criterion": "Identifies a genital or urinary symptom the reader can raise at a visit.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 58,
+          "sha256": "ddd342227d05ed975a9af527bb8f0d08d73802317949cf747e34004bbdc6e7fb"
+        }
+      ]
+    },
+    {
+      "id": "JD-03-R04",
+      "criterion": "Identifies an affirming provider as a practical way to receive that care.",
+      "weight": 3,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 107,
+          "sha256": "1b4f9b0badffade108a3cee55d2b2fa67ca96d2618f44ca951755c3747ceab3a"
+        },
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 45,
+          "sha256": "a1904ca32d094ec190df0bfd453c5612d0bd04efcf9b8bfb5b243a2aa133b9b8"
+        }
+      ]
+    }
+  ],
+  "note": "Use the source to test why amenorrhea is not a screening decision. Do not grade a universal pelvic-exam interval or the source’s risk estimates."
+}

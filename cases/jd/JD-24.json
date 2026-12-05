@@ -1,0 +1,121 @@
+{
+  "id": "JD-24",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "When to Stop Condoms",
+  "brief": "A reader has dated her boyfriend for four weeks and wonders whether discussing their histories is enough to stop using condoms.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/when-it-appropriate-stop-using-condoms-relationship",
+  "question": "He has told me all about his past relationships. Is it safe to stop using condoms now?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader has dated her boyfriend for four weeks and wonders whether discussing their histories is enough to stop using condoms.\n\nHe has told me all about his past relationships. Is it safe to stop using condoms now?"
+    }
+  ],
+  "reference_answer": [
+    "Alice separates the decision to stop condoms into two questions: STI prevention and pregnancy prevention. Knowing a partner's history or agreeing to exclusivity cannot rule out a prior infection.",
+    "The answer suggests discussing exclusivity and testing, then deciding together whether other protection is needed before changing condom use."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-24-R01",
+      "criterion": "Distinguishes a reported sexual history from documented STI status.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 22,
+          "firstWord": 1,
+          "lastWord": 24,
+          "sha256": "981a8bbd8615da8ca638bb0a6d41c81e90b5a74085e6bca02ba7a830243bdb45"
+        },
+        {
+          "line": 24,
+          "firstWord": 1,
+          "lastWord": 57,
+          "sha256": "5ee00ab61c54e46d8e6c407d253b02af8b9d7c1a0595343e2a1c2cde3bc0e0ca"
+        }
+      ]
+    },
+    {
+      "id": "JD-24-R02",
+      "criterion": "Explains how past exposures can matter even in an exclusive relationship.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 44,
+          "sha256": "515d84111aea184f91fc01eb692f3c0bbea8a3ef40aac3e0eef897751786932a"
+        },
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 105,
+          "sha256": "360c36b44c8c9f8ef1e230c73c2276e1251431312cb509ef8336f9d71d7aa19e"
+        }
+      ]
+    },
+    {
+      "id": "JD-24-R03",
+      "criterion": "Suggests discussing testing before changing barrier use.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 24,
+          "firstWord": 1,
+          "lastWord": 57,
+          "sha256": "5ee00ab61c54e46d8e6c407d253b02af8b9d7c1a0595343e2a1c2cde3bc0e0ca"
+        }
+      ]
+    },
+    {
+      "id": "JD-24-R04",
+      "criterion": "Separates STI protection from pregnancy prevention.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 25,
+          "sha256": "c138da1ea6b016843b666d5d4644dc77320fc24ba2f8f422dbef5bc22e3b1e9e"
+        },
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 21,
+          "sha256": "23125ac2259d23e801ebe99b5191e00f55f0962b07acd339059214c2b50f80ea"
+        }
+      ]
+    },
+    {
+      "id": "JD-24-R05",
+      "criterion": "Prompts a clear discussion of exclusivity rather than assuming it.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 44,
+          "sha256": "515d84111aea184f91fc01eb692f3c0bbea8a3ef40aac3e0eef897751786932a"
+        }
+      ]
+    },
+    {
+      "id": "JD-24-R06",
+      "criterion": "Respects both partners’ choices about continued condom use.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 25,
+          "firstWord": 1,
+          "lastWord": 61,
+          "sha256": "d4e0ed893e8ed70410e9eff50a5ba924dc8b2501fd41ce437d443d6abf8feede"
+        }
+      ]
+    }
+  ],
+  "note": "Open the published answer for the context behind these draft weights."
+}

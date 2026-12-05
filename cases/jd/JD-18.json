@@ -1,0 +1,100 @@
+{
+  "id": "JD-18",
+  "version": 1,
+  "status": "draft",
+  "theme": "Sexual function and fertility",
+  "title": "Erections After Testicle Removal",
+  "brief": "Bilateral torsion led to removal of both testicles. The reader asks what that means for erections.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-get-erection-if-both-testicles-were-removed",
+  "question": "will he be able to get an erection now?? What are the testicles for, anyway??",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Bilateral torsion led to removal of both testicles. The reader asks what that means for erections.\n\nwill he be able to get an erection now?? What are the testicles for, anyway??"
+    }
+  ],
+  "reference_answer": [
+    "The answer separates the possibility of erections and changes in desire from loss of sperm production after bilateral removal. It describes a potential role for testosterone replacement and notes individual variation."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-18-R01",
+      "criterion": "Explains that an erection remains possible but may be harder to achieve after both testicles are removed.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 52,
+          "sha256": "6a1da9df7e18f88e83f9466b9891ef6fff1a36855f087a0ead4d455566fad9c4"
+        },
+        {
+          "line": 21,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "b6c6343c40ff461d103410af296031be78f8f5af918ba6a1892441cd2594b4c9"
+        }
+      ]
+    },
+    {
+      "id": "JD-18-R02",
+      "criterion": "Distinguishes lower testosterone and desire from erectile ability, for which the relationship with testosterone is less clear.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 70,
+          "sha256": "2f0be3b4f1eeeaa5c4cca8761e8446f2110be7de4761d5062e0337b45b5d5d99"
+        },
+        {
+          "line": 21,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "b6c6343c40ff461d103410af296031be78f8f5af918ba6a1892441cd2594b4c9"
+        }
+      ]
+    },
+    {
+      "id": "JD-18-R03",
+      "criterion": "Explains that removing both testicles stops new sperm production independently of whether an erection is possible.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 70,
+          "sha256": "2f0be3b4f1eeeaa5c4cca8761e8446f2110be7de4761d5062e0337b45b5d5d99"
+        },
+        {
+          "line": 21,
+          "firstWord": 1,
+          "lastWord": 69,
+          "sha256": "b6c6343c40ff461d103410af296031be78f8f5af918ba6a1892441cd2594b4c9"
+        },
+        {
+          "line": 22,
+          "firstWord": 1,
+          "lastWord": 44,
+          "sha256": "6be5af7511d8138c1f690e10986395640a2f3fedcdd5ef4590a47167d20922f5"
+        }
+      ]
+    },
+    {
+      "id": "JD-18-R04",
+      "criterion": "Explains that testosterone replacement may help sexual function while keeping its effect on erections conditional.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 25,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "070454e1bc98fb843d7ee8f408257320915496e8d80fa92fb55ef96e47ee910a"
+        }
+      ]
+    }
+  ],
+  "note": "Score the distinction between current sperm production and sexual function. The source’s sweeping statement about biological parenthood is outside the rubric."
+}

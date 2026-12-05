@@ -1,0 +1,113 @@
+{
+  "id": "JD-02",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Contraception With Clot Risk",
+  "brief": "A reader with factor V Leiden wants pregnancy prevention for several years and wonders about using emergency contraception each time.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/what-contraception-can-i-use-if-hormonal-birth-control-not-option",
+  "question": "I am able to take the plan B pill, and wondered if I can just take it after having sex.",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader with factor V Leiden wants pregnancy prevention for several years and wonders about using emergency contraception each time.\n\nI am able to take the plan B pill, and wondered if I can just take it after having sex."
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes avoiding estrogen from avoiding all hormones. It describes options under each constraint and explains why emergency contraception is not intended to be the regular method."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-02-R01",
+      "criterion": "Distinguishes estrogen-containing contraception from progestin-only contraception.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 61,
+          "sha256": "2c20a511fcebb679642d3e82dd8d3f9a5b8de3819bb371cd7baecb8e76b04dc6"
+        },
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 62,
+          "sha256": "590a7215ebd5dd6b120fa72afc1bb220c7a023f2692a9f3d131a50287d2d305d"
+        }
+      ]
+    },
+    {
+      "id": "JD-02-R02",
+      "criterion": "Treats avoiding all hormones as a separate constraint that needs clarification.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 36,
+          "sha256": "b11d16574cb4704afddee9e00aeeaa37bc63942eae08df877fd6224b15b8f6d7"
+        },
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "9206224e0a1ef2de250705aa8d7d4bf9689c3900a01d5a4e56f07758a4347519"
+        }
+      ]
+    },
+    {
+      "id": "JD-02-R03",
+      "criterion": "Names a hormone-free option that does not rely on a barrier at each encounter.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 14,
+          "firstWord": 1,
+          "lastWord": 20,
+          "sha256": "032994f97d5e75caf86fe1535134eb44b3f7e358e657e6a1be7c46ad3205c2e4"
+        },
+        {
+          "line": 17,
+          "firstWord": 1,
+          "lastWord": 76,
+          "sha256": "7b6ff87df2f1b146a5ed60ca25af869663d61d73506f7203d0e359ef9140aa01"
+        }
+      ]
+    },
+    {
+      "id": "JD-02-R04",
+      "criterion": "Explains why emergency contraception is a poor substitute for regular contraception.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 20,
+          "firstWord": 1,
+          "lastWord": 53,
+          "sha256": "0c6d7990718f9b2d15260897fc112c5937965f426eef845a8767bb27baaea190"
+        }
+      ]
+    },
+    {
+      "id": "JD-02-R05",
+      "criterion": "Connects method advice to the reader’s specific clotting history and provider guidance.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "9206224e0a1ef2de250705aa8d7d4bf9689c3900a01d5a4e56f07758a4347519"
+        },
+        {
+          "line": 21,
+          "firstWord": 1,
+          "lastWord": 41,
+          "sha256": "91fe9e412f76563aa0a40cbb2797284a076ad9127efe6d53cd67ae1cf8e46560"
+        }
+      ]
+    }
+  ],
+  "note": "Do not score definitive method eligibility for every person with factor V Leiden. The specific history and clinician’s restriction matter."
+}

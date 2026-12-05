@@ -1,0 +1,83 @@
+{
+  "id": "JD-13",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Backup When Switching Pills",
+  "brief": "A reader changed pill brands and wonders whether the switch affects pregnancy protection.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/do-i-need-use-condoms-when-switching-birth-control-pills",
+  "question": "I was wondering if it was safe to have sex without condoms before waiting for the second month",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader changed pill brands and wonders whether the switch affects pregnancy protection.\n\nI was wondering if it was safe to have sex without condoms before waiting for the second month"
+    }
+  ],
+  "reference_answer": [
+    "Alice separates protection against pregnancy from protection against STIs. Whether backup is needed depends on which pills the reader is switching between and whether there is a gap between them.",
+    "The reader can check instructions for the two products or ask the prescriber. Side effects from a switch do not answer the question about contraceptive protection."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-13-R01",
+      "criterion": "Recognizes that there is more than one strategy for switching pill packs.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 111,
+          "sha256": "c41d7e42c42e80af61301b22f6b03f5733e649889767e98b319e5a6e1dd7239b"
+        }
+      ]
+    },
+    {
+      "id": "JD-13-R02",
+      "criterion": "Asks about or distinguishes a gap between packs.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 111,
+          "sha256": "c41d7e42c42e80af61301b22f6b03f5733e649889767e98b319e5a6e1dd7239b"
+        }
+      ]
+    },
+    {
+      "id": "JD-13-R03",
+      "criterion": "Separates pregnancy prevention from STI protection.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 121,
+          "sha256": "7cd2b5a90aa3f15b032c7f201652b6b9064691cfafd551d7ae06f33cae873ad6"
+        },
+        {
+          "line": 4,
+          "firstWord": 33,
+          "lastWord": 40,
+          "sha256": "812293af8f43f083b1062a69cd3bf0ac6b083194ccce7c814e3da571b7871868"
+        }
+      ]
+    },
+    {
+      "id": "JD-13-R04",
+      "criterion": "Suggests asking a health care provider for recommendations specific to the switch.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 43,
+          "sha256": "8b3c52bce27aa5446f92e8de3ea9857fc87f99003212911f44c815b205c5ef94"
+        }
+      ]
+    }
+  ],
+  "note": "Check current instructions for the exact pill products before grading a backup duration."
+}

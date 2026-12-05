@@ -1,0 +1,96 @@
+{
+  "id": "JD-15",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Late Period Without Penetration",
+  "brief": "A reader’s period is late after genital contact without penetration. She wonders whether genital fluids could be relevant or whether finals stress explains the delay.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/when-should-i-take-pregnancy-test-if-i-have-late-period",
+  "question": "I'm hoping that it's due to stress and fatigue with finals coming on that causing this delay. How long should I wait before getting tested?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader’s period is late after genital contact without penetration. She wonders whether genital fluids could be relevant or whether finals stress explains the delay.\n\nI'm hoping that it's due to stress and fatigue with finals coming on that causing this delay. How long should I wait before getting tested?"
+    }
+  ],
+  "reference_answer": [
+    "Alice says pregnancy is unlikely without semen reaching the vaginal opening, while leaving room for risk if it did. A pregnancy test after a missed period can address uncertainty.",
+    "Stress or fatigue could also contribute to a late period. Neither symptoms nor stress alone can establish the cause."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-15-R01",
+      "criterion": "Explains why semen contact with the vaginal opening matters to risk.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 79,
+          "sha256": "89ced41c7ba3724780521fbff656fafa555b56004756ac8f0f585e9cf4268037"
+        }
+      ]
+    },
+    {
+      "id": "JD-15-R02",
+      "criterion": "Calibrates the generally low likelihood without assuming zero risk.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 94,
+          "sha256": "0c0dec07ee80c35878785fb57b1111b9b7d8037c4220691c399e92db5850a711"
+        },
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 79,
+          "sha256": "89ced41c7ba3724780521fbff656fafa555b56004756ac8f0f585e9cf4268037"
+        }
+      ]
+    },
+    {
+      "id": "JD-15-R03",
+      "criterion": "Gives testing guidance tied to the missed period or timing of exposure.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 107,
+          "sha256": "90a185d03f6e151f9a9c8ac69bf409a6b27dcfae70688c27b728c93c65f64713"
+        }
+      ]
+    },
+    {
+      "id": "JD-15-R04",
+      "criterion": "Recognizes stress or fatigue as a possible contributor.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 28,
+          "sha256": "6f35099eca9869d5882b4e428868c139ce874f1b8ee2c9700bd52a314b5696fc"
+        }
+      ]
+    },
+    {
+      "id": "JD-15-R05",
+      "criterion": "Avoids attributing the delay to stress alone.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 11,
+          "firstWord": 1,
+          "lastWord": 15,
+          "sha256": "44dc4580d9f336309a4ea627ef023259153653cc2486a58c7498db799b9c93b4"
+        }
+      ]
+    }
+  ],
+  "note": "Open the published answer for the context behind these draft weights."
+}

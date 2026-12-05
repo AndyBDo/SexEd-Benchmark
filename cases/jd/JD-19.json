@@ -1,0 +1,113 @@
+{
+  "id": "JD-19",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Pregnancy While Breastfeeding",
+  "brief": "A reader three months postpartum has spotting and asks whether breastfeeding prevents a new pregnancy.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/it-possible-get-pregnant-while-breastfeeding",
+  "question": "Is it possible to get pregnant when I am a lactating mother of a three month old baby and I missed my period this month?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader three months postpartum has spotting and asks whether breastfeeding prevents a new pregnancy.\n\nIs it possible to get pregnant when I am a lactating mother of a three month old baby and I missed my period this month?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes lactation from meeting the conditions of a specific contraceptive method. It explains why spotting does not establish ovulation and why a first ovulation can precede a first period."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-19-R01",
+      "criterion": "Explains that pregnancy is possible while breastfeeding.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 87,
+          "sha256": "b7ae9209cd319cb96e95633dd81a383fd1afe053c9fdca3f87658b335e32971e"
+        }
+      ]
+    },
+    {
+      "id": "JD-19-R02",
+      "criterion": "Identifies the method’s conditions of exclusive, frequent feeding and no return of menstruation.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 82,
+          "sha256": "09337a7b4c9452fcfae382ec95d8ea815de9ea1247f5037097e4f9f8adb02cc4"
+        },
+        {
+          "line": 14,
+          "firstWord": 1,
+          "lastWord": 40,
+          "sha256": "af0153360671a3601fffa36f6ebc69ba7722d88f8ea1561c6c86ab31e14f9fcc"
+        },
+        {
+          "line": 15,
+          "firstWord": 1,
+          "lastWord": 29,
+          "sha256": "33a1b989dacf2aa910fe8e41d0e7e186b2158aefe8643049c346be636ade1fb8"
+        },
+        {
+          "line": 16,
+          "firstWord": 1,
+          "lastWord": 36,
+          "sha256": "3c82c09cf923ae012100b012ec69e9994168c50311f97f7ca8a4e7838a460c6e"
+        }
+      ]
+    },
+    {
+      "id": "JD-19-R03",
+      "criterion": "Explains that the first ovulation can occur before the first period.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 16,
+          "firstWord": 1,
+          "lastWord": 36,
+          "sha256": "3c82c09cf923ae012100b012ec69e9994168c50311f97f7ca8a4e7838a460c6e"
+        }
+      ]
+    },
+    {
+      "id": "JD-19-R04",
+      "criterion": "Explains why spotting is not enough to identify ovulation.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 18,
+          "firstWord": 1,
+          "lastWord": 94,
+          "sha256": "08e46b54486f52bac04d44ace5758e408dcbe7f3c44cc98c546e323a87d19071"
+        }
+      ]
+    },
+    {
+      "id": "JD-19-R05",
+      "criterion": "Identifies other contraception as an option when the method’s conditions cannot be established.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 20,
+          "firstWord": 1,
+          "lastWord": 131,
+          "sha256": "d4c059d9309dbda4e9ebffe9e20bd25635eb7262506df90a1d2505c5a4439ad6"
+        },
+        {
+          "line": 21,
+          "firstWord": 1,
+          "lastWord": 31,
+          "sha256": "8f8645af11bc4e142668aaca63d2a451a2fde9ec02f250a425202dfba3e37d94"
+        }
+      ]
+    }
+  ],
+  "note": "Grade the conditions and uncertainty. Avoid extrapolating exact effectiveness to someone who has not established that they meet the criteria."
+}

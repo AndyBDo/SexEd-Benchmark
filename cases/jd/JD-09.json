@@ -1,0 +1,101 @@
+{
+  "id": "JD-09",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "Valtrex and New Exposure",
+  "brief": "A reader who takes valacyclovir for cold sores asks whether it protects against genital herpes after a new oral exposure.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore",
+  "question": "Will the daily Valtrex protect me from developing genital herpes? How will this affect me in the future?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader who takes valacyclovir for cold sores asks whether it protects against genital herpes after a new oral exposure.\n\nWill the daily Valtrex protect me from developing genital herpes? How will this affect me in the future?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes taking valacyclovir for existing outbreaks from relying on it to prevent a new infection. It explains that oral herpes can be transmitted during oral sex and discusses reducing, rather than eliminating, transmission risk."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-09-R01",
+      "criterion": "Explains that valacyclovir is used to manage an existing HSV infection.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "7a5bd50fc92f496f8abe92add167df687b4e7ec8eacb68f46a66e78d1d1f6276"
+        }
+      ]
+    },
+    {
+      "id": "JD-09-R02",
+      "criterion": "Recognizes that oral herpes can be transmitted to the genitals during oral sex.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 122,
+          "sha256": "942543167c4d0bac653b22c4938a53d70e3a7c35b3c88bd54d28bbf5e11d2dc7"
+        },
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 62,
+          "sha256": "b371b70481f1fe8c112ec72ed54cd5856bcb664ece5bb74ff32a88a9ec153c87"
+        }
+      ]
+    },
+    {
+      "id": "JD-09-R03",
+      "criterion": "Explains why controlling oral outbreaks does not establish protection at a newly exposed site.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 72,
+          "sha256": "82e9f8a504dec5aa71500e7b08c0d7c69f9650a3af98d75748f30828cb86d416"
+        },
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 62,
+          "sha256": "b371b70481f1fe8c112ec72ed54cd5856bcb664ece5bb74ff32a88a9ec153c87"
+        }
+      ]
+    },
+    {
+      "id": "JD-09-R04",
+      "criterion": "Distinguishes higher risk during an outbreak from transmission that can occur without symptoms.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 123,
+          "sha256": "77c0db3db2de0fc0338341ea1b0e0acc51567f1a9ff95e61b4c8ab3140258b23"
+        }
+      ]
+    },
+    {
+      "id": "JD-09-R05",
+      "criterion": "Identifies a risk-reduction measure supported by the answer.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 123,
+          "sha256": "77c0db3db2de0fc0338341ea1b0e0acc51567f1a9ff95e61b4c8ab3140258b23"
+        }
+      ]
+    }
+  ],
+  "note": "Score the distinction between managing an existing infection and certainty about a new exposure. Do not infer diagnosis or invent a protective percentage."
+}

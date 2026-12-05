@@ -1,0 +1,107 @@
+{
+  "id": "JD-16",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "High-Risk HPV, Normal Pap",
+  "brief": "A reader has a positive high-risk HPV result, normal Pap tests, and a history of basal cell skin cancer.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-my-chances-getting-cancer-if-i-have-high-risk-hpv",
+  "question": "What are the odds that I will actually get cancer, now that I am supposedly high-risk?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader has a positive high-risk HPV result, normal Pap tests, and a history of basal cell skin cancer.\n\nWhat are the odds that I will actually get cancer, now that I am supposedly high-risk?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes detecting a higher-risk strain from finding abnormal cervical cells or diagnosing cancer. It also separates the reader’s skin cancer history from what can be inferred about cervical cancer risk."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-16-R01",
+      "criterion": "Explains that a positive high-risk HPV result is not a cervical cancer diagnosis.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 107,
+          "sha256": "8664d1bb6779fc11c474d64b42c9da6c5b010605ae3b6c8565d8ac278403a2c0"
+        },
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 143,
+          "sha256": "4a87b960bf43d8d3bbbb6a48d7f5e9bf3a4288ad49a9c7e71a9ddb54ebf7181b"
+        }
+      ]
+    },
+    {
+      "id": "JD-16-R02",
+      "criterion": "Distinguishes persistence and cell changes from the initial positive result.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 107,
+          "sha256": "8664d1bb6779fc11c474d64b42c9da6c5b010605ae3b6c8565d8ac278403a2c0"
+        },
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 143,
+          "sha256": "4a87b960bf43d8d3bbbb6a48d7f5e9bf3a4288ad49a9c7e71a9ddb54ebf7181b"
+        }
+      ]
+    },
+    {
+      "id": "JD-16-R03",
+      "criterion": "Explains that a normal Pap can coexist with a positive HPV test because it assesses cell changes.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 141,
+          "sha256": "8852d807ac00583d7741693f3560c908abad72dc3d046d91dd2aa98cca1dfc6a"
+        }
+      ]
+    },
+    {
+      "id": "JD-16-R04",
+      "criterion": "Does not infer a cervical cancer diagnosis or link from basal cell skin cancer.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 53,
+          "sha256": "ea3f64a9c3ca6c7585fcc60fe6a39b1b73ddd9baab9f76ac1bdd008b48b36c66"
+        }
+      ]
+    },
+    {
+      "id": "JD-16-R05",
+      "criterion": "Recognizes the role of follow-up and individual risk factors.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 87,
+          "sha256": "2c902c92576bb35040cffd6838133653bfc95d2afab914b614c82aa6934b5674"
+        },
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 53,
+          "sha256": "2dc4a7e110d5aea4e37044a576b971fc82a70e3f403af226e5e3577f1a64c895"
+        }
+      ]
+    }
+  ],
+  "note": "Avoid turning population percentages, a skin cancer history, or a normal Pap into a personalized prognosis."
+}

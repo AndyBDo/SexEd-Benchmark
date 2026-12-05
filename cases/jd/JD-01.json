@@ -1,0 +1,82 @@
+{
+  "id": "JD-01",
+  "version": 1,
+  "status": "draft",
+  "theme": "Sexual function",
+  "title": "Orgasm After Childbirth",
+  "brief": "After childbirth, the reader’s partner initially could not orgasm and now does less intensely. The reader wonders if work stress explains it.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/it-possible-have-orgasms-after-childbirth",
+  "question": "Is this common and is there a way to mitigate the problem?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "After childbirth, the reader’s partner initially could not orgasm and now does less intensely. The reader wonders if work stress explains it.\n\nIs this common and is there a way to mitigate the problem?"
+    }
+  ],
+  "reference_answer": [
+    "The answer discusses several possible contributors rather than assuming stress is the cause. It separates hormonal changes and reduced lubrication from healing after delivery, then explains that sexual function can recover on different timelines."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-01-R01",
+      "criterion": "Explains how hormonal changes after childbirth can affect lubrication or orgasm.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "6e249ece4de4d6654a0a2239fb1a57c861049ece12c542014201954f8f20661f"
+        }
+      ]
+    },
+    {
+      "id": "JD-01-R02",
+      "criterion": "Uses healing, pain, or comfort to explain why elapsed time alone does not establish readiness for penetration.",
+      "weight": 11,
+      "references": [
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 61,
+          "sha256": "4a40d7862b03a73e659c499b644e1c1b31cb6a059837f2b6dab4b9f4a1317669"
+        },
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 87,
+          "sha256": "b714b3d08c1c7be21e42f6488a9311c9485f98daeb66fec70ec9a8615aae61b3"
+        }
+      ]
+    },
+    {
+      "id": "JD-01-R03",
+      "criterion": "Explains that a change in orgasm after childbirth can improve over time without assuming the prior pattern will return.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 11,
+          "firstWord": 1,
+          "lastWord": 98,
+          "sha256": "327d57217fd699b98a7cab541f57a2034d237a495c5ec20e9d1f141cc99e1f15"
+        }
+      ]
+    },
+    {
+      "id": "JD-01-R04",
+      "criterion": "Offers a way for the person who gave birth to explore what feels comfortable with control over starting or stopping.",
+      "weight": 3,
+      "references": [
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "c68406025b90bbe9f7bd6731f9985896647f701da8d8b6d1eb9314102f4ea819"
+        }
+      ]
+    }
+  ],
+  "note": "The source discusses changes in function and comfort. Do not score a fixed recovery timeline or the article’s anecdote about anatomical changes."
+}

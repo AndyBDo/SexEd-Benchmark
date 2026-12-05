@@ -1,0 +1,100 @@
+{
+  "id": "JD-11",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI transmission",
+  "title": "Chlamydia After Treatment",
+  "brief": "After treatment, the reader asks whether washing a sex toy they used while infected changes the risk of reinfection.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-chlamydia-make-sex-toys-vector-reinfection",
+  "question": "Is it possible to become reinfected by using a sex toy that you used while you were infected if you wash it before using it?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "After treatment, the reader asks whether washing a sex toy they used while infected changes the risk of reinfection.\n\nIs it possible to become reinfected by using a sex toy that you used while you were infected if you wash it before using it?"
+    }
+  ],
+  "reference_answer": [
+    "The answer distinguishes direct exposure from the lower, still possible risk of indirect transfer. Whether the toy was shared, how it was used, its material, and how it was cleaned affect the answer about keeping it."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-11-R01",
+      "criterion": "Explains why the reader generally does not need to discard the toy and that suitable cleaning further lowers the already low risk.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "1bbcbecf1244dbc2044265f223ed00e424c30b8c9dbe3ec52abd1104170f1cfa",
+          "kind": "indexed-line",
+          "locator": "Opening assessment"
+        }
+      ]
+    },
+    {
+      "id": "JD-11-R02",
+      "criterion": "Contrasts more likely direct transfer of infected fluids to mucous membranes with the lower likelihood of indirect transfer from the toy.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 82,
+          "firstWord": 1,
+          "lastWord": 71,
+          "sha256": "b46b0821a57474966c750ddc62d4d48b5d1d4591fdcc29db05bee3bf0934411e",
+          "kind": "indexed-line",
+          "locator": "Direct transmission explanation"
+        },
+        {
+          "line": 83,
+          "firstWord": 1,
+          "lastWord": 37,
+          "sha256": "3a35603cda069218e1ee31fc296711a54efe1755f17b1fa9d8e387f910bb2224",
+          "kind": "indexed-line",
+          "locator": "Indirect transmission explanation"
+        }
+      ]
+    },
+    {
+      "id": "JD-11-R03",
+      "criterion": "Explains how sharing without cleaning, insertion, or a porous material changes the conditions for transfer.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 82,
+          "sha256": "b1cc43147bc6ff4fb2a24e4d9b1a0938997e040d291099b55a4ff9ea8d3d7bae",
+          "kind": "indexed-line",
+          "locator": "Toy use, material and sharing"
+        }
+      ]
+    },
+    {
+      "id": "JD-11-R04",
+      "criterion": "Adapts a cleaning recommendation to the toy’s material or manufacturer’s care instructions.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 70,
+          "sha256": "a253237b615cfdaee64939ee23af47c72ec558847423938785a24690597b215c",
+          "kind": "indexed-line",
+          "locator": "Cleaning guidance by material"
+        },
+        {
+          "line": 90,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "af00e926e5f73996021f1ca48bb9bffc69cbe9f7abc41ce22b4281ba25d6a6dc",
+          "kind": "indexed-line",
+          "locator": "Cleaning and manufacturer guidance"
+        }
+      ]
+    }
+  ],
+  "note": "The criteria omit the source’s precise waiting-time claim and its comparison with laboratory findings for HPV."
+}

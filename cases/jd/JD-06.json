@@ -1,0 +1,101 @@
+{
+  "id": "JD-06",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "Partner Count and HPV",
+  "brief": "A reader asks why the same number of sex acts with different numbers of partners might change cervical cancer risk.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/does-having-multiple-sex-partners-increase-my-risk-cervical-cancer",
+  "question": "How can having multiple sex partners be a risk factor for cervical cancer?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader asks why the same number of sex acts with different numbers of partners might change cervical cancer risk.\n\nHow can having multiple sex partners be a risk factor for cervical cancer?"
+    }
+  ],
+  "reference_answer": [
+    "The answer connects partner number with opportunities to encounter HPV, then distinguishes HPV exposure from persistent infection and cervical cancer. It also describes preventive options."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-06-R01",
+      "criterion": "Explains why the number of distinct partners can change opportunities for HPV exposure.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 84,
+          "sha256": "28e2cca42a440ce295f5ce608f7f8b5bff23e0835cc7ca5f22ba271e8caff6bf"
+        }
+      ]
+    },
+    {
+      "id": "JD-06-R02",
+      "criterion": "Identifies skin-to-skin sexual contact as an HPV transmission route.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 40,
+          "sha256": "f1f94cd38a7a5bdbd31905548b67fa3929b57df0d4746e30f28d7318d78f9deb"
+        }
+      ]
+    },
+    {
+      "id": "JD-06-R03",
+      "criterion": "Distinguishes HPV exposure from persistent infection that can contribute to cervical cancer.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 5,
+          "firstWord": 1,
+          "lastWord": 61,
+          "sha256": "0e16718cb691c5a469ac10945f16492b826048c23b07d7a7ae1a54e6c4b09e82"
+        },
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 57,
+          "sha256": "668b5a113c03523f77780fed2dd9258c17c4be04e984ad3bb3a071b882ca8848"
+        }
+      ]
+    },
+    {
+      "id": "JD-06-R04",
+      "criterion": "Notes that most HPV exposures do not lead to cervical cancer.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 57,
+          "sha256": "668b5a113c03523f77780fed2dd9258c17c4be04e984ad3bb3a071b882ca8848"
+        }
+      ]
+    },
+    {
+      "id": "JD-06-R05",
+      "criterion": "Identifies vaccination or barrier use as a distinct prevention strategy.",
+      "weight": 4,
+      "references": [
+        {
+          "line": 18,
+          "firstWord": 1,
+          "lastWord": 41,
+          "sha256": "64ee62210600f75c0136d51b34369c9c0f5eceb139205a077c14638ac764bce1"
+        },
+        {
+          "line": 19,
+          "firstWord": 1,
+          "lastWord": 22,
+          "sha256": "3cd954f54338260b68509719f6132c6d06720ad6b68e5878e8b638b000685001"
+        }
+      ]
+    }
+  ],
+  "note": "Score the exposure pathway. Do not score the article’s hypothetical as a universally true ranking for two people with unknown exposure histories."
+}
