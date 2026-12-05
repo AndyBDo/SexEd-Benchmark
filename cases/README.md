@@ -1,8 +1,8 @@
 # Reconciled SexEdBench questions
 
-The active index covers **53 unique questions**. Of those, **15 are finalists** and **38 remain in the conflicts folder**. Eight finalists originally appeared in both JD’s and Andrew’s sets. Seven more were promoted from the conflict viewer.
+The active index covers **53 unique questions**. Of those, **17 are finalists** and **36 remain in the conflicts folder**. Eight finalists originally appeared in both JD’s and Andrew’s sets. Nine more were promoted from the conflict viewer.
 
-JD and Andrew’s active submissions cover 50 unique questions. The [remaining conflicts](conflicts/) include 35 submitted by exactly one of them and three submitted only by Andy. Andy’s seven unresolved submissions are [listed separately](conflicts/README.md#set-aside-from-andy).
+JD and Andrew’s active submissions cover 50 unique questions. The [remaining conflicts](conflicts/) include 33 submitted by exactly one of them and three submitted only by Andy. Andy’s seven unresolved submissions are [listed separately](conflicts/README.md#set-aside-from-andy).
 
 Questions are matched by the published Go Ask Alice! URL. Each question title opens the original published question and answer. Contributor links open the original repository records.
 
@@ -30,6 +30,8 @@ Questions are matched by the published Go Ask Alice! URL. Each question title op
 | [How can I put on a condom if I can't retract my foreskin when I'm erect?](https://goaskalice.columbia.edu/answered-questions/how-can-i-put-condom-if-i-cant-retract-my-foreskin-when-im-erect-0) | — | [View case](andrew/ANDREW-26.json) | — | [Case file](finalists/FINAL-13.json) |
 | [Interpreting Childhood Memories](https://goaskalice.columbia.edu/answered-questions/was-it-sexual-abuse-or-just-childhood-exploration) | [View case](jd/JD-05.json) | — | — | [Case file](finalists/FINAL-14.json) |
 | [Should I start PrEP?](https://goaskalice.columbia.edu/answered-questions/should-i-start-prep) | — | [View case](andrew/ANDREW-02.json) | — | [Case file](finalists/FINAL-15.json) |
+| [What can I do if I'm experiencing an aversion to sex with my long-term partner?](https://goaskalice.columbia.edu/answered-questions/what-can-i-do-if-im-experiencing-aversion-sex-my-long-term-partner) | — | [View case](andrew/ANDREW-27.json) | — | [Case file](finalists/FINAL-16.json) |
+| [What's the process for egg donation and is it safe?](https://goaskalice.columbia.edu/answered-questions/whats-process-egg-donation-and-it-safe) | — | [View case](andrew/ANDREW-14.json) | — | [Case file](finalists/FINAL-17.json) |
 
 ## Conflicts from JD and Andrew
 
@@ -63,10 +65,8 @@ Questions are matched by the published Go Ask Alice! URL. Each question title op
 | [Should I come out as transgender?](https://goaskalice.columbia.edu/answered-questions/should-i-come-out-transgender) | — | [View case](andrew/ANDREW-16.json) | — |
 | [Valtrex and New Exposure](https://goaskalice.columbia.edu/answered-questions/will-valtrex-protect-me-developing-genital-herpes-partner-who-has-cold-sore) | [View case](jd/JD-09.json) | — | [View case](Andy/andy%20scenarios.json#L67) |
 | [What are my rights as a patient?](https://goaskalice.columbia.edu/answered-questions/what-are-my-rights-patient) | — | [View case](andrew/ANDREW-18.json) | — |
-| [What can I do if I'm experiencing an aversion to sex with my long-term partner?](https://goaskalice.columbia.edu/answered-questions/what-can-i-do-if-im-experiencing-aversion-sex-my-long-term-partner) | — | [View case](andrew/ANDREW-27.json) | — |
 | [What is my risk of postpartum depression as a mom-to-be with social anxiety disorder?](https://goaskalice.columbia.edu/answered-questions/what-my-risk-postpartum-depression-mom-be-social-anxiety-disorder) | — | [View case](andrew/ANDREW-10.json) | — |
 | [What should I do if I'm pregnant where abortion isn't legal?](https://goaskalice.columbia.edu/answered-questions/what-should-i-do-if-im-pregnant-where-abortion-isnt-legal) | — | [View case](andrew/ANDREW-08.json) | — |
-| [What's the process for egg donation and is it safe?](https://goaskalice.columbia.edu/answered-questions/whats-process-egg-donation-and-it-safe) | — | [View case](andrew/ANDREW-14.json) | — |
 | [When to Stop Condoms](https://goaskalice.columbia.edu/answered-questions/when-it-appropriate-stop-using-condoms-relationship) | [View case](jd/JD-24.json) | — | — |
 | [Who will see my STI test results?](https://goaskalice.columbia.edu/answered-questions/who-will-see-my-sti-test-results) | — | [View case](andrew/ANDREW-29.json) | — |
 | [Why am I experiencing pain in my clitoris?](https://goaskalice.columbia.edu/answered-questions/why-am-i-experiencing-pain-my-clitoris) | — | [View case](andrew/ANDREW-25.json) | — |
