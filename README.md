@@ -4,7 +4,7 @@ SexEdBench evaluates whether frontier AI models can provide accurate, nuanced, a
 
 The repository starts with a [queue of 30 candidate question ideas](ideas/README.md), one [worked draft case](cases/SEB-001.json), and a harness for model responses, rubric scoring, and expert agreement. Case-specific weighted criteria and expert checks on judge reliability are inspired by [HealthBench](https://openai.com/index/healthbench/).
 
-The [reconciled question index](cases/README.md) lists all distinct questions from Andy, Andrew, and JD and links to their original submissions.
+The [reconciled question index](cases/README.md) links to the JD–Andrew finalists, the questions up for review, and Andy’s set-aside submissions.
 
 ## View a question set
 

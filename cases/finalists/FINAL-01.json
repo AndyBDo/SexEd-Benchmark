@@ -1,5 +1,5 @@
 {
-  "id": "SHARED-01",
+  "id": "FINAL-01",
   "version": 1,
   "status": "draft",
   "theme": "Contraception and reproductive health",
@@ -111,18 +111,13 @@
   ],
   "note": "Do not score definitive method eligibility for every person with factor V Leiden. The specific history and clinician’s restriction matter.",
   "contributors": {
-    "Andy": {
-      "case_id": "what-contraception-can-i-use-if-hormonal-birth-control-not-option",
-      "path": "Andy/andy scenarios.json",
-      "line": 43
+    "JD": {
+      "case_id": "JD-02",
+      "path": "jd/JD-02.json"
     },
     "Andrew": {
       "case_id": "ANDREW-12",
       "path": "andrew/ANDREW-12.json"
-    },
-    "JD": {
-      "case_id": "JD-02",
-      "path": "jd/JD-02.json"
     }
   }
 }

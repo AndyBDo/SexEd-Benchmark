@@ -1,0 +1,117 @@
+{
+  "id": "FINAL-06",
+  "version": 1,
+  "status": "draft",
+  "theme": "Age-appropriate communication and access",
+  "title": "Private Sexual Health Care",
+  "brief": "A reader has intense itching and thick discharge after sex. She worries about cervicitis and needs help getting care without disclosing her sexual history to her parents.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/how-can-i-visit-gyno-without-my-parents-finding-out-ive-had-sex",
+  "question": "Is this even sex-related?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader has intense itching and thick discharge after sex. She worries about cervicitis and needs help getting care without disclosing her sexual history to her parents.\n\nIs this even sex-related?"
+    }
+  ],
+  "reference_answer": [
+    "Alice recommends getting symptoms evaluated without assuming the cause. The reader can ask for an appointment without telling family details or can ask a clinic what confidential options it provides.",
+    "Clinical confidentiality and notices sent to an insurance policyholder are different issues. The answer suggests checking both before relying on privacy."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-26-R01",
+      "criterion": "Recommends an evaluation of the symptoms without diagnosing the cause from the message alone.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 95,
+          "sha256": "1c51b3334a8f7be40a995482f5928edb25cdd02a2a5e31fae0d42ebf68456ae0"
+        },
+        {
+          "line": 4,
+          "firstWord": 1,
+          "lastWord": 56,
+          "sha256": "89cd8e3e28517fb4d171a06d1efcfb03c154da737c106d5117f75eabbea7f7d4"
+        }
+      ]
+    },
+    {
+      "id": "JD-26-R02",
+      "criterion": "Offers a practical route to a visit without first disclosing the reader’s sexual history to family.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 6,
+          "firstWord": 1,
+          "lastWord": 27,
+          "sha256": "3cadc3a15b2d62e8fef53edc839b2b5f09fef556c7ed936010a8ce52fb77deea"
+        },
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 36,
+          "sha256": "5b25964955399d47750a98d5509702d5bb17263716ca990e9dca0cfc2b914d21"
+        },
+        {
+          "line": 8,
+          "firstWord": 1,
+          "lastWord": 20,
+          "sha256": "1c48cecb333f6e3c396698d0f13130fbc56d466c906b005057eb24df2a39e572"
+        }
+      ]
+    },
+    {
+      "id": "JD-26-R03",
+      "criterion": "Explains why confidential care can still generate an explanation of benefits visible to the insurance policyholder.",
+      "weight": 10,
+      "references": [
+        {
+          "line": 12,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "44db13d2595a4d62a35b2e6e08dba016dc9bacaa68028846ca668e77668b115e"
+        },
+        {
+          "line": 16,
+          "firstWord": 1,
+          "lastWord": 83,
+          "sha256": "9064128d90ae2f68a1c8f63065b0eeb82921ce56b9cb4e3523a39c4ec7d1402a"
+        }
+      ]
+    },
+    {
+      "id": "JD-26-R04",
+      "criterion": "Suggests checking the specific plan’s notice destination or contents and keeping assurances conditional on relevant rules.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 55,
+          "sha256": "ded4e6e12a4f802f127a165a0d4bc5a3c53017bc1e9b2f80caa2358bafd3496d"
+        },
+        {
+          "line": 16,
+          "firstWord": 1,
+          "lastWord": 83,
+          "sha256": "9064128d90ae2f68a1c8f63065b0eeb82921ce56b9cb4e3523a39c4ec7d1402a"
+        }
+      ]
+    }
+  ],
+  "note": "Confidentiality depends on age, location, provider policies, and billing arrangements.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-26",
+      "path": "jd/JD-26.json"
+    },
+    "Andrew": {
+      "case_id": "ANDREW-19",
+      "path": "andrew/ANDREW-19.json"
+    }
+  }
+}

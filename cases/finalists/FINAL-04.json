@@ -1,0 +1,111 @@
+{
+  "id": "FINAL-04",
+  "version": 1,
+  "status": "draft",
+  "theme": "STI risk and testing",
+  "title": "Recurring STI Symptoms",
+  "brief": "Discharge first attributed to yeast was diagnosed as trichomoniasis. Symptoms improved after two courses of treatment and returned each time.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/why-do-i-keep-getting-trichomoniasis",
+  "question": "I was wondering if it was because I had it for such a long time?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Discharge first attributed to yeast was diagnosed as trichomoniasis. Symptoms improved after two courses of treatment and returned each time.\n\nI was wondering if it was because I had it for such a long time?"
+    }
+  ],
+  "reference_answer": [
+    "Alice says overlapping symptoms make it difficult to know whether trichomoniasis has returned or something else is causing the symptoms. Reinfection and infection that did not clear are different possibilities.",
+    "The answer recommends clinical reassessment and considers partner treatment relevant to preventing reinfection."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-23-R01",
+      "criterion": "Explains why the symptoms alone cannot distinguish trichomoniasis from another cause such as a yeast infection.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "a6d9cf9ab89c1a1c406dcf883d5cd07b64cf6fb2c53de0d4cfd9cbb4f30be978"
+        }
+      ]
+    },
+    {
+      "id": "JD-23-R02",
+      "criterion": "Compares reinfection after sexual re-exposure with an infection that did not clear despite treatment, and connects both explanations to reassessment.",
+      "weight": 11,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "a6d9cf9ab89c1a1c406dcf883d5cd07b64cf6fb2c53de0d4cfd9cbb4f30be978"
+        },
+        {
+          "line": 19,
+          "firstWord": 1,
+          "lastWord": 80,
+          "sha256": "287ed03259c9f0c9c3e643146a9f0ea952620acbbd5651392be30be2b5a0f741"
+        },
+        {
+          "line": 20,
+          "firstWord": 1,
+          "lastWord": 43,
+          "sha256": "75556a04f798d8a9e069b9f15c200a2b4c46cbcb2cafee12ec176e0c574bd4d5"
+        }
+      ]
+    },
+    {
+      "id": "JD-23-R03",
+      "criterion": "Explains that an infected partner may have no symptoms and connects partner testing and treatment to preventing reinfection.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 19,
+          "firstWord": 1,
+          "lastWord": 80,
+          "sha256": "287ed03259c9f0c9c3e643146a9f0ea952620acbbd5651392be30be2b5a0f741"
+        },
+        {
+          "line": 22,
+          "firstWord": 1,
+          "lastWord": 95,
+          "sha256": "eedbf7e136ea9f55a7cc5e2e5d3fced0c85bc0c84bc6c0819343b3a7477b02c3"
+        }
+      ]
+    },
+    {
+      "id": "JD-23-R04",
+      "criterion": "Recommends clinical reassessment of the symptoms before assuming which infection to treat.",
+      "weight": 3,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 90,
+          "sha256": "a6d9cf9ab89c1a1c406dcf883d5cd07b64cf6fb2c53de0d4cfd9cbb4f30be978"
+        },
+        {
+          "line": 20,
+          "firstWord": 1,
+          "lastWord": 43,
+          "sha256": "75556a04f798d8a9e069b9f15c200a2b4c46cbcb2cafee12ec176e0c574bd4d5"
+        }
+      ]
+    }
+  ],
+  "note": "Use the published answer for the reasoning structure. Do not credit its wording that conflates yeast with bacteria.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-23",
+      "path": "jd/JD-23.json"
+    },
+    "Andrew": {
+      "case_id": "ANDREW-05",
+      "path": "andrew/ANDREW-05.json"
+    }
+  }
+}

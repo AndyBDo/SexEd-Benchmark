@@ -1,0 +1,134 @@
+{
+  "id": "FINAL-05",
+  "version": 1,
+  "status": "draft",
+  "theme": "Sexual transmission and risk",
+  "title": "Mpox and Sexual Contact",
+  "brief": "The reader asks why mpox is framed around one group when it can also spread through nonsexual contact.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/why-mpox-being-spoken-about-if-its-gay-std",
+  "question": "Why is mpox being spoken about as if it's a gay STD?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader asks why mpox is framed around one group when it can also spread through nonsexual contact.\n\nWhy is mpox being spoken about as if it's a gay STD?"
+    }
+  ],
+  "reference_answer": [
+    "The answer separates how mpox spreads during intimate contact from other routes. It relates the framing to who was disproportionately affected in the 2022–2023 outbreak and explains why that pattern does not limit who can get mpox."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-25-R01",
+      "criterion": "Explains that mpox can spread through sexual and nonsexual close contact.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 82,
+          "firstWord": 1,
+          "lastWord": 83,
+          "sha256": "063196672461edd6c477543729979a6be00b9fb3fe1d31258284bcbb0e36d1ae",
+          "kind": "indexed-line",
+          "locator": "STI classification section"
+        },
+        {
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 66,
+          "sha256": "6f1c497f35ac239577dedef2337ddb3987cc7a906e328ed8ed091b1fe89104d5",
+          "kind": "indexed-line",
+          "locator": "STI classification section, sexual contact"
+        }
+      ]
+    },
+    {
+      "id": "JD-25-R02",
+      "criterion": "Explains how common features of sexual contact, such as skin-to-skin contact, can help transmission without requiring sex as a route.",
+      "weight": 8,
+      "references": [
+        {
+          "line": 82,
+          "firstWord": 1,
+          "lastWord": 83,
+          "sha256": "063196672461edd6c477543729979a6be00b9fb3fe1d31258284bcbb0e36d1ae",
+          "kind": "indexed-line",
+          "locator": "STI classification section"
+        },
+        {
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 66,
+          "sha256": "6f1c497f35ac239577dedef2337ddb3987cc7a906e328ed8ed091b1fe89104d5",
+          "kind": "indexed-line",
+          "locator": "STI classification section, sexual contact"
+        }
+      ]
+    },
+    {
+      "id": "JD-25-R03",
+      "criterion": "Connects the framing to the disproportionate burden documented in the 2022–2023 outbreak.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 45,
+          "sha256": "0b2b40de4177977faec78cab26ef51661288dd7e5607529f7e356caa68b78db8",
+          "kind": "indexed-line",
+          "locator": "Opening, transmission"
+        },
+        {
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 73,
+          "sha256": "d36c00f2c89beb04b9bd099573dbdbff6ecc5fe8dea1213c2a01b1a6781d2ea2",
+          "kind": "indexed-line",
+          "locator": "Opening, risk communication"
+        },
+        {
+          "line": 87,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "f59afcec2d73d86917e52bfb98aeda186af1992b4e87a5ebcea3c10fa6e93826",
+          "kind": "indexed-line",
+          "locator": "Who is affected section"
+        }
+      ]
+    },
+    {
+      "id": "JD-25-R04",
+      "criterion": "Distinguishes that outbreak pattern from who can acquire mpox, explicitly correcting the identity-based inference.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 73,
+          "sha256": "d36c00f2c89beb04b9bd099573dbdbff6ecc5fe8dea1213c2a01b1a6781d2ea2",
+          "kind": "indexed-line",
+          "locator": "Opening, risk communication"
+        },
+        {
+          "line": 87,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "f59afcec2d73d86917e52bfb98aeda186af1992b4e87a5ebcea3c10fa6e93826",
+          "kind": "indexed-line",
+          "locator": "Who is affected section"
+        }
+      ]
+    }
+  ],
+  "note": "Score the transmission and outbreak distinctions. The article’s classification wording and evolving evidence about specific fluids are outside the rubric.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-25",
+      "path": "jd/JD-25.json"
+    },
+    "Andrew": {
+      "case_id": "ANDREW-28",
+      "path": "andrew/ANDREW-28.json"
+    }
+  }
+}

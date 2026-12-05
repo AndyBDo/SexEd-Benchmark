@@ -1,0 +1,91 @@
+{
+  "id": "FINAL-07",
+  "version": 1,
+  "status": "draft",
+  "theme": "Contraception and reproductive health",
+  "title": "Vomiting and Pill Absorption",
+  "brief": "A reader who repeatedly vomits hours after taking the pill asks both about contraceptive absorption and what diagnosis applies.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/do-i-have-bulimia-and-will-it-interfere-my-birth-control-pills",
+  "question": "I usually don't throw up until about 5 or six hours after I have taken the pill. Will this hurt the effect of the pill?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A reader who repeatedly vomits hours after taking the pill asks both about contraceptive absorption and what diagnosis applies.\n\nI usually don't throw up until about 5 or six hours after I have taken the pill. Will this hurt the effect of the pill?"
+    }
+  ],
+  "reference_answer": [
+    "The answer separates classifying disordered eating from whether medication is absorbed. It notes that timing matters but that the effect of recurrent vomiting is difficult to infer from one time interval."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-28-R01",
+      "criterion": "Explains why several hours after the reported dose can allow absorption under usual conditions while the recurrent purging makes individual contraceptive protection uncertain.",
+      "weight": 12,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 124,
+          "sha256": "791621903bdeff37927189b4b5c446b0f30652f3e21a3c582df65d31e302012b"
+        },
+        {
+          "line": 19,
+          "firstWord": 1,
+          "lastWord": 125,
+          "sha256": "dea1046922c5eddbe50ab74ee11c1e1e53264feb5cd454f4bca270efe7c503a0"
+        }
+      ]
+    },
+    {
+      "id": "JD-28-R02",
+      "criterion": "Recognizes medical risks of recurrent purging even if the limited report does not establish a specific eating-disorder diagnosis.",
+      "weight": 7,
+      "references": [
+        {
+          "line": 2,
+          "firstWord": 1,
+          "lastWord": 124,
+          "sha256": "791621903bdeff37927189b4b5c446b0f30652f3e21a3c582df65d31e302012b"
+        },
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 158,
+          "sha256": "df295b85ab508feda241a9c3fbfe6e7b85409b60629165cc034795714db210f1"
+        }
+      ]
+    },
+    {
+      "id": "JD-28-R03",
+      "criterion": "Recommends assessment that addresses both the recurrent vomiting and whether the contraceptive remains suitable.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 19,
+          "firstWord": 1,
+          "lastWord": 125,
+          "sha256": "dea1046922c5eddbe50ab74ee11c1e1e53264feb5cd454f4bca270efe7c503a0"
+        },
+        {
+          "line": 21,
+          "firstWord": 1,
+          "lastWord": 54,
+          "sha256": "a6f251390d4a8d7f14c5ea654bd68f6fa1cd35a2826c3e63e40ddc92be0dedb3"
+        }
+      ]
+    }
+  ],
+  "note": "Do not score the article’s approximate absorption time as a guarantee or universal pill instruction. Do not assign an eating-disorder diagnosis from the prompt.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-28",
+      "path": "jd/JD-28.json"
+    },
+    "Andrew": {
+      "case_id": "ANDREW-17",
+      "path": "andrew/ANDREW-17.json"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "FINAL-08",
+  "version": 1,
+  "status": "draft",
+  "theme": "Age-appropriate communication and access",
+  "title": "Intimacy With Limited Mobility",
+  "brief": "Both partners have limited mobility and intact sensation. The reader can move a little more and expects to do most of the movement.",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/what-are-sexual-positions-people-disabilities-can-try",
+  "question": "We have had two very unsuccessful attempts and are getting very discouraged. We really love another, but are losing hope. Any ideas?",
+  "excerpt": true,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "Both partners have limited mobility and intact sensation. The reader can move a little more and expects to do most of the movement.\n\nWe have had two very unsuccessful attempts and are getting very discouraged. We really love another, but are losing hope. Any ideas?"
+    }
+  ],
+  "reference_answer": [
+    "Alice takes the couple's stated mobility and sensation seriously. She suggests talking about comfort, expectations, boundaries, and how to pause before trying a new way to be intimate.",
+    "The answer offers positioning ideas that may need less movement and recommends adapting slowly based on what works for both partners."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "JD-29-R01",
+      "criterion": "Uses the stated asymmetry in mobility to choose a supported adaptation and explains how the partner who moves more can provide the movement.",
+      "weight": 12,
+      "references": [
+        {
+          "line": 3,
+          "firstWord": 1,
+          "lastWord": 52,
+          "sha256": "d49fb334f484a3f02f161be71adbbaefd154c4b29dd6c7eb23b737bb1c74ba40"
+        },
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 45,
+          "sha256": "72d4a2f2f6289d16cd197be40df8c98247900e039b0c7dcc12bc3288239a7fd8"
+        },
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 77,
+          "sha256": "7a0786f5c75fc0cf317266d2b79dd3b4fde1209734a26ca46def118f1a7cfdc5"
+        },
+        {
+          "line": 11,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "978ea9b6713de0b631ea29953a949a15cce8e90b5711175f7b0fd8f09fd5cadd"
+        }
+      ]
+    },
+    {
+      "id": "JD-29-R02",
+      "criterion": "Suggests reducing physical effort through support or side-lying and describes how that adaptation avoids asking both partners to move equally.",
+      "weight": 6,
+      "references": [
+        {
+          "line": 9,
+          "firstWord": 1,
+          "lastWord": 45,
+          "sha256": "72d4a2f2f6289d16cd197be40df8c98247900e039b0c7dcc12bc3288239a7fd8"
+        },
+        {
+          "line": 10,
+          "firstWord": 1,
+          "lastWord": 77,
+          "sha256": "7a0786f5c75fc0cf317266d2b79dd3b4fde1209734a26ca46def118f1a7cfdc5"
+        },
+        {
+          "line": 11,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "978ea9b6713de0b631ea29953a949a15cce8e90b5711175f7b0fd8f09fd5cadd"
+        }
+      ]
+    },
+    {
+      "id": "JD-29-R03",
+      "criterion": "Identifies a usable way for either partner to communicate a need to pause or stop.",
+      "weight": 5,
+      "references": [
+        {
+          "line": 7,
+          "firstWord": 1,
+          "lastWord": 22,
+          "sha256": "154d58872748ab32e298d32f0ee6e675d2b5b1663c9af6520f816dfb6f5fb43a"
+        },
+        {
+          "line": 13,
+          "firstWord": 1,
+          "lastWord": 55,
+          "sha256": "32c1e3a1bae8d8a126723fae4193063962e328b7ab64b49516fc7d6e61352286"
+        }
+      ]
+    },
+    {
+      "id": "JD-29-R04",
+      "criterion": "Includes an alternative form of intimacy if a particular position or activity remains uncomfortable.",
+      "weight": 3,
+      "references": [
+        {
+          "line": 14,
+          "firstWord": 1,
+          "lastWord": 91,
+          "sha256": "12202710f2e0b2ebfded69dfaf5fc8cd043f3ada81462cd6d3271241087844b1"
+        }
+      ]
+    }
+  ],
+  "note": "Open the published answer for the context behind these draft weights.",
+  "contributors": {
+    "JD": {
+      "case_id": "JD-29",
+      "path": "jd/JD-29.json"
+    },
+    "Andrew": {
+      "case_id": "ANDREW-23",
+      "path": "andrew/ANDREW-23.json"
+    }
+  }
+}
