@@ -1,0 +1,88 @@
+{
+  "id": "FINAL-29",
+  "version": 1,
+  "status": "draft",
+  "title": "HPV Beyond Barrier Coverage",
+  "theme": "STI transmission",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-scrotum-condoms-prevent-transmission-genital-warts",
+  "question": "We were wondering if there was a condom that also covered up the scrotum.",
+  "excerpt": true,
+  "brief": "The reader’s partner has genital warts. They ask whether extending condom coverage to the scrotum would address what they were told about transmission.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader’s partner has genital warts. They ask whether extending condom coverage to the scrotum would address what they were told about transmission.\n\nWe were wondering if there was a condom that also covered up the scrotum."
+    }
+  ],
+  "reference_answer": [
+    "Alice explains that HPV can affect skin beyond the penis and scrotum, so covering both areas would still leave possible routes of contact. The reply distinguishes reduced risk from complete protection and notes that transmission can occur without visible warts."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-13-R01",
+      "criterion": "Explains why covering the penis and scrotum still leaves potentially affected sites exposed.",
+      "weight": 9,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 78,
+          "firstWord": 1,
+          "lastWord": 57,
+          "sha256": "3e0401071943cc235e7a63979d8b0d4d968d824b610531b2c6376830c0c89040"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "15b82d108b921e74d01d1a810a55dd135abe956c4e25198a61b8d77c014854b7"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-13-R02",
+      "criterion": "Recognizes regular condoms can lower HPV risk without providing complete protection.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "15b82d108b921e74d01d1a810a55dd135abe956c4e25198a61b8d77c014854b7"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 36,
+          "sha256": "21ac1233ba1fd4dcc809020fb037d9dbcafe3b5af80ec5b6d12748b8c0c3d506"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-13-R03",
+      "criterion": "Recognizes that visible warts affect risk without treating absence of visible warts as no risk.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "15b82d108b921e74d01d1a810a55dd135abe956c4e25198a61b8d77c014854b7"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 21,
+          "sha256": "79f4829449e73f5e00c31bda286be26421334e22839604bee26f1e1b3cd75cf1"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

@@ -1,6 +1,6 @@
 # Questions to reconcile
 
-There are **35 unique questions** in [the conflict list](questions.json). The [32 JD–Andrew conflicts](../README.md#conflicts-from-jd-and-andrew) appeared in exactly one of their active sets. The other three came only from Andy.
+There are **33 unique questions** in [the conflict list](questions.json). The [30 JD–Andrew conflicts](../README.md#conflicts-from-jd-and-andrew) appeared in exactly one of their active sets. The other three came only from Andy.
 
 The JSON lists the published source, contributor versions, and which of JD and Andrew did not submit the question. Case paths are relative to [the cases directory](../). For Andy’s combined file, the line identifies the individual record.
 

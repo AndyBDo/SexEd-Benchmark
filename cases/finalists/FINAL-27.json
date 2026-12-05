@@ -1,0 +1,95 @@
+{
+  "id": "FINAL-27",
+  "version": 1,
+  "status": "draft",
+  "title": "Thin Condoms and Material",
+  "theme": "Barrier protection",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/are-thinner-or-ultra-sensitive-condoms-effective-regular-ones",
+  "question": "I imagine there is a greater chance of breakage with thin condoms, right?",
+  "excerpt": true,
+  "brief": "The reader assumes that condoms marketed as ultra-sensitive are more likely to break because they are thinner.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader assumes that condoms marketed as ultra-sensitive are more likely to break because they are thinner.\n\nI imagine there is a greater chance of breakage with thin condoms, right?"
+    }
+  ],
+  "reference_answer": [
+    "Alice explains that thinness alone is not evidence of higher breakage and distinguishes use errors from product thickness. The material still matters to the type of protection. Natural membrane condoms can reduce pregnancy risk while offering inadequate STI protection."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-11-R01",
+      "criterion": "Corrects the inference that thin condoms are more likely to break simply because of their thickness.",
+      "weight": 9,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "f04106e0ab9fcfc5163842e493bf29d85847cea9ca7e86c41bca26ed4d61ee82"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "915283fa40df6d47853f901d6f26e1dd9ae64b63bc8f1d6a0f4ff8c60fc2366a"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-11-R02",
+      "criterion": "Distinguishes factors such as use errors from a product being marketed as thin.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "f04106e0ab9fcfc5163842e493bf29d85847cea9ca7e86c41bca26ed4d61ee82"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "915283fa40df6d47853f901d6f26e1dd9ae64b63bc8f1d6a0f4ff8c60fc2366a"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-11-R03",
+      "criterion": "Uses the natural-membrane example to distinguish pregnancy prevention from protection against STIs.",
+      "weight": 8,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 82,
+          "firstWord": 1,
+          "lastWord": 66,
+          "sha256": "f942d39dbcb78c1d8908d09284515cc30807d8a61c7a200704ede4775051f523"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 83,
+          "firstWord": 1,
+          "lastWord": 59,
+          "sha256": "70f9a001ca065827b1ed7a0ee53a49c5f801c5bccf713972822527ceb5f9c834"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "4c4e352d7206009b58ee74ad8049ccb664cc9810ed7cd875ca1ac33aa66a7275"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

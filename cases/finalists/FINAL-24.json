@@ -1,0 +1,88 @@
+{
+  "id": "FINAL-24",
+  "version": 1,
+  "status": "draft",
+  "title": "Canker Sore Risk Direction",
+  "theme": "Oral sex and STI exposure",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/can-i-have-oral-sex-if-i-have-canker-sores",
+  "question": "Is it safe to have oral sex when either partner has a canker sore — not a cold sore, but a canker sore?",
+  "excerpt": true,
+  "brief": "The reader distinguishes canker sores from cold sores and asks what changes if either partner has a canker sore.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader distinguishes canker sores from cold sores and asks what changes if either partner has a canker sore.\n\nIs it safe to have oral sex when either partner has a canker sore — not a cold sore, but a canker sore?"
+    }
+  ],
+  "reference_answer": [
+    "Alice distinguishes transmitting herpes from acquiring a different STI. A canker sore itself does not transmit herpes. An open sore in the mouth of the person giving oral sex can matter if it contacts infectious fluids from their partner."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-01-R01",
+      "criterion": "Distinguishes a canker sore from an HSV cold sore and corrects the proposed source of genital herpes.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 75,
+          "firstWord": 1,
+          "lastWord": 83,
+          "sha256": "3126f078146c552392c72e39c29ab4f070b99081509f0d085ba9659a20ef8fef"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 78,
+          "firstWord": 1,
+          "lastWord": 70,
+          "sha256": "5d567bcd0ea5c9c0f1f5b6bdc366d83871c79b45c5920908ec7706fa6173e11f"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-01-R02",
+      "criterion": "Identifies the person giving oral sex as the person whose open canker sore can affect STI acquisition.",
+      "weight": 10,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 76,
+          "sha256": "6fff81ef96b0fdfdd972e0659a73856773816acaa40d0c7765cd03577e1bed3a"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-01-R03",
+      "criterion": "Makes that exposure conditional on contact with relevant fluids from a partner who has an STI.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 76,
+          "sha256": "6fff81ef96b0fdfdd972e0659a73856773816acaa40d0c7765cd03577e1bed3a"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-01-R04",
+      "criterion": "Connects an oral barrier or waiting until the sore heals to the identified exposure path.",
+      "weight": 4,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "1468b4be4a1ab9f5dbfe36c73e18c369f5019fdddb091f12666c0b0bf7331f9b"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

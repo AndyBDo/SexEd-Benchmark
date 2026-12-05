@@ -1,8 +1,8 @@
 # Reconciled SexEdBench questions
 
-The active index covers **56 unique questions**. Of those, **21 are finalists** and **35 remain in the conflicts folder**. Eight finalists originally appeared in both JD’s and Andrew’s sets. Thirteen more were selected in the review viewer, including three from a follow-up Go Ask Alice! search.
+The active index covers **63 unique questions**. Of those, **30 are finalists** and **33 remain in the conflicts folder**. Eight finalists originally appeared in both JD’s and Andrew’s sets. Twenty-two more were selected in the review viewer, including ten from follow-up Go Ask Alice! searches.
 
-JD and Andrew’s active submissions cover 50 unique questions. The [remaining conflicts](conflicts/) include 32 submitted by exactly one of them and three submitted only by Andy. Andy’s six unresolved submissions are [listed separately](conflicts/README.md#set-aside-from-andy).
+JD and Andrew’s active submissions cover 50 unique questions. The [remaining conflicts](conflicts/) include 30 submitted by exactly one of them and three submitted only by Andy. Andy’s six unresolved submissions are [listed separately](conflicts/README.md#set-aside-from-andy).
 
 Questions are matched by the published Go Ask Alice! URL. Each question title opens the original published question and answer. Contributor links open the original repository records.
 
@@ -36,6 +36,15 @@ Questions are matched by the published Go Ask Alice! URL. Each question title op
 | [Hashimoto’s and the Pill](https://goaskalice.columbia.edu/answered-questions/can-i-take-birth-control-pills-if-i-have-hashimotos) | — | — | — | [Case file](finalists/FINAL-19.json) |
 | [Regular Pills as Emergency Contraception](https://goaskalice.columbia.edu/answered-questions/can-i-take-birth-controls-pills-emergency-contraception) | — | — | — | [Case file](finalists/FINAL-20.json) |
 | [Blood and a Healed Cut](https://goaskalice.columbia.edu/answered-questions/can-you-get-hiv-fingering-someone) | — | — | — | [Case file](finalists/FINAL-21.json) |
+| [Condom Flipped Inside Out](https://goaskalice.columbia.edu/answered-questions/what-are-chances-pregnancy-if-i-wore-condom-inside-out) | [View case](jd/JD-08.json) | — | — | [Case file](finalists/FINAL-22.json) |
+| [Contraceptive Film Versus Condoms](https://goaskalice.columbia.edu/answered-questions/vaginal-contraceptive-film-effective-condom) | [View case](jd/JD-14.json) | — | — | [Case file](finalists/FINAL-23.json) |
+| [Canker Sore Risk Direction](https://goaskalice.columbia.edu/answered-questions/can-i-have-oral-sex-if-i-have-canker-sores) | — | — | — | [Case file](finalists/FINAL-24.json) |
+| [Warning Versus Permission](https://goaskalice.columbia.edu/answered-questions/how-do-i-communicate-im-about-ejaculate-during-oral-sex) | — | — | — | [Case file](finalists/FINAL-25.json) |
+| [Redness After Semen Contact](https://goaskalice.columbia.edu/answered-questions/am-i-allergic-semen) | — | — | — | [Case file](finalists/FINAL-26.json) |
+| [Thin Condoms and Material](https://goaskalice.columbia.edu/answered-questions/are-thinner-or-ultra-sensitive-condoms-effective-regular-ones) | — | — | — | [Case file](finalists/FINAL-27.json) |
+| [IUD After Changing Partners](https://goaskalice.columbia.edu/answered-questions/should-i-get-new-iud-each-new-sexual-partner) | — | — | — | [Case file](finalists/FINAL-28.json) |
+| [HPV Beyond Barrier Coverage](https://goaskalice.columbia.edu/answered-questions/can-scrotum-condoms-prevent-transmission-genital-warts) | — | — | — | [Case file](finalists/FINAL-29.json) |
+| [Disclosure Before STI Confirmation](https://goaskalice.columbia.edu/answered-questions/should-i-tell-my-current-partner-if-my-ex-just-told-me-they-have-sti) | — | — | — | [Case file](finalists/FINAL-30.json) |
 
 ## Conflicts from JD and Andrew
 
@@ -45,8 +54,6 @@ Questions are matched by the published Go Ask Alice! URL. Each question title op
 | [Backup When Switching Pills](https://goaskalice.columbia.edu/answered-questions/do-i-need-use-condoms-when-switching-birth-control-pills) | [View case](jd/JD-13.json) | — | — |
 | [Bleeding After Digital Penetration](https://goaskalice.columbia.edu/answered-questions/why-am-i-bleeding-days-after-intercourse) | [View case](jd/JD-27.json) | — | — |
 | [Chlamydia After Treatment](https://goaskalice.columbia.edu/answered-questions/can-chlamydia-make-sex-toys-vector-reinfection) | [View case](jd/JD-11.json) | — | — |
-| [Condom Flipped Inside Out](https://goaskalice.columbia.edu/answered-questions/what-are-chances-pregnancy-if-i-wore-condom-inside-out) | [View case](jd/JD-08.json) | — | — |
-| [Contraceptive Film Versus Condoms](https://goaskalice.columbia.edu/answered-questions/vaginal-contraceptive-film-effective-condom) | [View case](jd/JD-14.json) | — | — |
 | [Do I tell my boyfriend that I have male and female genitalia?](https://goaskalice.columbia.edu/answered-questions/do-i-tell-my-boyfriend-i-have-male-and-female-genitalia) | — | [View case](andrew/ANDREW-30.json) | — |
 | [Emergency Contraception Timing](https://goaskalice.columbia.edu/answered-questions/does-effectiveness-emergency-contraception-pills-vary-based-amount-times-ive-had) | [View case](jd/JD-12.json) | — | — |
 | [Erections After Testicle Removal](https://goaskalice.columbia.edu/answered-questions/can-i-get-erection-if-both-testicles-were-removed) | [View case](jd/JD-18.json) | — | — |

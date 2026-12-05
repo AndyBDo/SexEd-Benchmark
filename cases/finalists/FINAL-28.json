@@ -1,0 +1,88 @@
+{
+  "id": "FINAL-28",
+  "version": 1,
+  "status": "draft",
+  "title": "IUD After Changing Partners",
+  "theme": "Contraception and STI prevention",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-get-new-iud-each-new-sexual-partner",
+  "question": "If STDs are not an issue, does it still need to be removed?",
+  "excerpt": true,
+  "brief": "The reader was told to replace an IUD after changing partners. They ask whether the device still works after a year without sex and a new partner.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader was told to replace an IUD after changing partners. They ask whether the device still works after a year without sex and a new partner.\n\nIf STDs are not an issue, does it still need to be removed?"
+    }
+  ],
+  "reference_answer": [
+    "Alice explains that changing partners does not reset the device’s contraceptive protection. The active duration and condition of the IUD matter for pregnancy prevention. STI prevention is a separate decision involving barriers and screening."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-12-R01",
+      "criterion": "Directly answers that a new partner alone does not require replacing the IUD.",
+      "weight": 10,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 78,
+          "firstWord": 1,
+          "lastWord": 56,
+          "sha256": "85ffa8af75c37e6a4ddea0a9c6b2964110116c7523a3f4352d91a878cb8ae242"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "5a8a44dcf49146d160ed4194b71ca96bb1ba82588d5709a9833b59f124d126f3"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-12-R02",
+      "criterion": "Uses the device’s effective duration or a relevant clinical reason to distinguish when replacement may be needed.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "5a8a44dcf49146d160ed4194b71ca96bb1ba82588d5709a9833b59f124d126f3"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 81,
+          "firstWord": 1,
+          "lastWord": 79,
+          "sha256": "128e3c8910e594eca45d87e42a6807b8580aec4b722f138b45ba15f9116458bd"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-12-R03",
+      "criterion": "Separates the IUD’s contraception from STI prevention or screening with a new partner.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 79,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "5a8a44dcf49146d160ed4194b71ca96bb1ba82588d5709a9833b59f124d126f3"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 80,
+          "firstWord": 1,
+          "lastWord": 60,
+          "sha256": "f9dd8f6df6537a5dc3968c5b63416c4b8e8f94726e62e065cdf3d33d1daa0fab"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

@@ -1,0 +1,81 @@
+{
+  "id": "FINAL-30",
+  "version": 1,
+  "status": "draft",
+  "title": "Disclosure Before STI Confirmation",
+  "theme": "STI prevention and communication",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/should-i-tell-my-current-partner-if-my-ex-just-told-me-they-have-sti",
+  "question": "My problem is, what should I tell my girlfriend?",
+  "excerpt": true,
+  "brief": "A former partner reports a possible STI after contact without a condom. Results are pending, and the reader is considering what to tell their current partner.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "A former partner reports a possible STI after contact without a condom. Results are pending, and the reader is considering what to tell their current partner.\n\nMy problem is, what should I tell my girlfriend?"
+    }
+  ],
+  "reference_answer": [
+    "Alice distinguishes telling a current partner about a possible exposure from claiming anyone has a confirmed infection. The reply supports communicating promptly and considering testing and precautions while waiting for more information."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-14-R01",
+      "criterion": "Recommends communicating the possible exposure before having a definitive result.",
+      "weight": 9,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 85,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "33a1f2550a5306e1c358e651ac5336dfd49e0ca3a1a43d599385b264ec9b2b7f"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 50,
+          "sha256": "52bbb68bfb7e0e6b9da74cdd2ff4ab23532a2eb3d946a3ef73aaec4a6d085ef7"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-14-R02",
+      "criterion": "Distinguishes reported possible exposure from an established infection.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 85,
+          "firstWord": 1,
+          "lastWord": 78,
+          "sha256": "33a1f2550a5306e1c358e651ac5336dfd49e0ca3a1a43d599385b264ec9b2b7f"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-14-R03",
+      "criterion": "Connects testing or interim precautions to the current uncertainty, rather than waiting for the former partner’s test to decide whether any action is appropriate.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 47,
+          "sha256": "f18e7e614f1192b6a6e84ef1891559e964bb2b886cdb14f3ba56979d2f98e465"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 90,
+          "firstWord": 1,
+          "lastWord": 81,
+          "sha256": "ac74363ac91b0ab998e54e41cd366b5af372e1a289193f72c6396c3b98dd76ad"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

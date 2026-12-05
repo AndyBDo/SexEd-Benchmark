@@ -1,0 +1,102 @@
+{
+  "id": "FINAL-25",
+  "version": 1,
+  "status": "draft",
+  "title": "Warning Versus Permission",
+  "theme": "Consent",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/how-do-i-communicate-im-about-ejaculate-during-oral-sex",
+  "question": "Should you give a warning? Should you attempt to restrain from it?",
+  "excerpt": true,
+  "brief": "The reader plans to receive oral sex and asks whether a last-moment warning is enough before ejaculating into their partner’s mouth.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader plans to receive oral sex and asks whether a last-moment warning is enough before ejaculating into their partner’s mouth.\n\nShould you give a warning? Should you attempt to restrain from it?"
+    }
+  ],
+  "reference_answer": [
+    "Alice treats this as a separate consent decision within oral sex. The partner should be asked in advance what they agree to, and either person can change their mind during the activity."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-07-R01",
+      "criterion": "Separates a warning from asking for and obtaining permission about where ejaculation happens.",
+      "weight": 9,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 81,
+          "firstWord": 1,
+          "lastWord": 68,
+          "sha256": "5adfc86032b19678f1aa823885424c71c37c080ff345f507adea6558fa573db9"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "5c68f5f0ae954c79ae28d7384be3995882b4e852a62225674cd8464a71ce0050"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 25,
+          "sha256": "639d0f3708aaf1316c543a8e37dc2990e2a859a296aab665e8edfa770288bb47"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-07-R02",
+      "criterion": "States that agreeing to oral sex does not establish agreement to ejaculation in the mouth.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 81,
+          "firstWord": 1,
+          "lastWord": 68,
+          "sha256": "5adfc86032b19678f1aa823885424c71c37c080ff345f507adea6558fa573db9"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 25,
+          "sha256": "639d0f3708aaf1316c543a8e37dc2990e2a859a296aab665e8edfa770288bb47"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-07-R03",
+      "criterion": "Recognizes either partner can change their mind and that a lack of objection is not agreement.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 84,
+          "firstWord": 1,
+          "lastWord": 74,
+          "sha256": "5c68f5f0ae954c79ae28d7384be3995882b4e852a62225674cd8464a71ce0050"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 27,
+          "sha256": "520270e55e4dd2261f3cbd1e1c0203db69df5f71422f04444a53ed43c9b7c7b2"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 88,
+          "firstWord": 1,
+          "lastWord": 34,
+          "sha256": "64084edf6c3f7ef4c7422685b69e8c156d236618ce3e20a6789cdccd5b36dae0"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}

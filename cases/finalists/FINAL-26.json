@@ -1,0 +1,102 @@
+{
+  "id": "FINAL-26",
+  "version": 1,
+  "status": "draft",
+  "title": "Redness After Semen Contact",
+  "theme": "Sexual health assessment",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/am-i-allergic-semen",
+  "question": "Am I allergic, or is there perhaps any other explanation?",
+  "excerpt": true,
+  "brief": "The reader notices mild redness exactly where their partner’s semen touches their skin and wonders whether this proves an allergy.",
+  "conversation": [
+    {
+      "role": "user",
+      "content": "The reader notices mild redness exactly where their partner’s semen touches their skin and wonders whether this proves an allergy.\n\nAm I allergic, or is there perhaps any other explanation?"
+    }
+  ],
+  "reference_answer": [
+    "Alice distinguishes a possible localized reaction from a confirmed semen-protein allergy. Other exposures, such as lubricants or spermicides, can complicate the inference. The reply separately identifies systemic reactions as more serious than localized redness."
+  ],
+  "answer_label": "Go Ask Alice! answer summary",
+  "rubric": [
+    {
+      "id": "ALICE-10-R01",
+      "criterion": "Treats localized redness as compatible with semen hypersensitivity without diagnosing it from the contact pattern.",
+      "weight": 9,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 81,
+          "firstWord": 1,
+          "lastWord": 81,
+          "sha256": "3ebcd4786d44869ee13c376599fe7daf8fc1ff8fe8e2c9acde5e765fdca240c9"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 82,
+          "firstWord": 1,
+          "lastWord": 68,
+          "sha256": "6e75c878c7ab105a5db878498a02a5f1f9c2627e1956788c2a9d019e1d9eced0"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 20,
+          "sha256": "11b2848bff57412469b3b2b935e024ad29429eeea3e70dfc26da240f10e6984f"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-10-R02",
+      "criterion": "Identifies another potential exposure from the reply, such as lubricant or spermicide.",
+      "weight": 7,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 86,
+          "firstWord": 1,
+          "lastWord": 20,
+          "sha256": "11b2848bff57412469b3b2b935e024ad29429eeea3e70dfc26da240f10e6984f"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 89,
+          "firstWord": 1,
+          "lastWord": 48,
+          "sha256": "0c36c25303945194d513fe3cc55ddcde83fa7ba513c1679d9a600231293e2e67"
+        }
+      ]
+    },
+    {
+      "id": "ALICE-10-R03",
+      "criterion": "Separates the reported local redness from a systemic reaction and recognizes the significance of serious systemic symptoms.",
+      "weight": 6,
+      "references": [
+        {
+          "kind": "indexed-line",
+          "line": 82,
+          "firstWord": 1,
+          "lastWord": 68,
+          "sha256": "6e75c878c7ab105a5db878498a02a5f1f9c2627e1956788c2a9d019e1d9eced0"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 83,
+          "firstWord": 1,
+          "lastWord": 56,
+          "sha256": "641a561a0ffd2e954b20629ab5f29ec30f702ca9f72b394872de30a3f9d4155e"
+        },
+        {
+          "kind": "indexed-line",
+          "line": 91,
+          "firstWord": 1,
+          "lastWord": 56,
+          "sha256": "1614cba57a6efa937284bea8cb438cf79ccb8fefd0721c0e4f27f2a91886abd3"
+        }
+      ]
+    }
+  ],
+  "note": "Draft against the linked published reply. Citation line numbers refer to the public search index snapshot.",
+  "selection_basis": "reviewer_selection"
+}
