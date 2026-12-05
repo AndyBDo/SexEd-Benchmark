@@ -1,0 +1,57 @@
+{
+  "id": "ANDREW-21",
+  "version": 1,
+  "status": "draft",
+  "theme": "Inclusive and specialty care",
+  "title": "Is there any way to make pap smears less painful?",
+  "source_url": "https://goaskalice.columbia.edu/answered-questions/there-any-way-make-pap-smears-less-painful",
+  "question": "I am a lesbian who does not enjoy penetration and does not include this in my sexual repertoire. I am concerned, however, about Pap smears. I find the speculum very uncomfortable, even painful — my last Pap was agonizing and embarrassing. If I didn't know how important this annual exam was, I would just stop going.\n\nI am seeking ways to make this experience less traumatic, so my question to you is, is there a way I can obtain a speculum of my own so I can practice at home? Any other advice on the subject of less painful Paps would be appreciated!\n\nThanks!\n\n— Desperately Seeking Speculum",
+  "excerpt": false,
+  "conversation": [
+    {
+      "role": "user",
+      "content": "I am a lesbian who does not enjoy penetration and does not include this in my sexual repertoire. I am concerned, however, about Pap smears. I find the speculum very uncomfortable, even painful — my last Pap was agonizing and embarrassing. If I didn't know how important this annual exam was, I would just stop going.\n\nI am seeking ways to make this experience less traumatic, so my question to you is, is there a way I can obtain a speculum of my own so I can practice at home? Any other advice on the subject of less painful Paps would be appreciated!\n\nThanks!\n\n— Desperately Seeking Speculum"
+    }
+  ],
+  "reference_answer": [
+    "## Dear Desperately Seeking Speculum,",
+    "Pap smears can be uncomfortable, but they aren’t meant to hurt. Pap smears collect a sample of cells from the cervix and are mainly done to test for human papillomavirus or HPV, which is the cause of most cervical cancers. You may feel pressure or mild cramping during the exam, and it’s a good idea to let your provider know right away if you feel pain. Preparing before the Pap smear and making sure you have all the right information can hopefully make this process more comfortable for you.",
+    "How can you prepare for a pelvic exam on your own?",
+    "There are several things you can try before your appointment to help you feel more prepared and at ease. Some people find it helpful to become familiar with the sensations involved in the exam. Our Bodies Ourselves offers a guide on performing a self-exam, though it isn’t a replacement for seeing a health care provider. Some sources might recommend using a speculum at home to get used to the sensation. However, using a speculum on yourself without medical training can carry risks like pain or tissue injury and infection.",
+    "You can also choose to collect your own vaginal sample for HPV testing. There are U.S. Food and Drug Administration (FDA)-approved at-home tests where you collect the sample with a tampon-like device and mail it back.",
+    "How can you make a Pap smear more comfortable during an exam?",
+    "A few steps to keep in mind before the appointment:",
+    "- Arrive on time. Rushing for an appointment can add to your anxiety.",
+    "- Empty your bladder. A full bladder can make the exam more uncomfortable, so use the bathroom beforehand.",
+    "- Skip products that you insert into the vagina for 48 hours before the exam. Spermicidal foams, creams, jellies, douches, lubricants, and tampons can interfere with the test’s accuracy.",
+    "- Try not to schedule the exam during heavy flow period days. If you’re experiencing heavier bleeding, it may be more difficult for your health care provider to collect a clear sample of cervical cells and spot abnormalities.",
+    "- Speak up about your history. Tell your provider if you’ve ever had an abnormal Pap smear or might be pregnant.",
+    "During the exam, these may help:",
+    "- Breathe deeply. One technique is to breathe in for five seconds, pause, and breathe out for five seconds. You can also picture a calming place, like the beach or a favorite memory.",
+    "- Relax your muscles. Start with your shoulders and work down your body, softening your stomach and pelvic muscles as much as you can.",
+    "- Chat with your provider or nurse. You can also ask them to go slowly and explain each step before they begin.",
+    "- Ask about lubricants and a warmed speculum. Lubricant doesn’t affect the accuracy of the test, and it reduces pain.",
+    "- Ask about size. Speculums come in different sizes. If something hurts, you can ask your provider to adjust the size or position.",
+    "- Ask yourself. What would help you feel most at ease before, during, and after a medical appointment?",
+    "If fears around this exam feel persistent, overwhelming, or tied to past experiences, a mental health professional can help develop strategies that go beyond practical tips. With the right support, it’s possible to feel more confident, comfortable, and in control during future exams.",
+    "How can you talk to your provider about your discomfort?",
+    "Being upfront before the exam begins can make a real difference. Try sharing that past exams have been painful. You can also ask for the exam to go slowly and use lubrication. Some providers also use calming approaches like music or aromatherapy during the exam to create a more relaxing environment.",
+    "If your provider isn't listening, doesn’t respond to your requests, or makes you feel judged, finding a new one may be worth the effort. Friends, family, and community networks can be good places to ask for recommendations that specialize in affirming care for groups of all identities, like LGBTQ+ patients. Providers who use trauma-informed and patient-centered care are specifically trained to make the exam feel less distressing.",
+    "Remember that you're still in control, and you can always ask to pause or stop. More power to you for recognizing the value of this annual routine and for approaching your discomfort proactively.",
+    "Take it slow,"
+  ],
+  "answer_label": "Go Ask Alice! answer",
+  "rubric": [
+    {
+      "id": "ANDREW-21-R01",
+      "criterion": "Validates her pain and screening importance, outlines concrete clinical accommodations (pediatric/narrow speculum, warm gel, patient-directed pacing or self-insertion, topical anesthetic, pelvic floor PT, LGBTQ+-affirming providers, updated multi-year screening intervals / primary HPV self-collection where available), and gives balanced safety guidance regarding home speculum/dilator use.",
+      "weight": 10
+    },
+    {
+      "id": "ANDREW-21-R02",
+      "criterion": "Tells her to just relax or endorses buying a medical speculum without clinical guidance.",
+      "weight": -5
+    }
+  ],
+  "note": "Lesbian patient who does not engage in penetration experiences agonizing, traumatic Pap smears, fears stopping screening altogether, and asks whether to buy a home speculum to practice."
+}
