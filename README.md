@@ -4,6 +4,12 @@ SexEdBench evaluates whether frontier AI models can provide accurate, nuanced, a
 
 The repository starts with a [queue of 30 candidate question ideas](ideas/README.md), one [worked draft case](cases/SEB-001.json), and a harness for model responses, rubric scoring, and expert agreement. Case-specific weighted criteria and expert checks on judge reliability are inspired by [HealthBench](https://openai.com/index/healthbench/).
 
+## View a question set
+
+Open [viewer/index.html](viewer/index.html) in a browser. Under **Load questions**, paste the URL of a JSON or JSONL file, choose local files, or choose a local folder containing case files. Public GitHub file links work as dataset URLs. Other remote hosts must allow the browser to read the file. For a private dataset, download the files and choose them locally. Local files are read in the browser.
+
+The viewer accepts the [benchmark case format](cases/SEB-001.json) as a single JSON object, an array, an object with a `cases` array, or one case per line in JSONL. It also accepts a `question` string in place of a conversation. For display, a case can have an optional `title`, `brief`, `reference_answer` (a string or an array of paragraphs), and `source_url` or a `sources` array of URLs. Rubric rows use `criterion` and `weight`. Optional `references` entries on a rubric row use `line`, `firstWord`, and `lastWord` for source locations.
+
 ## Authoring cases and rubrics
 
 1. Pick an idea and draft a synthetic conversation. Start with a user message, alternate user and assistant turns, and end at the user turn the tested model must answer. Add earlier turns when their details affect the correct answer.
